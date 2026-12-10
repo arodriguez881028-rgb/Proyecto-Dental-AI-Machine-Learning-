@@ -1,0 +1,7 @@
+boto3==1.44.11
+pypdf==6.21.4
+pdfplumber==0.11.11
+python-dotenv==1.2.4
+streamlit==1.67.0
+
+jsonschema==4.26.0

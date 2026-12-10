@@ -1,0 +1,13 @@
+{
+  "scope": "all36 distinct dental best/last checkpoints, original input per checkpoint",
+  "primary_by_task": "mAP50:95 on fixed task-specific public training sample",
+  "samples": {
+    "pathology": "existing50 diagnosis images",
+    "FDI": "existing20 enumeration images",
+    "morphology": "same20 enumeration images with FDI tooth positions mapped to morphology"
+  },
+  "independent": false,
+  "original_checkpoints_untouched": true,
+  "no_new_threshold_tuning": true,
+  "base_COCO_and_general_Keras_excluded_as_unrelated": true
+}

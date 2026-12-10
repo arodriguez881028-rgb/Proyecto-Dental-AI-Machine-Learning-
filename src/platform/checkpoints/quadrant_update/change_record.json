@@ -1,0 +1,53 @@
+{
+  "change": "display_layer_only_manual_geometric_quadrant_estimates_score_colours",
+  "score_ranges": {
+    "green": "[0.80,1]",
+    "yellow": "[0.70,0.80)",
+    "red": "[0,0.65)",
+    "gray": "[0.65,0.70)"
+  },
+  "quadrants_anatomically_validated": false,
+  "quadrants_source": "manual_orientation_and_separating_guides",
+  "radiographs_saved_or_transmitted": false,
+  "new_model_training": false,
+  "worker_sha256": "ae95c144ec4a95a2ba150e9ed63a5e2fc2803165b48354febb4dea7e0a1fccb6",
+  "selected_checkpoint_hash_verified": true,
+  "protected_file_checks": [
+    {
+      "path": "app.py",
+      "unchanged": true
+    },
+    {
+      "path": "generation_guard.py",
+      "unchanged": true
+    },
+    {
+      "path": "clinical_review_store.py",
+      "unchanged": true
+    },
+    {
+      "path": "rag_app.py",
+      "unchanged": true
+    },
+    {
+      "path": "hybrid_retriever.py",
+      "unchanged": true
+    },
+    {
+      "path": "data/indice.sqlite3",
+      "unchanged": true
+    },
+    {
+      "path": "data/indice_v2.sqlite3",
+      "unchanged": true
+    },
+    {
+      "path": "evaluation/evaluation_metrics.json",
+      "unchanged": true
+    },
+    {
+      "path": "evaluation/evaluation_metrics.csv",
+      "unchanged": true
+    }
+  ]
+}

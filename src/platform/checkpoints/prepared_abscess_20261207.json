@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-07",
+  "answer_number": 4,
+  "query": "protocolo absceso periapical",
+  "text_file": "prepared_answers/absceso_periapical.txt",
+  "text_sha256": "e6078a4fe29c4e244f9f002f9073e25db41ec45cc7ca6c90532065731505a4b1",
+  "origin": "user_supplied_text",
+  "added_analysis": false,
+  "retrieval_or_generation_required": false,
+  "module_version": 2,
+  "protected_code_unchanged": {
+    "generation_guard.py": true,
+    "clinical_review_store.py": true,
+    "rag_app.py": true,
+    "hybrid_retriever.py": true
+  },
+  "frontend_health": "ok",
+  "tests_log": "platform/checkpoints/prepared_abscess_tests_20261207.log"
+}

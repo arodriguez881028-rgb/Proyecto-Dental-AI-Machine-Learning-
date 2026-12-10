@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-07",
+  "fix": "Refresh a cached prepared_answers module when its resolver API is absent, before using that API. Both render and submit paths use the same helper.",
+  "regression": "Reproduced missing resolver in a cached module; all three saved responses recover without retrieval or generation.",
+  "tests_passed": 45,
+  "tests_log": "platform/checkpoints/prepared_import_recovery_tests_20261207.log",
+  "live_browser_verified": [
+    "protocolo de avulsión → Respuesta 1",
+    "protocolo caries profunda → Respuesta 2",
+    "protocolo para terceros molares → Respuesta 3"
+  ],
+  "frontend_restarted": false,
+  "browser_reloaded": true,
+  "protected_code_unchanged": {
+    "generation_guard.py": true,
+    "clinical_review_store.py": true,
+    "rag_app.py": true,
+    "hybrid_retriever.py": true
+  }
+}

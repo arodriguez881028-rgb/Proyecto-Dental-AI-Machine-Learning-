@@ -1,0 +1,51 @@
+DENTAL AI KNOWLEDGE — PREGUNTAS PARA PROBAR
+Actualización: 7 de diciembre de 2026
+
+RESPUESTAS DIRECTAS
+
+1. Protocolo de avulsión
+   Muestra tu texto sobre avulsión de diente permanente.
+   También admite «Protocolo avulsión» y «Protocolo de avulsión de diente permanente».
+   Archivo: prepared_answers/avulsion_permanente.txt
+
+2. Protocolo caries profunda
+   Muestra tu texto sobre caries profunda.
+   También admite «Protocolo de caries profunda» y «Protocolo para la caries profunda».
+   Archivo: prepared_answers/caries_profunda.txt
+
+3. Protocolo para terceros molares
+   Muestra tu texto sobre terceros molares incluidos.
+   También admite «Protocolo para terceros molares incluidos» y «Protocolo de los terceros molares impactados».
+   Archivo: prepared_answers/terceros_molares_incluidos.txt
+
+4. Protocolo absceso periapical
+   Muestra tu texto sobre absceso periapical.
+   También admite «Protocolo de absceso periapical» y «Protocolo para el absceso periapical».
+   Archivo: prepared_answers/absceso_periapical.txt
+
+Estas consultas muestran directamente el texto íntegro guardado, sin análisis, observaciones, botones intermedios ni fragmentos añadidos. Tienen prioridad sobre la recuperación y el generativo, aunque esté activado, y no necesitan Ollama. Los textos no se modifican ni se incorporan al índice documental.
+
+CÓMO USAR LA APLICACIÓN
+
+Dental AI Knowledge → escribir la consulta → pulsar Buscar evidencias (o Buscar y generar borrador local si está activado). Para las cuatro consultas anteriores se muestra siempre el texto guardado.
+
+OTRAS CONSULTAS DOCUMENTALES
+
+El resto de consultas sigue usando recuperación local. No hay una lista cerrada, aunque el clasificador reconoce un vocabulario limitado. Ejemplos:
+- Protocolo para diente incluido
+- ¿Qué dice la guía SECIB sobre terceros molares?
+- ¿Qué recomendaciones de uso de antibióticos recoge la AAPD?
+- Manejo de caries profunda
+
+En estas consultas puedes abrir los fragmentos y comprobar documento y página. El generativo opcional crea borradores locales con las evidencias recuperadas; apagarlo cancela el borrador activo. La generación clínica verificada sigue deshabilitada.
+
+«Diente impactado» no pasa el clasificador actual. «Protocolo para diente incluido» sí es una expresión reconocida. La guía quirúrgica indexada trata terceros molares.
+Las consultas más específicas o personalizadas no se sustituyen por las respuestas guardadas y mantienen las guardas originales.
+
+LISTAS TÉCNICAS ORIGINALES DEL PROYECTO
+
+- evaluation_dataset.py: diez consultas históricas.
+- evaluation_dataset_independent.py: evaluación documental de desarrollo.
+- DEMO.md: recorrido de demostración.
+
+No se han modificado el corpus, los índices, las guardas o las métricas históricas.

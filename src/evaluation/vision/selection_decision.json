@@ -1,0 +1,16 @@
+{
+  "selected_model": "05_proyecto_final_modelo",
+  "provisional": true,
+  "initial_model": "01_modelo2_patologia",
+  "reason_for_change": "Initial Nano produced 0 matched GT boxes at IoU>=.5 in the common full-panoramic sample, while 05/06 had the highest observed mAP50:95. This can involve scale/annotation-unit mismatch for the Nano; not a claim about all crops or clinical effectiveness.",
+  "preregistered_primary": "mAP50:95, interpreted descriptively here because the recovered labels belong to public training data",
+  "new_threshold_tuning": false,
+  "original_weights_changed": false,
+  "final_test_used": false,
+  "evaluation_images": 50,
+  "GT_objects": 262,
+  "unique_weight_input_inference_configs": 11,
+  "model_run_names": 12,
+  "clinical_validation": false,
+  "generalisation_winner_declared": false
+}

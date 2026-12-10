@@ -1,0 +1,20 @@
+{
+  "input_files_checked": 107,
+  "input_hashes_unchanged": true,
+  "metrics_rows": 1544,
+  "confusion_matrices": 32,
+  "figures_png": 19,
+  "figures_svg": 19,
+  "final_originals_cross_checked": true,
+  "new_remote_inferences": 0,
+  "new_local_inferences": 0,
+  "new_AWS_cost": 0,
+  "holdout_read": false,
+  "historical_results_modified": false,
+  "clinical_generation_enabled": false,
+  "notebook_checks_passed": true,
+  "attempted_network_connections": 0,
+  "notebook_executed": true,
+  "notebook_code_cells_executed": 17,
+  "notebook_errors": 0
+}

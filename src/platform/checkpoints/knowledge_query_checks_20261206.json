@@ -1,0 +1,79 @@
+{
+  "mode": "retrieval_only",
+  "holdout_accessed": false,
+  "queries": [
+    {
+      "question": "Protocolo caries profunda",
+      "status": "retrieved",
+      "reason": null,
+      "message": "5 fragmentos documentales candidatos. No constituyen una respuesta clínica verificada.",
+      "N_passages": 5,
+      "sources": [
+        "Deep_Caries_Management_Guideline.pdf"
+      ],
+      "seconds": 2.455,
+      "generation_allowed": false
+    },
+    {
+      "question": "Protocolo de avulsión de diente permanente",
+      "status": "retrieved",
+      "reason": null,
+      "message": "5 fragmentos documentales candidatos. No constituyen una respuesta clínica verificada.",
+      "N_passages": 5,
+      "sources": [
+        "Spanish-IADT-guidelines-FULL-new-REV-2.pdf"
+      ],
+      "seconds": 0.877,
+      "generation_allowed": false
+    },
+    {
+      "question": "Protocolo para terceros molares incluidos",
+      "status": "retrieved",
+      "reason": null,
+      "message": "5 fragmentos documentales candidatos. No constituyen una respuesta clínica verificada.",
+      "N_passages": 5,
+      "sources": [
+        "GPC-3M-2023-Actualizacion.pdf"
+      ],
+      "seconds": 0.204,
+      "generation_allowed": false
+    },
+    {
+      "question": "¿Qué dice la guía SECIB sobre terceros molares?",
+      "status": "retrieved",
+      "reason": null,
+      "message": "5 fragmentos documentales candidatos. No constituyen una respuesta clínica verificada.",
+      "N_passages": 5,
+      "sources": [
+        "GPC-3M-2023-Actualizacion.pdf"
+      ],
+      "seconds": 0.216,
+      "generation_allowed": false
+    },
+    {
+      "question": "¿Qué recomendaciones de uso de antibióticos recoge la AAPD?",
+      "status": "retrieved",
+      "reason": null,
+      "message": "5 fragmentos documentales candidatos. No constituyen una respuesta clínica verificada.",
+      "N_passages": 5,
+      "sources": [
+        "bp_antibiotictherapy-2.pdf",
+        "gpc_631_abordaje_procesos_bucales_aemps_compl_2-2.pdf"
+      ],
+      "seconds": 0.177,
+      "generation_allowed": false
+    },
+    {
+      "question": "Protocolo para diente incluido",
+      "status": "retrieved",
+      "reason": null,
+      "message": "5 fragmentos documentales candidatos. No constituyen una respuesta clínica verificada.",
+      "N_passages": 5,
+      "sources": [
+        "GPC-3M-2023-Actualizacion.pdf"
+      ],
+      "seconds": 0.215,
+      "generation_allowed": false
+    }
+  ]
+}

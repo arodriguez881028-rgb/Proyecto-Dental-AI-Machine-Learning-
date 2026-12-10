@@ -1,0 +1,48 @@
+El manejo central del absceso periapical es el drenaje y la eliminación del foco infeccioso mediante tratamiento endodóntico (o incisión y drenaje), no el uso de antibióticos. Los antibióticos sistémicos no son eficaces para el absceso periapical localizado (el fármaco no puede alcanzar el área periapical a través del torrente sanguíneo) y no están indicados; solo cuando existe afectación sistémica evidente (fiebre, malestar general, linfadenopatía) o riesgo elevado de progresión, se consideran como terapia adyuvante.
+
+Diagnóstico y Clasificación
+
+El absceso periapical es una colección purulenta localizada en el ápice dental, originada por necrosis pulpar. Clínicamente se divide en dos tipos:
+
+Tipo	Características clínicas	Hallazgos radiográficos
+Absceso periapical agudo	Dolor intenso, dolor evidente a la percusión, inflamación de tejidos blandos, posible fluctuación	Engrosamiento del espacio periodontal o radiolucidez periapical
+Absceso periapical crónico (con fístula)	Típicamente asintomático, presencia de fístula gingival o cutánea, mal aliento, sabor amargo	Radiolucidez periapical, trayecto fistuloso visible
+La guía de la Sociedad Europea de Endodoncia (ESE) clasifica además la "periodontitis apical con afectación sistémica" como una categoría que requiere tratamiento endodóntico inmediato y antibioticoterapia.
+
+Tratamiento Central: Drenaje y Desinfección del Conducto Radicular
+
+1. Anestesia
+La inyección local en el área del absceso es ineficaz (el ambiente ácido neutraliza el anestésico) y conlleva riesgo de diseminación de la infección. Se debe preferir bloqueo nervioso regional; si es insuficiente, se puede complementar con infiltración en los tejidos sanos adyacentes al absceso.
+
+2. Establecimiento del drenaje
+
+Drenaje a través del conducto: Realizar apertura de la cámara pulpar, localizar el conducto radicular, establecer el drenaje mediante instrumentación del conducto, dejar la cavidad abierta (o con algodón seco) para facilitar la salida del exudado.
+Incisión y drenaje: Cuando la inflamación de tejidos blandos es evidente con fluctuación, realizar incisión y drenaje intraoral. Se recomienda que la incisión tenga al menos 1–2 cm, llegando hasta la profundidad de la inflamación (o hasta el hueso), utilizar pinza hemostática para separar las trabéculas y romper las cavidades, irrigar abundantemente con solución salina estéril, y colocar un drenaje de Penrose cuando sea necesario, fijándolo con sutura.
+3. Desinfección del conducto radicular
+Realizar preparación del conducto con limas de níquel-titanio, irrigar abundantemente con hipoclorito de sodio al 1–5.25%, seguido de EDTA. La guía ESE otorga una recomendación fuerte para la periodontitis apical: cuando el tratamiento clínico es adecuado, se recomienda completar en una sola sesión sin medicación intermedia con hidróxido de calcio.
+
+4. Obturación
+Cuando el diente está asintomático, el conducto está seco y sin olor fétido, se realiza la obturación del conducto radicular. Para dientes con ápice maduro, la periodontitis apical (incluido el absceso) se trata preferentemente con un enfoque de una sola sesión.
+
+Principios de Uso de Antibióticos
+
+Situaciones en las que NO se recomienda antibioticoterapia (la gran mayoría):
+
+Absceso periapical localizado sin afectación sistémica.
+Presencia de fístula en absceso crónico (la fístula en sí misma es una vía de drenaje, no indica afectación sistémica).
+Después de un drenaje adecuado del conducto radicular o incisión y drenaje, la antibioticoterapia adyuvante no aporta beneficios adicionales.
+Situaciones en las que se considera antibioticoterapia (como adyuvante, no como tratamiento principal):
+
+Fiebre (temperatura corporal >38°C), malestar general, linfadenopatía.
+Inflamación difusa que se extiende a espacios fasciales.
+Pacientes inmunocomprometidos.
+Regímenes:
+
+Primera elección: Amoxicilina.
+Alergia a penicilina: Si no hay antecedente de reacción grave (anafilaxia, angioedema, urticaria), se elige cefalexina; si hay antecedente de reacción grave, se elige azitromicina. Clindamicina ya no se recomienda como primera opción debido al alto riesgo de infección por Clostridioides difficile.
+Duración: Principio de "curso corto", mínimo 3 días, máximo 7 días. Se recomienda evaluación al tercer día; si los síntomas mejoran, suspender 24 horas después de la resolución de los síntomas.
+Seguimiento
+
+Después del tratamiento endodóntico, se deben realizar controles a los 1 mes, 6 meses y 1 año, evaluando la resolución de los síntomas y la reducción/desaparición de la radiolucidez periapical. Si el tratamiento conservador falla repetidamente, se puede considerar cirugía apical (apicectomía) o retratamiento endodóntico.
+
+Resumen: La clave del protocolo para el absceso periapical es "drenar primero, antibióticos después"—establecer el drenaje mediante apertura del conducto o incisión, desinfectar el sistema de conductos radiculares, y reservar los antibióticos sistémicos únicamente para casos con afectación sistémica evidente o inmunocompromiso.

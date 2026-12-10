@@ -1,0 +1,33 @@
+dataset,model,tp,tn,fp,fn,decided,unknown,observed,planned,not_observed,reference_type,not_labeled,positive_class
+challenge150_suficiencia,A_conservative,0,0,0,0,0,150,150,150,0,provisional IA; sin revisión humana de salidas,NA,NA
+challenge150_suficiencia,B_components,1,17,1,8,27,123,150,150,0,provisional IA; sin revisión humana de salidas,NA,NA
+challenge150_suficiencia,C_local_judge,21,38,61,30,150,0,150,150,0,provisional IA; sin revisión humana de salidas,NA,NA
+challenge150_suficiencia,D_hybrid,21,38,16,30,105,45,150,150,0,provisional IA; sin revisión humana de salidas,NA,NA
+human13_suficiencia,conservative,0,0,0,0,0,13,13,13,0,"humana, primer pase de suficiencia; salidas no revisadas",NA,NA
+human13_suficiencia,experimental_components,0,1,0,4,5,8,13,13,0,"humana, primer pase de suficiencia; salidas no revisadas",NA,NA
+human13_suficiencia,nova_archived,3,0,0,0,3,0,3,13,10,"humana, primer pase de suficiencia; salidas no revisadas",NA,NA
+P0_24/all_preregistered,Nova2,11,12,1,0,24,0,24,24,0,mixta preregistrada: reglas sintéticas y extractos documentales IA,NA,NA
+P0_24/all_preregistered,conservador,0,0,0,0,0,24,24,24,0,mixta preregistrada: reglas sintéticas y extractos documentales IA,NA,NA
+P0_24/all_preregistered,componentes,0,1,0,1,2,22,24,24,0,mixta preregistrada: reglas sintéticas y extractos documentales IA,NA,NA
+P0_24/frozen_synthetic_specs_not_model_predictions,Nova2,6,6,0,0,12,0,12,12,0,sintética IA; sin validación clínica,NA,NA
+P0_24/frozen_synthetic_specs_not_model_predictions,conservador,0,0,0,0,0,12,12,12,0,sintética IA; sin validación clínica,NA,NA
+P0_24/frozen_synthetic_specs_not_model_predictions,componentes,0,0,0,0,0,12,12,12,0,sintética IA; sin validación clínica,NA,NA
+P0_24/new_hand_authored_fictional_rules_AI_provisional,Nova2,2,4,0,0,6,0,6,6,0,sintética IA; sin validación clínica,NA,NA
+P0_24/new_hand_authored_fictional_rules_AI_provisional,conservador,0,0,0,0,0,6,6,6,0,sintética IA; sin validación clínica,NA,NA
+P0_24/new_hand_authored_fictional_rules_AI_provisional,componentes,0,0,0,0,0,6,6,6,0,sintética IA; sin validación clínica,NA,NA
+P0_24/primary_publisher_CCBY4_minimal_excerpt,Nova2,3,2,1,0,6,0,6,6,0,provisional IA; sin revisión humana de salidas,NA,NA
+P0_24/primary_publisher_CCBY4_minimal_excerpt,conservador,0,0,0,0,0,6,6,6,0,provisional IA; sin revisión humana de salidas,NA,NA
+P0_24/primary_publisher_CCBY4_minimal_excerpt,componentes,0,1,0,1,2,4,6,6,0,provisional IA; sin revisión humana de salidas,NA,NA
+challenge150_deteccion_incompatibilidad_clinical,v2,16,59,0,10,85,0,150,85,0,provisional IA; sin revisión humana de salidas,65.0,"incompatibilidad, no suficiencia"
+challenge150_deteccion_incompatibilidad_source,v2,0,21,0,15,36,0,150,36,0,provisional IA; sin revisión humana de salidas,114.0,"incompatibilidad, no suficiencia"
+challenge150_deteccion_incompatibilidad_clinical,v3,16,59,0,10,85,0,150,85,0,provisional IA; sin revisión humana de salidas,65.0,"incompatibilidad, no suficiencia"
+challenge150_deteccion_incompatibilidad_source,v3,0,21,0,15,36,0,150,36,0,provisional IA; sin revisión humana de salidas,114.0,"incompatibilidad, no suficiencia"
+final12_oracle,Haiku4.5_native_JSON,8,4,0,0,12,0,12,12,0,provisional IA; sin revisión humana de salidas,NA,NA
+final12_retrieved,Haiku4.5_native_JSON,8,3,0,1,12,0,12,12,0,provisional IA; sin revisión humana de salidas,NA,NA
+micro6_fictional,haiku45_native_json,3,3,0,0,6,0,6,6,0,sintética IA; sin validación clínica,NA,NA
+micro6_fictional,haiku45_strict_tool,3,2,1,0,6,0,6,6,0,sintética IA; sin validación clínica,NA,NA
+micro6_fictional,haiku45_tool,3,3,0,0,6,0,6,6,0,sintética IA; sin validación clínica,NA,NA
+micro6_fictional,nova2_tool,3,3,0,0,6,0,6,6,0,sintética IA; sin validación clínica,NA,NA
+human13_local_generation,Qwen3:1.7B,0,3,0,10,13,0,13,13,0,"humana, primer pase de suficiencia; salidas no revisadas",NA,NA
+P2_generation_6,Nova2_Lite,3,3,0,0,6,0,6,6,0,provisional IA; sin revisión humana de salidas,NA,NA
+P2_generation_neutral_6,Nova2_Lite,3,3,0,0,6,0,6,6,0,provisional IA; sin revisión humana de salidas,NA,NA

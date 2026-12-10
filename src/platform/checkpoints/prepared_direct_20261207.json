@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-07",
+  "behavior": "Exact saved texts take priority for three protocol queries, without added analysis, annotations, confirmation buttons, retrieval diagnostics or generated drafts.",
+  "queries": [
+    "protocolo de avulsión",
+    "protocolo caries profunda",
+    "protocolo para terceros molares"
+  ],
+  "answer_numbers": [
+    1,
+    2,
+    3
+  ],
+  "text_files_unchanged": {
+    "avulsion_permanente.txt": true,
+    "caries_profunda.txt": true,
+    "terceros_molares_incluidos.txt": true
+  },
+  "retrieval_or_generation_required": false,
+  "included_in_rag_index": false,
+  "protected_code_unchanged": {
+    "generation_guard.py": true,
+    "clinical_review_store.py": true,
+    "rag_app.py": true,
+    "hybrid_retriever.py": true
+  },
+  "frontend_health": "ok",
+  "tests_log": "platform/checkpoints/prepared_direct_tests_20261207.log"
+}

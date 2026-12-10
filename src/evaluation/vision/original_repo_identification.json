@@ -1,0 +1,35 @@
+{
+  "readme_url": "https://github.com/arodriguez881028-rgb/dental-caries-detection-yolo11/blob/main/README.md",
+  "architecture": "YOLO11n",
+  "local_weights": "~/dental-caries-detection-yolo11/weights/best_yolo11n_dental.pt",
+  "sha256": "29c0a3c84fb78f2a6a28a4a8755366c6e1a241ebd0289ccdf0c97ad3f227cb2a",
+  "matching_files": [
+    "~/TODOS_LOS_MODELOS/03_SOLO_BEST_WEIGHTS/01_modelo2_patologia_best.pt",
+    "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/01_modelo2_patologia/best.pt",
+    "~/dental-caries-detection-yolo11/weights/best_yolo11n_dental.pt"
+  ],
+  "explicit_classes": [
+    "Impacted",
+    "Caries",
+    "Periapical_Lesion",
+    "Deep_Caries"
+  ],
+  "direct_quadrant_classes": false,
+  "original_script_imgsz_explicit": false,
+  "default_inference_imgsz_verified": 640,
+  "prior_test_imgsz": 224,
+  "new_check_reason": "Evaluate original inference defaults separately from checkpoint training-size configuration",
+  "remote_tree_commit": "4d8ae835baa4f3d8135197f6643973fbb0c7ee58",
+  "remote_weights_metadata": [
+    {
+      "path": "weights/best_yolo11n_dental.pt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "82fba1fafe21a1672215007899ada40f243d45ee",
+      "size": 5426074,
+      "url": "https://api.github.com/repos/arodriguez881028-rgb/dental-caries-detection-yolo11/git/blobs/82fba1fafe21a1672215007899ada40f243d45ee"
+    }
+  ],
+  "local_git_blob_sha": "82fba1fafe21a1672215007899ada40f243d45ee",
+  "published_weights_match_local_blob": true
+}

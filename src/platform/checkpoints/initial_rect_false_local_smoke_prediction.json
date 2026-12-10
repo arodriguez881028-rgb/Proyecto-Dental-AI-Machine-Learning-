@@ -1,0 +1,42 @@
+{
+  "status": "ok",
+  "task": "detection",
+  "model_id": "01_modelo2_patologia",
+  "model_sha256": "29c0a3c84fb78f2a6a28a4a8755366c6e1a241ebd0289ccdf0c97ad3f227cb2a",
+  "classes": {
+    "0": "Impacted",
+    "1": "Caries",
+    "2": "Periapical_Lesion",
+    "3": "Deep_Caries"
+  },
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "Periapical_Lesion",
+      "score": 0.4133671820163727,
+      "xyxy": [
+        54.51376724243164,
+        88.05472564697266,
+        109.019775390625,
+        316.6502990722656
+      ]
+    }
+  ],
+  "image_size": [
+    640,
+    320
+  ],
+  "confidence_threshold": 0.25,
+  "NMS_IoU": 0.7,
+  "device": "cpu",
+  "cpu_fallback": false,
+  "model_load_seconds": 0.2484262500074692,
+  "inference_seconds": 6.391021874995204,
+  "rss_worker_bytes": 180584448,
+  "clinical_validation": false,
+  "image_saved": false,
+  "total_worker_seconds": 13.487911792006344,
+  "input_kind": "synthetic_technical_control_not_radiograph",
+  "sample_size": 1,
+  "not_a_quality_evaluation": true
+}

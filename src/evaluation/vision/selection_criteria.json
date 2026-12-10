@@ -1,0 +1,56 @@
+{
+  "status": "preregistered_before_new_local_predictions",
+  "task": "detection",
+  "primary": "mAP50:95 on a common untouched validation set with compatible classes",
+  "secondary": [
+    "per-class recall and minority performance",
+    "mAP50",
+    "latency",
+    "memory and model size"
+  ],
+  "test_final": "Do not open or use test for selection; no final test run authorised at this stage",
+  "fallback": "If validation labels unavailable, no winner; select provisional small pathology detector for technical demonstration only",
+  "thresholds": {
+    "display_confidence": 0.25,
+    "NMS_IoU": 0.7,
+    "AP_confidence_floor": 0.001,
+    "matching_IoU": [
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7,
+      0.75,
+      0.8,
+      0.85,
+      0.9,
+      0.95
+    ]
+  },
+  "remote_inferences": 0,
+  "exploratory_contingency": {
+    "model_ids": [
+      "01_modelo2_patologia",
+      "04_dental_gpu_v5",
+      "05_proyecto_final_modelo",
+      "06_dental_gpu_v5_final-2",
+      "07_dental_gpu_v6_yolov8m",
+      "08_dental_gpu_v4_final",
+      "09_dental_gpu_v5_final",
+      "10_dental_gpu_v3_enriquecid",
+      "11_dental_cpu_v1",
+      "14_dental_gpu_v1-2",
+      "15_dental_gpu_v1",
+      "16_dental_gpu_v1-3"
+    ],
+    "sample": "50 first valid images by SHA256(file_name), after exact pixel duplicate exclusion and excluding all duplicate groups with conflicting annotations",
+    "when": "Only after archive is complete and class mapping verified",
+    "quality_scope": "potentially seen public training images; never independent validation",
+    "selection_effect": "No winner of generalisation; technical demo selection remains provisional",
+    "AP": "101 recall points, IoU .50:.95 step .05",
+    "operating_confidence": 0.25,
+    "AP_prefilter_confidence": 0.001,
+    "NMS_IoU": 0.7,
+    "scope_expansion_before_labelled_predictions": "All 12 compatible pathology runs (11 unique weights/input configs), after recovery of public diagnosis annotations and before labelled prediction results"
+  }
+}

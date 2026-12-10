@@ -1,0 +1,121 @@
+{
+  "status": "ok",
+  "model_id": "06_dental_gpu_v5_final-2__last",
+  "model_sha256": "68d04c8ea7af06fd7fbc59ef26e20daf7712c66d7dec0150e620ce175bcfe633",
+  "classes": {
+    "0": "Impacted",
+    "1": "Caries",
+    "2": "Periapical_Lesion",
+    "3": "Deep_Caries"
+  },
+  "detections": [
+    {
+      "class_id": 1,
+      "class_name": "Caries",
+      "score": 0.9271261692047119,
+      "xyxy": [
+        746.0465698242188,
+        792.9241333007812,
+        1038.3990478515625,
+        1057.742919921875
+      ],
+      "model_class_name": "Caries",
+      "tooth_fdi": null,
+      "quadrant_id": null,
+      "fdi_score": null,
+      "association_IoU": null,
+      "location_method": "pathology_only",
+      "quadrant_status": "Este modelo solo predice patolog\u00edas, sin cuadrante"
+    },
+    {
+      "class_id": 3,
+      "class_name": "Deep_Caries",
+      "score": 0.5884261727333069,
+      "xyxy": [
+        1135.3809814453125,
+        844.0570068359375,
+        1296.0189208984375,
+        1131.6561279296875
+      ],
+      "model_class_name": "Deep_Caries",
+      "tooth_fdi": null,
+      "quadrant_id": null,
+      "fdi_score": null,
+      "association_IoU": null,
+      "location_method": "pathology_only",
+      "quadrant_status": "Este modelo solo predice patolog\u00edas, sin cuadrante"
+    },
+    {
+      "class_id": 1,
+      "class_name": "Caries",
+      "score": 0.34701597690582275,
+      "xyxy": [
+        2015.752685546875,
+        765.204345703125,
+        2304.17236328125,
+        1054.354248046875
+      ],
+      "model_class_name": "Caries",
+      "tooth_fdi": null,
+      "quadrant_id": null,
+      "fdi_score": null,
+      "association_IoU": null,
+      "location_method": "pathology_only",
+      "quadrant_status": "Este modelo solo predice patolog\u00edas, sin cuadrante"
+    },
+    {
+      "class_id": 1,
+      "class_name": "Caries",
+      "score": 0.28275540471076965,
+      "xyxy": [
+        1767.4576416015625,
+        836.1349487304688,
+        1892.845703125,
+        1141.541748046875
+      ],
+      "model_class_name": "Caries",
+      "tooth_fdi": null,
+      "quadrant_id": null,
+      "fdi_score": null,
+      "association_IoU": null,
+      "location_method": "pathology_only",
+      "quadrant_status": "Este modelo solo predice patolog\u00edas, sin cuadrante"
+    },
+    {
+      "class_id": 0,
+      "class_name": "Impacted",
+      "score": 0.25415167212486267,
+      "xyxy": [
+        597.7609252929688,
+        433.4068603515625,
+        728.7855834960938,
+        716.9811401367188
+      ],
+      "model_class_name": "Impacted",
+      "tooth_fdi": null,
+      "quadrant_id": null,
+      "fdi_score": null,
+      "association_IoU": null,
+      "location_method": "pathology_only",
+      "quadrant_status": "Este modelo solo predice patolog\u00edas, sin cuadrante"
+    }
+  ],
+  "image_size": [
+    2872,
+    1504
+  ],
+  "confidence_threshold": 0.25,
+  "NMS_IoU": 0.7,
+  "device": "cpu",
+  "cpu_fallback": false,
+  "model_load_seconds": 0.1672551670053508,
+  "inference_seconds": 1.0502127079817,
+  "clinical_validation": false,
+  "image_saved": false,
+  "localization": {
+    "model_id": "06_dental_gpu_v5_final-2__last",
+    "method": "FDI_numeration_only",
+    "validated_clinically": false
+  },
+  "total_worker_seconds": 3.300671125005465
+}

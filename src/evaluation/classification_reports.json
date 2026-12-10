@@ -1,0 +1,997 @@
+{
+  "challenge150_suficiencia / B_components": {
+    "insuficiente": {
+      "precision": 0.68,
+      "recall": 0.9444444444444444,
+      "f1-score": 0.7906976744186046,
+      "support": 18.0
+    },
+    "suficiente": {
+      "precision": 0.5,
+      "recall": 0.1111111111111111,
+      "f1-score": 0.18181818181818182,
+      "support": 9.0
+    },
+    "accuracy": 0.6666666666666666,
+    "macro avg": {
+      "precision": 0.5900000000000001,
+      "recall": 0.5277777777777778,
+      "f1-score": 0.4862579281183932,
+      "support": 27.0
+    },
+    "weighted avg": {
+      "precision": 0.6200000000000001,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.587737843551797,
+      "support": 27.0
+    }
+  },
+  "challenge150_suficiencia / C_local_judge": {
+    "insuficiente": {
+      "precision": 0.5588235294117647,
+      "recall": 0.3838383838383838,
+      "f1-score": 0.4550898203592814,
+      "support": 99.0
+    },
+    "suficiente": {
+      "precision": 0.25609756097560976,
+      "recall": 0.4117647058823529,
+      "f1-score": 0.3157894736842105,
+      "support": 51.0
+    },
+    "accuracy": 0.3933333333333333,
+    "macro avg": {
+      "precision": 0.40746054519368724,
+      "recall": 0.39780154486036834,
+      "f1-score": 0.38543964702174593,
+      "support": 150.0
+    },
+    "weighted avg": {
+      "precision": 0.45589670014347206,
+      "recall": 0.3933333333333333,
+      "f1-score": 0.40772770248975726,
+      "support": 150.0
+    }
+  },
+  "challenge150_suficiencia / D_hybrid": {
+    "insuficiente": {
+      "precision": 0.5588235294117647,
+      "recall": 0.7037037037037037,
+      "f1-score": 0.6229508196721312,
+      "support": 54.0
+    },
+    "suficiente": {
+      "precision": 0.5675675675675675,
+      "recall": 0.4117647058823529,
+      "f1-score": 0.4772727272727273,
+      "support": 51.0
+    },
+    "accuracy": 0.5619047619047619,
+    "macro avg": {
+      "precision": 0.5631955484896661,
+      "recall": 0.5577342047930283,
+      "f1-score": 0.5501117734724292,
+      "support": 105.0
+    },
+    "weighted avg": {
+      "precision": 0.563070633658869,
+      "recall": 0.5619047619047619,
+      "f1-score": 0.552192889078135,
+      "support": 105.0
+    }
+  },
+  "human13_suficiencia / experimental_components": {
+    "insuficiente": {
+      "precision": 0.2,
+      "recall": 1.0,
+      "f1-score": 0.3333333333333333,
+      "support": 1.0
+    },
+    "suficiente": {
+      "precision": null,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 4.0
+    },
+    "accuracy": 0.2,
+    "macro avg": {
+      "precision": 0.2,
+      "recall": 0.5,
+      "f1-score": 0.16666666666666666,
+      "support": 5.0
+    },
+    "weighted avg": {
+      "precision": 0.2,
+      "recall": 0.2,
+      "f1-score": 0.06666666666666667,
+      "support": 5.0
+    }
+  },
+  "human13_suficiencia / nova_archived": {
+    "insuficiente": {
+      "precision": null,
+      "recall": null,
+      "f1-score": null,
+      "support": 0.0
+    },
+    "suficiente": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    }
+  },
+  "P0_24/all_preregistered / Nova2": {
+    "insuficiente": {
+      "precision": 1.0,
+      "recall": 0.9230769230769231,
+      "f1-score": 0.96,
+      "support": 13.0
+    },
+    "suficiente": {
+      "precision": 0.9166666666666666,
+      "recall": 1.0,
+      "f1-score": 0.9565217391304348,
+      "support": 11.0
+    },
+    "accuracy": 0.9583333333333334,
+    "macro avg": {
+      "precision": 0.9583333333333333,
+      "recall": 0.9615384615384616,
+      "f1-score": 0.9582608695652174,
+      "support": 24.0
+    },
+    "weighted avg": {
+      "precision": 0.9618055555555555,
+      "recall": 0.9583333333333334,
+      "f1-score": 0.9584057971014494,
+      "support": 24.0
+    }
+  },
+  "P0_24/all_preregistered / componentes": {
+    "insuficiente": {
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1-score": 0.6666666666666666,
+      "support": 1.0
+    },
+    "suficiente": {
+      "precision": null,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 1.0
+    },
+    "accuracy": 0.5,
+    "macro avg": {
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1-score": 0.3333333333333333,
+      "support": 2.0
+    },
+    "weighted avg": {
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1-score": 0.3333333333333333,
+      "support": 2.0
+    }
+  },
+  "P0_24/frozen_synthetic_specs_not_model_predictions / Nova2": {
+    "insuficiente": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6.0
+    },
+    "suficiente": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    }
+  },
+  "P0_24/new_hand_authored_fictional_rules_AI_provisional / Nova2": {
+    "insuficiente": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 4.0
+    },
+    "suficiente": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6.0
+    }
+  },
+  "P0_24/primary_publisher_CCBY4_minimal_excerpt / Nova2": {
+    "insuficiente": {
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.8,
+      "support": 3.0
+    },
+    "suficiente": {
+      "precision": 0.75,
+      "recall": 1.0,
+      "f1-score": 0.8571428571428571,
+      "support": 3.0
+    },
+    "accuracy": 0.8333333333333334,
+    "macro avg": {
+      "precision": 0.875,
+      "recall": 0.8333333333333333,
+      "f1-score": 0.8285714285714285,
+      "support": 6.0
+    },
+    "weighted avg": {
+      "precision": 0.875,
+      "recall": 0.8333333333333334,
+      "f1-score": 0.8285714285714286,
+      "support": 6.0
+    }
+  },
+  "P0_24/primary_publisher_CCBY4_minimal_excerpt / componentes": {
+    "insuficiente": {
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1-score": 0.6666666666666666,
+      "support": 1.0
+    },
+    "suficiente": {
+      "precision": null,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 1.0
+    },
+    "accuracy": 0.5,
+    "macro avg": {
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1-score": 0.3333333333333333,
+      "support": 2.0
+    },
+    "weighted avg": {
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1-score": 0.3333333333333333,
+      "support": 2.0
+    }
+  },
+  "challenge150_deteccion_incompatibilidad_clinical / v2": {
+    "compatible": {
+      "precision": 0.855072463768116,
+      "recall": 1.0,
+      "f1-score": 0.921875,
+      "support": 59.0
+    },
+    "incompatible": {
+      "precision": 1.0,
+      "recall": 0.6153846153846154,
+      "f1-score": 0.7619047619047619,
+      "support": 26.0
+    },
+    "accuracy": 0.8823529411764706,
+    "macro avg": {
+      "precision": 0.927536231884058,
+      "recall": 0.8076923076923077,
+      "f1-score": 0.8418898809523809,
+      "support": 85.0
+    },
+    "weighted avg": {
+      "precision": 0.8994032395566923,
+      "recall": 0.8823529411764706,
+      "f1-score": 0.8729429271708684,
+      "support": 85.0
+    }
+  },
+  "challenge150_deteccion_incompatibilidad_source / v2": {
+    "compatible": {
+      "precision": 0.5833333333333334,
+      "recall": 1.0,
+      "f1-score": 0.7368421052631579,
+      "support": 21.0
+    },
+    "incompatible": {
+      "precision": null,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 15.0
+    },
+    "accuracy": 0.5833333333333334,
+    "macro avg": {
+      "precision": 0.5833333333333334,
+      "recall": 0.5,
+      "f1-score": 0.3684210526315789,
+      "support": 36.0
+    },
+    "weighted avg": {
+      "precision": 0.5833333333333334,
+      "recall": 0.5833333333333334,
+      "f1-score": 0.4298245614035088,
+      "support": 36.0
+    }
+  },
+  "challenge150_deteccion_incompatibilidad_clinical / v3": {
+    "compatible": {
+      "precision": 0.855072463768116,
+      "recall": 1.0,
+      "f1-score": 0.921875,
+      "support": 59.0
+    },
+    "incompatible": {
+      "precision": 1.0,
+      "recall": 0.6153846153846154,
+      "f1-score": 0.7619047619047619,
+      "support": 26.0
+    },
+    "accuracy": 0.8823529411764706,
+    "macro avg": {
+      "precision": 0.927536231884058,
+      "recall": 0.8076923076923077,
+      "f1-score": 0.8418898809523809,
+      "support": 85.0
+    },
+    "weighted avg": {
+      "precision": 0.8994032395566923,
+      "recall": 0.8823529411764706,
+      "f1-score": 0.8729429271708684,
+      "support": 85.0
+    }
+  },
+  "challenge150_deteccion_incompatibilidad_source / v3": {
+    "compatible": {
+      "precision": 0.5833333333333334,
+      "recall": 1.0,
+      "f1-score": 0.7368421052631579,
+      "support": 21.0
+    },
+    "incompatible": {
+      "precision": null,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 15.0
+    },
+    "accuracy": 0.5833333333333334,
+    "macro avg": {
+      "precision": 0.5833333333333334,
+      "recall": 0.5,
+      "f1-score": 0.3684210526315789,
+      "support": 36.0
+    },
+    "weighted avg": {
+      "precision": 0.5833333333333334,
+      "recall": 0.5833333333333334,
+      "f1-score": 0.4298245614035088,
+      "support": 36.0
+    }
+  },
+  "query_multilabel24/baseline": {
+    "__ninguno__": {
+      "precision": 0.2727272727272727,
+      "recall": 1.0,
+      "f1-score": 0.42857142857142855,
+      "support": 3.0
+    },
+    "antibioterapia": {
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.8,
+      "support": 3.0
+    },
+    "caries": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 6.0
+    },
+    "cirugia_bucal": {
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1-score": 0.8571428571428571,
+      "support": 4.0
+    },
+    "farmacologia": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 1.0
+    },
+    "traumatologia": {
+      "precision": 1.0,
+      "recall": 0.7142857142857143,
+      "f1-score": 0.8333333333333334,
+      "support": 7.0
+    },
+    "micro avg": {
+      "precision": 0.64,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.6530612244897959,
+      "support": 24.0
+    },
+    "macro avg": {
+      "precision": 0.712121212121212,
+      "recall": 0.6051587301587301,
+      "f1-score": 0.5976190476190476,
+      "support": 24.0
+    },
+    "weighted avg": {
+      "precision": 0.8674242424242425,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.7061507936507937,
+      "support": 24.0
+    },
+    "samples avg": {
+      "precision": 0.6458333333333334,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.6527777777777778,
+      "support": 24.0
+    }
+  },
+  "query_multilabel24/NLI": {
+    "__ninguno__": {
+      "precision": 0.14285714285714285,
+      "recall": 1.0,
+      "f1-score": 0.25,
+      "support": 3.0
+    },
+    "antibioterapia": {
+      "precision": 0.6666666666666666,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.6666666666666666,
+      "support": 3.0
+    },
+    "caries": {
+      "precision": null,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 6.0
+    },
+    "cirugia_bucal": {
+      "precision": null,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 4.0
+    },
+    "farmacologia": {
+      "precision": null,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 1.0
+    },
+    "traumatologia": {
+      "precision": null,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 7.0
+    },
+    "micro avg": {
+      "precision": 0.20833333333333334,
+      "recall": 0.20833333333333334,
+      "f1-score": 0.20833333333333334,
+      "support": 24.0
+    },
+    "macro avg": {
+      "precision": 0.40476190476190477,
+      "recall": 0.27777777777777773,
+      "f1-score": 0.15277777777777776,
+      "support": 24.0
+    },
+    "weighted avg": {
+      "precision": 0.4047619047619047,
+      "recall": 0.20833333333333334,
+      "f1-score": 0.11458333333333333,
+      "support": 24.0
+    },
+    "samples avg": {
+      "precision": 0.20833333333333334,
+      "recall": 0.20833333333333334,
+      "f1-score": 0.20833333333333334,
+      "support": 24.0
+    }
+  },
+  "query_multilabel24/Qwen": {
+    "__ninguno__": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "antibioterapia": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "caries": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 6.0
+    },
+    "cirugia_bucal": {
+      "precision": 0.3076923076923077,
+      "recall": 1.0,
+      "f1-score": 0.47058823529411764,
+      "support": 4.0
+    },
+    "farmacologia": {
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1-score": 0.5,
+      "support": 1.0
+    },
+    "traumatologia": {
+      "precision": 1.0,
+      "recall": 0.14285714285714285,
+      "f1-score": 0.25,
+      "support": 7.0
+    },
+    "micro avg": {
+      "precision": 0.5769230769230769,
+      "recall": 0.625,
+      "f1-score": 0.6,
+      "support": 24.0
+    },
+    "macro avg": {
+      "precision": 0.7735042735042734,
+      "recall": 0.7738095238095238,
+      "f1-score": 0.6478758169934641,
+      "support": 24.0
+    },
+    "weighted avg": {
+      "precision": 0.8568376068376068,
+      "recall": 0.625,
+      "f1-score": 0.5888480392156863,
+      "support": 24.0
+    },
+    "samples avg": {
+      "precision": 0.5833333333333334,
+      "recall": 0.625,
+      "f1-score": 0.5972222222222222,
+      "support": 24.0
+    }
+  },
+  "query_multilabel24/Nova2": {
+    "__ninguno__": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "antibioterapia": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "caries": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6.0
+    },
+    "cirugia_bucal": {
+      "precision": 0.8,
+      "recall": 1.0,
+      "f1-score": 0.8888888888888888,
+      "support": 4.0
+    },
+    "farmacologia": {
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1-score": 0.6666666666666666,
+      "support": 1.0
+    },
+    "traumatologia": {
+      "precision": 1.0,
+      "recall": 0.8571428571428571,
+      "f1-score": 0.9230769230769231,
+      "support": 7.0
+    },
+    "micro avg": {
+      "precision": 0.92,
+      "recall": 0.9583333333333334,
+      "f1-score": 0.9387755102040817,
+      "support": 24.0
+    },
+    "macro avg": {
+      "precision": 0.8833333333333333,
+      "recall": 0.9761904761904762,
+      "f1-score": 0.9131054131054132,
+      "support": 24.0
+    },
+    "weighted avg": {
+      "precision": 0.9458333333333333,
+      "recall": 0.9583333333333334,
+      "f1-score": 0.9451566951566951,
+      "support": 24.0
+    },
+    "samples avg": {
+      "precision": 0.9375,
+      "recall": 0.9583333333333334,
+      "f1-score": 0.9444444444444443,
+      "support": 24.0
+    }
+  },
+  "nli_synthetic20/NLI": {
+    "contradiction": {
+      "precision": 0.6666666666666666,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.6666666666666666,
+      "support": 9.0
+    },
+    "entailment": {
+      "precision": 0.6666666666666666,
+      "recall": 0.75,
+      "f1-score": 0.7058823529411765,
+      "support": 8.0
+    },
+    "neutral": {
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.8,
+      "support": 3.0
+    },
+    "accuracy": 0.7,
+    "macro avg": {
+      "precision": 0.7777777777777777,
+      "recall": 0.6944444444444443,
+      "f1-score": 0.7241830065359478,
+      "support": 20.0
+    },
+    "weighted avg": {
+      "precision": 0.7166666666666666,
+      "recall": 0.7,
+      "f1-score": 0.7023529411764706,
+      "support": 20.0
+    }
+  },
+  "final12_oracle / Haiku4.5_native_JSON": {
+    "insuficiente": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 4.0
+    },
+    "suficiente": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 8.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    }
+  },
+  "final12_retrieved / Haiku4.5_native_JSON": {
+    "insuficiente": {
+      "precision": 0.75,
+      "recall": 1.0,
+      "f1-score": 0.8571428571428571,
+      "support": 3.0
+    },
+    "suficiente": {
+      "precision": 1.0,
+      "recall": 0.8888888888888888,
+      "f1-score": 0.9411764705882353,
+      "support": 9.0
+    },
+    "accuracy": 0.9166666666666666,
+    "macro avg": {
+      "precision": 0.875,
+      "recall": 0.9444444444444444,
+      "f1-score": 0.8991596638655461,
+      "support": 12.0
+    },
+    "weighted avg": {
+      "precision": 0.9375,
+      "recall": 0.9166666666666666,
+      "f1-score": 0.9201680672268907,
+      "support": 12.0
+    }
+  },
+  "micro6_fictional / haiku45_native_json": {
+    "insuficiente": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "suficiente": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6.0
+    }
+  },
+  "micro6_fictional / haiku45_strict_tool": {
+    "insuficiente": {
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.8,
+      "support": 3.0
+    },
+    "suficiente": {
+      "precision": 0.75,
+      "recall": 1.0,
+      "f1-score": 0.8571428571428571,
+      "support": 3.0
+    },
+    "accuracy": 0.8333333333333334,
+    "macro avg": {
+      "precision": 0.875,
+      "recall": 0.8333333333333333,
+      "f1-score": 0.8285714285714285,
+      "support": 6.0
+    },
+    "weighted avg": {
+      "precision": 0.875,
+      "recall": 0.8333333333333334,
+      "f1-score": 0.8285714285714286,
+      "support": 6.0
+    }
+  },
+  "micro6_fictional / haiku45_tool": {
+    "insuficiente": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "suficiente": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6.0
+    }
+  },
+  "micro6_fictional / nova2_tool": {
+    "insuficiente": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "suficiente": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6.0
+    }
+  },
+  "human13_local_generation / Qwen3:1.7B": {
+    "insuficiente": {
+      "precision": 0.23076923076923078,
+      "recall": 1.0,
+      "f1-score": 0.375,
+      "support": 3.0
+    },
+    "suficiente": {
+      "precision": null,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 10.0
+    },
+    "accuracy": 0.23076923076923078,
+    "macro avg": {
+      "precision": 0.23076923076923078,
+      "recall": 0.5,
+      "f1-score": 0.1875,
+      "support": 13.0
+    },
+    "weighted avg": {
+      "precision": 0.23076923076923075,
+      "recall": 0.23076923076923078,
+      "f1-score": 0.08653846153846154,
+      "support": 13.0
+    }
+  },
+  "P2_generation_6 / Nova2_Lite": {
+    "insuficiente": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "suficiente": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6.0
+    }
+  },
+  "P2_generation_neutral_6 / Nova2_Lite": {
+    "insuficiente": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "suficiente": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6.0
+    }
+  },
+  "P3_claims_relations/Nova2_Lite": {
+    "contradiction": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 9.0
+    },
+    "entailment": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 8.0
+    },
+    "neutral": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 20.0
+    }
+  },
+  "P3_claims_documental_relations/Nova2_Lite": {
+    "contradiction": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "entailment": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 9.0
+    },
+    "neutral": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    }
+  }
+}

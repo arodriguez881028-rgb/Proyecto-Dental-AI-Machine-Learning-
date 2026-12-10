@@ -1,0 +1,39 @@
+El protocolo clínico para el tercer molar impactado (muela del juicio) se fundamenta en la evaluación preoperatoria precisa, la selección personalizada de indicaciones quirúrgicas y la cirugía mínimamente invasiva, con el objetivo de eliminar el riesgo patológico mientras se preserva al máximo el hueso alveolar y los tejidos adyacentes. El consenso de expertos de 2026 y las guías clínicas de múltiples países coinciden en que: no todos los terceros molares impactados requieren extracción, solo aquellos con indicaciones claras (como pericoronaritis recurrente, caries, reabsorción radicular del segundo molar, quistes) deben ser intervenidos quirúrgicamente.
+Examen clínico: evaluar la apertura bucal, inflamación y supuración de tejidos blandos circundantes, presencia de caries en el tercer molar, y si hay dolor a la percusión o bolsas periodontales patológicas en el segundo molar adyacente.
+
+Examen radiográfico: la radiografía panorámica es el estándar básico para evaluar la dirección de impactación, profundidad y morfología radicular. Cuando la raíz se superpone estrechamente con el conducto alveolar inferior (distancia <2mm), o se sospecha una relación íntima con el seno maxilar, se debe realizar CBCT para un posicionamiento tridimensional preciso.
+
+Sistema de clasificación: los más utilizados clínicamente son la clasificación de Winter (según el ángulo del eje longitudinal) y la clasificación de Pell & Gregory (según la profundidad de impactación y el espacio con la rama mandibular).
+- Winter: la impactación mesioangular es la más común.
+- Pell & Gregory: Clase I/II/III representa el espacio entre el tercer molar y la rama mandibular de suficiente a insuficiente; Posición A/B/C representa la profundidad desde el plano oclusal hasta debajo de la línea cervical del segundo molar.
+Indicaciones recomendadas para cirugía (basadas en evidencia):
+- Pericoronaritis recurrente o infección odontogénica.
+- Caries del tercer molar no restaurable, o caries en la cara distal del segundo molar causada por el tercer molar.
+- Reabsorción radicular externa del segundo molar causada por presión del tercer molar.
+- Presencia de quiste odontogénico o tumor relacionado con el folículo pericoronal.
+- Interferencia con cirugía ortognática o cirugía de reconstrucción, o que afecte la reducción de fracturas mandibulares.
+- Pacientes con inmunodeficiencia o que serán sometidos a radioterapia de cabeza y cuello (extracción profiláctica para eliminar focos de infección).
+Situaciones que generalmente no requieren cirugía:
+- Tercer molar completamente erupcionado, en oclusión normal, sin caries ni enfermedad periodontal, y sin síntomas.
+- Impactación profunda asintomática sin signos de patología en el segundo molar adyacente ni quistes, puede optarse por observación y seguimiento periódico.
+- Nota importante: la extracción profilática de terceros molares impactados para "prevenir el apiñamiento de incisivos" no está respaldada por evidencia; las guías señalan que la extracción no previene ni corrige el apiñamiento de incisivos.
+Anestesia: el bloqueo del nervio alveolar inferior es la primera elección para terceros molares mandibulares, pudiendo complementarse con bloqueo del nervio bucal y lingual.
+
+Diseño del colgajo: se recomienda principalmente el colgajo envolvente (incisión desde la cara distal del segundo molar hacia distal). Si se necesita mayor exposición, puede agregarse una incisión de descarga vertical. Al levantar el colgajo, preservar 2-3mm de tejido blando hacia el lado lingual, evitando la disección extensa del periostio lingual para prevenir lesión del nervio lingual.
+
+Extracción ósea y odontosección:
+- Utilizar fresa de alta velocidad con irrigación copiosa de solución salina para eliminar el hueso oclusal y vestibular que bloquea la salida, evitando la eliminación de hueso en la pared lingual.
+- Priorizar la odontosección sobre la extracción ósea extensa: según la dirección de impactación, seleccionar sección longitudinal, sección coronal (separación corona-raíz) o sección en T para reducir la resistencia y la cantidad de hueso eliminado.
+Manejo del alvéolo: tras la extracción del diente, curetear el folículo pericoronal y los restos, irrigar abundantemente con solución salina. Si el defecto óseo es grande o existe riesgo de exposición radicular del segundo molar, puede considerarse la colocación de material de injerto óseo o CGF (concentrado de factores de crecimiento) para preservar la altura de la cresta alveolar.
+
+Sutura: sutura sin tensión para lograr cierre primario, evitando dejar cavidades óseas expuestas que aumenten el riesgo de infección.
+Medicación profiláctica: para cirugías complejas o pacientes con alto riesgo de infección, se puede administrar amoxicilina u otro antibiótico 30-60 minutos antes de la cirugía; después de la operación, usar de forma rutinaria antiinflamatorios no esteroideos (AINEs) para el dolor.
+
+Instrucciones postoperatorias: compresión con gasa durante 30-60 minutos, hielo local en las primeras 24 horas, dieta blanda y fría, evitar enjuagues vigorosos y succión con pajita.
+
+Complicaciones comunes y manejo:
+- Osteítis alveolar (alveolitis seca): la complicación más común, se manifiesta como dolor intenso y coágulo sanguíneo ausente en el alvéolo 2-3 días después de la cirugía. Requiere curetaje del alvéolo, irrigación con solución salina y colocación de gasa con eugenol o apósito yodofórmico.
+- Lesión del nervio alveolar inferior/lingual: puede causar adormecimiento temporal o permanente del labio inferior o la lengua. La clave es la prevención (posicionamiento preciso, evitar presión excesiva hacia el lado lingual), la mayoría de las parestesias temporales se recuperan espontáneamente en 6 meses.
+- Sangrado: compresión local con gasa, si es arterial puede requerir electrocoagulación o sutura. Para pacientes que toman anticoagulantes, decidir si suspender el medicamento según el riesgo de tromboembolismo y el riesgo hemorrágico.
+Resumen: el protocolo para el tercer molar impactado es una decisión clínica basada en evidencia, no la extracción rutinaria de "todas las muelas del juicio". La evaluación preoperatoria (clasificación + CBCT) determina la dificultad, la cirugía utiliza técnicas mínimamente invasivas (colgajo pequeño + odontosección), y el postoperatorio se centra en la prevención de infecciones y protección nerviosa. Para terceros molares asintomáticos, sin signos patológicos y con relaciones anatómicas complejas, la observación periódica es una opción razonable.
+

@@ -1,0 +1,30 @@
+{
+  "N_images": 50,
+  "confidence_threshold": 0.25,
+  "IoU_threshold": 0.5,
+  "matching": "score descending; unused GT, same pathology, IoU>=.5, without FDI restriction",
+  "matched_pathology_boxes": 188,
+  "correct_quadrant_among_matched": 186,
+  "wrong_quadrant_among_matched": 2,
+  "correct_tooth_among_matched": 186,
+  "quadrant_fraction_conditional": 0.9893617021276596,
+  "tooth_fraction_conditional": 0.9893617021276596,
+  "not_overall_accuracy": true,
+  "independent": false,
+  "errors": [
+    {
+      "image_id": 186,
+      "predicted_fdi": "48",
+      "reference_fdi": "38",
+      "pathology": "deep_caries",
+      "IoU": 0.9513866197471698
+    },
+    {
+      "image_id": 683,
+      "predicted_fdi": "44",
+      "reference_fdi": "34",
+      "pathology": "caries",
+      "IoU": 0.8260478205640345
+    }
+  ]
+}

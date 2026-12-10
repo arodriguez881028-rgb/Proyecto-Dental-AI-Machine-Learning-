@@ -1,0 +1,495 @@
+{
+  "status": "public_unlabelled_validation_available_original_training_missing",
+  "public_validation_available": true,
+  "archive_path": "~/Downloads/validation_data.zip",
+  "archive_sha256": "6370bb4f1024bd610cde13242a465cb2eff195fc02f56ac22126555e7edc7bc3",
+  "source_url": "https://zenodo.org/records/7812323",
+  "source_name": "DENTEX Challenge 2023, Sezgin Er and contributors",
+  "license": "CC BY 4.0",
+  "local_image_count": 51,
+  "unique_image_count": 50,
+  "annotation_files": [],
+  "labels_available": false,
+  "class_distribution_verified": null,
+  "corrupt_images": [],
+  "exact_duplicate_groups": [
+    [
+      "validation_data/quadrant_enumeration_disease/xrays/.ipynb_checkpoints/val_0-checkpoint.png",
+      "validation_data/quadrant_enumeration_disease/xrays/val_0.png"
+    ]
+  ],
+  "split_local": "official validation images, no ground truth in downloaded archive",
+  "original_training_available": false,
+  "train_validation_test_counts": {
+    "original_train": null,
+    "downloaded_unlabelled_validation": 51,
+    "final_test": null
+  },
+  "patient_identifiers": null,
+  "patient_leakage_excluded": false,
+  "cross_partition_duplicates_excluded": false,
+  "test_opened": false,
+  "human_ground_truth_created": false,
+  "dimensions": {
+    "2872x1504": 9,
+    "1976x976": 4,
+    "2874x1316": 1,
+    "2884x1504": 2,
+    "2794x1316": 2,
+    "2967x1316": 2,
+    "2728x1316": 1,
+    "2892x1316": 1,
+    "2870x1316": 1,
+    "3076x1536": 1,
+    "3003x1316": 1,
+    "2860x1316": 1,
+    "2912x1316": 1,
+    "2704x1316": 1,
+    "2745x1316": 1,
+    "3004x1316": 1,
+    "2782x1316": 1,
+    "2954x1316": 1,
+    "2747x1316": 1,
+    "2987x1316": 1,
+    "2959x1316": 2,
+    "2978x1316": 1,
+    "3000x1316": 1,
+    "2942x1316": 1,
+    "2804x1504": 1,
+    "2797x1316": 1,
+    "2868x1504": 1,
+    "2744x1316": 1,
+    "2883x1316": 1,
+    "2829x1316": 1,
+    "2846x1316": 1,
+    "2836x1316": 1,
+    "2970x1316": 1,
+    "2930x1316": 1,
+    "2822x1316": 1,
+    "2741x1316": 1
+  },
+  "images": [
+    {
+      "member": "validation_data/quadrant_enumeration_disease/xrays/.ipynb_checkpoints/val_0-checkpoint.png",
+      "sha256": "1a27e2512fad07eed9bb1ac09b075d4ec131cdc631d1ea55962c2c8007ef5f74",
+      "width": 2872,
+      "height": 1504,
+      "format": "PNG",
+      "bytes": 5127345
+    },
+    {
+      "member": "validation_data/quadrant_enumeration_disease/xrays/val_0.png",
+      "sha256": "1a27e2512fad07eed9bb1ac09b075d4ec131cdc631d1ea55962c2c8007ef5f74",
+      "width": 2872,
+      "height": 1504,
+      "format": "PNG",
+      "bytes": 5127345
+    },
+    {
+      "member": "validation_data/quadrant_enumeration_disease/xrays/val_1.png",
+      "sha256": "86571d357cb9367b617706c9ae5236fa33fd35c8c324d7d5c6d737020a5d81d6",
+      "width": 1976,
+      "height": 976,
+      "format": "PNG",
+      "bytes": 2977970
+    },
+    {
+      "member": "validation_data/quadrant_enumeration_disease/xrays/val_10.png",
+      "sha256": "71789247c6c611836e992c5e0d45f810de4d032500b9aec8d9dba37cd955072b",
+      "width": 2874,
+      "height": 1316,
+      "format": "PNG",
+      "bytes": 3472106
+    },
+    {
+      "member": "validation_data/quadrant_enumeration_disease/xrays/val_11.png",
+      "sha256": "9e334d584631fcca898ed75ed9923648088859ff49a2d58a9031f8ffb1eaf427",
+      "width": 2884,
+      "height": 1504,
+      "format": "PNG",
+      "bytes": 4938903
+    },
+    {
+      "member": "validation_data/quadrant_enumeration_disease/xrays/val_12.png",
+      "sha256": "6c461ec61f591a060881b7325970ce7c01b2a57c0c33e37c24eb67bbaa9149e7",
+      "width": 2794,
+      "height": 1316,
+      "format": "PNG",
+      "bytes": 2960203
+    },
+    {
+      "member": "validation_data/quadrant_enumeration_disease/xrays/val_13.png",
+      "sha256": "eeda75fe7c73ec309cc7b13c6cc7799f96b388c46d489a5bafa962b1e50ed83c",
+      "width": 2967,
+      "height": 1316,
+      "format": "PNG",
+      "bytes": 3544439
+    },
+    {
+      "member": "validation_data/quadrant_enumeration_disease/xrays/val_14.png",
+      "sha256": "11dd00111c50cc6842695bdcb2de84e90f19e62a9e2fa31cde1a3d9a69c889c9",
+      "width": 2728,
+      "height": 1316,
+      "format": "PNG",
+      "bytes": 3493801
+    },
+    {
+      "member": "validation_data/quadrant_enumeration_disease/xrays/val_15.png",
+      "sha256": "6d22796019f8863b10f1eef5b06b768561e15e99b67b12f72699a970180b4573",
+      "width": 2892,
+      "height": 1316,
+      "format": "PNG",
+      "bytes": 3808224
+    },
+    {
+      "member": "validation_data/quadrant_enumeration_disease/xrays/val_16.png",
+      "sha256": "38333173fb96e16fb581f48f463c363ed45259565ab899275ce73701002a1010",
+      "width": 2870,
+      "height": 1316,
+      "format": "PNG",
+      "bytes": 3238869
+    },
+    {
+      "member": "validation_data/quadrant_enumeration_disease/xrays/val_17.png",
+      "sha256": "da954ba6f6dd21ea133320f34fae889f3c7625ae8992f810c5cb4dbe0cb472fc",
+      "width": 3076,
+      "height": 1536,
+      "format": "PNG",
+      "bytes": 4517541
+    },
+    {
+      "member": "validation_data/quadrant_enumeration_disease/xrays/val_18.png",
+      "sha256": "84a04df1afcd4a51055d8a60c4522665320e5cce36aa0cce10618391aca57a5c",
+      "width": 3003,
+      "height": 1316,
+      "format": "PNG",
+      "bytes": 3969723
+    },
+    {
+      "member": "validation_data/quadrant_enumeration_disease/xrays/val_19.png",
+      "sha256": "2813127a2d7ffe41475ab025524930e659c876e0ae0ee346f49bdaf6b3b45b21",
+      "width": 2872,
+      "height": 1504,
+      "format": "PNG",
+      "bytes": 5554286
+    },
+    {
+      "member": "validation_data/quadrant_enumeration_disease/xrays/val_2.png",
+      "sha256": "22736273675e2dd2f8d7469ef1efaaf8f9987fc16ff73f597375ab11b29b672c",
+      "width": 1976,
+      "height": 976,
+      "format": "PNG",
+      "bytes": 2275752
+    },
+    {
+      "member": "validation_data/quadrant_enumeration_disease/xrays/val_20.png",
+      "sha256": "fb715ef972e1e15139d41125fd804c81eb54f45f64689d9d6445dd18b4506929",
+      "width": 2967,
+      "height": 1316,
+      "format": "PNG",
+      "bytes": 3774885
+    },
+    {
+      "member": "validation_data/quadrant_enumeration_disease/xrays/val_21.png",
+      "sha256": "3b6a947d6174d7d893a1c15c81e3399c1e6ab91adde599d4962fb6f2f04103c4",
+      "width": 2860,
+      "height": 1316,
+      "format": "PNG",
+      "bytes": 3139314
+    },
+    {
+      "member": "validation_data/quadrant_enumeration_disease/xrays/val_22.png",
+      "sha256": "f6391226931ffcbc767828118383932295d964990102a1fcdc70c5846f54f0cf",
+      "width": 2912,
+      "height": 1316,
+      "format": "PNG",
+      "bytes": 3807073
+    },
+    {
+      "member": "validation_data/quadrant_enumeration_disease/xrays/val_23.png",
+      "sha256": "948637ec9a8a251e556a665e6d1173271231b06c6da5682b47c3e53e258963f4",
+      "width": 2704,
+      "height": 1316,
+      "format": "PNG",
+      "bytes": 3112960
+    },
+    {
+      "member": "validation_data/quadrant_enumeration_disease/xrays/val_24.png",
+      "sha256": "5ce16e82e6412ffcf6caacee8e03fa22984d65a38400f1985278012c8d8a6c56",
+      "width": 2745,
+      "height": 1316,
+      "format": "PNG",
+      "bytes": 3567871
+    },
+    {
+      "member": "validation_data/quadrant_enumeration_disease/xrays/val_25.png",
+      "sha256": "2131c9d78eb85fa67305b8cef0218bfb7431998413334407b264e7c08d238c02",
+      "width": 3004,
+      "height": 1316,
+      "format": "PNG",
+      "bytes": 4117516
+    },
+    {
+      "member": "validation_data/quadrant_enumeration_disease/xrays/val_26.png",
+      "sha256": "0b822730394f1cb138079556d38b80af8392abc6af15d1b396197682b622e5fb",
+      "width": 2782,
+      "height": 1316,
+      "format": "PNG",
+      "bytes": 2969586
+    },
+    {
+      "member": "validation_data/quadrant_enumeration_disease/xrays/val_27.png",
+      "sha256": "8b243265abec5ef8cc45b6d100a9a011655e3cc3bb2c631912e8a10673b9dc27",
+      "width": 2872,
+      "height": 1504,
+      "format": "PNG",
+      "bytes": 4858892
+    },
+    {
+      "member": "validation_data/quadrant_enumeration_disease/xrays/val_28.png",
+      "sha256": "472a01e09943bef88e8707651cfad561e40f2dd8f723200d91785ab59805dbcb",
+      "width": 2872,
+      "height": 1504,
+      "format": "PNG",
+      "bytes": 5356590
+    },
+    {
+      "member": "validation_data/quadrant_enumeration_disease/xrays/val_29.png",
+      "sha256": "48fb00175a5a8a3582a9f182b2551f98d3ac9afe37303a3f38ebd4226237f179",
+      "width": 2954,
+      "height": 1316,
+      "format": "PNG",
+      "bytes": 3822925
+    },
+    {
+      "member": "validation_data/quadrant_enumeration_disease/xrays/val_3.png",
+      "sha256": "8686a2ca3a3f42bc3a8d6e4c54c752b4c20a9af95d696ab9dcd8137730dc5ab1",
+      "width": 2872,
+      "height": 1504,
+      "format": "PNG",
+      "bytes": 6534460
+    },
+    {
+      "member": "validation_data/quadrant_enumeration_disease/xrays/val_30.png",
+      "sha256": "ef3d5f49f437c6aa5e7da0cbd86c6cdd87f9e5c7483295786235e4dd3994f389",
+      "width": 2872,
+      "height": 1504,
+      "format": "PNG",
+      "bytes": 5583595
+    },
+    {
+      "member": "validation_data/quadrant_enumeration_disease/xrays/val_31.png",
+      "sha256": "470825a0ae34769b638cd6e05aabbbcf55b3268b74fa700a40e58e9729145717",
+      "width": 2872,
+      "height": 1504,
+      "format": "PNG",
+      "bytes": 4915876
+    },
+    {
+      "member": "validation_data/quadrant_enumeration_disease/xrays/val_32.png",
+      "sha256": "f0eabfbbdb58efaedd88d5e7a7a8cc7cac0d90a0e79a1cedf6aa91660a24e6c4",
+      "width": 2747,
+      "height": 1316,
+      "format": "PNG",
+      "bytes": 3639058
+    },
+    {
+      "member": "validation_data/quadrant_enumeration_disease/xrays/val_33.png",
+      "sha256": "a215899fe48d0bbc9c499b76bed8f2e5c39a92d4fe85c62c871eab0c41ef2808",
+      "width": 2987,
+      "height": 1316,
+      "format": "PNG",
+      "bytes": 4157471
+    },
+    {
+      "member": "validation_data/quadrant_enumeration_disease/xrays/val_34.png",
+      "sha256": "96066f51e58e90c73d51e6a4136d5a4fe02053dcac5cd2ad2123329da9a5960b",
+      "width": 2959,
+      "height": 1316,
+      "format": "PNG",
+      "bytes": 4407365
+    },
+    {
+      "member": "validation_data/quadrant_enumeration_disease/xrays/val_35.png",
+      "sha256": "aa10275da8cb4fd407d035d255e6355a2a347a3f8e8c64d8f69feb1b58b89f8e",
+      "width": 2978,
+      "height": 1316,
+      "format": "PNG",
+      "bytes": 4030467
+    },
+    {
+      "member": "validation_data/quadrant_enumeration_disease/xrays/val_36.png",
+      "sha256": "9d37506dfe4c95c514fe09424489e9b2374afc8dcac724146aab8d0f8b5e2634",
+      "width": 1976,
+      "height": 976,
+      "format": "PNG",
+      "bytes": 1843637
+    },
+    {
+      "member": "validation_data/quadrant_enumeration_disease/xrays/val_37.png",
+      "sha256": "4a36adae4fa1edb54946d534b84c835c2dad5987bef24156b467b2096ad34d13",
+      "width": 3000,
+      "height": 1316,
+      "format": "PNG",
+      "bytes": 4423920
+    },
+    {
+      "member": "validation_data/quadrant_enumeration_disease/xrays/val_38.png",
+      "sha256": "f78722292a65a27cbed8fb3ba2a13c61a28032fc8316777d83c74d5441c35dd6",
+      "width": 2942,
+      "height": 1316,
+      "format": "PNG",
+      "bytes": 3741660
+    },
+    {
+      "member": "validation_data/quadrant_enumeration_disease/xrays/val_39.png",
+      "sha256": "fab94549b7da2de58cee29d71eb28512fe06bd0bf28d54735c816d4d2fa6ec3f",
+      "width": 2804,
+      "height": 1504,
+      "format": "PNG",
+      "bytes": 4654494
+    },
+    {
+      "member": "validation_data/quadrant_enumeration_disease/xrays/val_4.png",
+      "sha256": "c6bf9b531e70d2d6cb195b187467dff9749d04da467f9729e1a5d4d544ec396e",
+      "width": 2794,
+      "height": 1316,
+      "format": "PNG",
+      "bytes": 2861586
+    },
+    {
+      "member": "validation_data/quadrant_enumeration_disease/xrays/val_40.png",
+      "sha256": "3634a4a696b8c9a93fd849415aa7664894c27a01a01b6a3db36b888166028054",
+      "width": 2797,
+      "height": 1316,
+      "format": "PNG",
+      "bytes": 3364084
+    },
+    {
+      "member": "validation_data/quadrant_enumeration_disease/xrays/val_41.png",
+      "sha256": "007cb09503cc6c85aac1391ae1432ed908195f199f357dab7b569593b48e64da",
+      "width": 2868,
+      "height": 1504,
+      "format": "PNG",
+      "bytes": 4491869
+    },
+    {
+      "member": "validation_data/quadrant_enumeration_disease/xrays/val_42.png",
+      "sha256": "f6663ce197638003b060b5a48697e820888ff3752dd6da114ec027dbb7dde351",
+      "width": 1976,
+      "height": 976,
+      "format": "PNG",
+      "bytes": 2865050
+    },
+    {
+      "member": "validation_data/quadrant_enumeration_disease/xrays/val_43.png",
+      "sha256": "fa3557f7d3a97048e231d9e1dc4043e661a8dfa77a1c1618d21783b89a55c95c",
+      "width": 2872,
+      "height": 1504,
+      "format": "PNG",
+      "bytes": 5520076
+    },
+    {
+      "member": "validation_data/quadrant_enumeration_disease/xrays/val_44.png",
+      "sha256": "98e25231f0576d5a354ef4289b5df82f296e605fa6ea3ccafb23764644904a39",
+      "width": 2744,
+      "height": 1316,
+      "format": "PNG",
+      "bytes": 3164890
+    },
+    {
+      "member": "validation_data/quadrant_enumeration_disease/xrays/val_45.png",
+      "sha256": "fd00438ded03ebfb53cdaf76d4eebee898625ed93090d88cac870120873936c7",
+      "width": 2884,
+      "height": 1504,
+      "format": "PNG",
+      "bytes": 5344741
+    },
+    {
+      "member": "validation_data/quadrant_enumeration_disease/xrays/val_46.png",
+      "sha256": "4ec2eb78d658cb3304fed91e1f454e5fb28708c7ef5dbe3ec0bd10b3db838588",
+      "width": 2883,
+      "height": 1316,
+      "format": "PNG",
+      "bytes": 3582848
+    },
+    {
+      "member": "validation_data/quadrant_enumeration_disease/xrays/val_47.png",
+      "sha256": "30cd41207821595ba78542a1f8f83570f9e337e708352110e49a95b2c490f80e",
+      "width": 2829,
+      "height": 1316,
+      "format": "PNG",
+      "bytes": 3661979
+    },
+    {
+      "member": "validation_data/quadrant_enumeration_disease/xrays/val_48.png",
+      "sha256": "2142357babc1245be7bb21add3468204ea7beb710179204ccebb062877f250f6",
+      "width": 2846,
+      "height": 1316,
+      "format": "PNG",
+      "bytes": 3344767
+    },
+    {
+      "member": "validation_data/quadrant_enumeration_disease/xrays/val_49.png",
+      "sha256": "e4c7f9b01e830dbca10df0fef9117d543fd02f3ee0e3cbba33e8480574c6762f",
+      "width": 2836,
+      "height": 1316,
+      "format": "PNG",
+      "bytes": 3403253
+    },
+    {
+      "member": "validation_data/quadrant_enumeration_disease/xrays/val_5.png",
+      "sha256": "b3761aab71c17677795c67d22bd91994ead8dc04d7e17eb62caaf62000de7488",
+      "width": 2970,
+      "height": 1316,
+      "format": "PNG",
+      "bytes": 3974099
+    },
+    {
+      "member": "validation_data/quadrant_enumeration_disease/xrays/val_6.png",
+      "sha256": "2d30c1d2ac74a64d9819488354ba5383e475af919923f48ed7ac59ce60e1b5bb",
+      "width": 2930,
+      "height": 1316,
+      "format": "PNG",
+      "bytes": 3602320
+    },
+    {
+      "member": "validation_data/quadrant_enumeration_disease/xrays/val_7.png",
+      "sha256": "a003e9174124189f1cb71ba8029dbdf654c99436c575f6519b30d8bd1aa8e40a",
+      "width": 2959,
+      "height": 1316,
+      "format": "PNG",
+      "bytes": 3577874
+    },
+    {
+      "member": "validation_data/quadrant_enumeration_disease/xrays/val_8.png",
+      "sha256": "3f72c8ecd86998e278e44ba6f1c247b027529e522bb4a5cfacf72475cc0f443e",
+      "width": 2822,
+      "height": 1316,
+      "format": "PNG",
+      "bytes": 3362971
+    },
+    {
+      "member": "validation_data/quadrant_enumeration_disease/xrays/val_9.png",
+      "sha256": "7f1abac5ca3f2c428a5f4dc30e5050449a94ad98a8cf8998cd38ce9be75b585b",
+      "width": 2741,
+      "height": 1316,
+      "format": "PNG",
+      "bytes": 3456416
+    }
+  ],
+  "limitations": [
+    "Validation pública disponible sin etiquetas",
+    "El entrenamiento original y sus particiones siguen ausentes",
+    "No se puede descartar que estos modelos hayan usado estas imágenes antes",
+    "No se deducen pacientes del nombre de archivo",
+    "Solo se auditan duplicados exactos dentro del ZIP, no entre particiones ni semánticos"
+  ],
+  "demo_source": {
+    "archive_path": "~/Downloads/validation_data.zip",
+    "member": "validation_data/quadrant_enumeration_disease/xrays/.ipynb_checkpoints/val_0-checkpoint.png",
+    "sha256": "1a27e2512fad07eed9bb1ac09b075d4ec131cdc631d1ea55962c2c8007ef5f74",
+    "source_url": "https://zenodo.org/records/7812323",
+    "license": "CC BY 4.0"
+  }
+}

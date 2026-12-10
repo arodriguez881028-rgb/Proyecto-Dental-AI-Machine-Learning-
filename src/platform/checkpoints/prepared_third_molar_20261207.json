@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-07",
+  "answer_number": 3,
+  "title": "Protocolo para terceros molares incluidos",
+  "source": "Adjunto proporcionado por el usuario",
+  "source_preserved_verbatim": true,
+  "text_file": "prepared_answers/terceros_molares_incluidos.txt",
+  "text_sha256": "2fdac8d62af0b8e987473cd0bb18241a71567f77d22c3b5e8b25a9da19fc5c77",
+  "local_generation_required": false,
+  "included_in_rag_index": false,
+  "clinical_validation": false,
+  "editorial_notes": "Atribución a consenso de 2026 no verificada; observaciones sobre CBCT y alveolitis separadas del texto original, con fuentes SECIB y SDCEP.",
+  "protected_code_unchanged": {
+    "generation_guard.py": true,
+    "clinical_review_store.py": true,
+    "rag_app.py": true,
+    "hybrid_retriever.py": true
+  },
+  "frontend_health": "ok",
+  "tests_log": "platform/checkpoints/prepared_third_molar_tests_20261207.log"
+}

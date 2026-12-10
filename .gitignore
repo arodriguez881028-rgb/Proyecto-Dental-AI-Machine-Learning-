@@ -1,0 +1,23 @@
+# Secretos y entornos
+.env
+.venv/
+.venv-*/
+.runtime/
+__pycache__/
+*.py[cod]
+.DS_Store
+.pytest_cache/
+
+# Material con derechos de terceros o clínico: no se redistribuye
+src/data/protocolos/*.pdf
+src/data/*.sqlite3
+src/data/*.sqlite3-*
+src/data/holdout*
+src/data/review_packets/
+backups/
+radiografias/
+*.zip
+
+# Salidas de generación con extractos del corpus: no se publican
+src/platform/checkpoints/local_generation/
+src/platform/checkpoints/offline_documentary_example.json

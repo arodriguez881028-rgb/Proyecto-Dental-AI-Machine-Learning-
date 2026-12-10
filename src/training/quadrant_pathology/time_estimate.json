@@ -1,0 +1,22 @@
+{
+  "benchmark_run": "training/quadrant_pathology/runs/benchmark_mps_01/progress.json",
+  "measured_training_images": 32,
+  "measured_val_images": 16,
+  "first_epoch_wall_seconds": 30.493627833988285,
+  "steady_training_batch_mean_seconds": 0.1381775712519205,
+  "full_train_images": 564,
+  "full_val_images": 141,
+  "estimated_epoch_seconds": 109.36965018608316,
+  "max_epochs": 30,
+  "estimated_base_minutes": 54.68482509304158,
+  "reported_range_minutes": [
+    45,
+    75
+  ],
+  "assumptions": [
+    "same MPS device, frozen backbone10layers, batch1,640maxside",
+    "validation extrapolated from16images; final time depends on thermal throttling and early stopping",
+    "first setup/graph compilation excluded from steady batch mean"
+  ],
+  "checkpoint_source": "06_dental_gpu_v5_final-2__last"
+}

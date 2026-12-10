@@ -1,0 +1,75 @@
+{
+  "status": "ok",
+  "model_id": "quad16_yolov8s_finetuned",
+  "model_sha256": "aeadd75d12f7394ea2fb39ee4ab476de573f52528a05cb9a97f4b93318824bc9",
+  "classes": {
+    "0": "Q1_Impacted",
+    "1": "Q1_Caries",
+    "2": "Q1_Periapical_Lesion",
+    "3": "Q1_Deep_Caries",
+    "4": "Q2_Impacted",
+    "5": "Q2_Caries",
+    "6": "Q2_Periapical_Lesion",
+    "7": "Q2_Deep_Caries",
+    "8": "Q3_Impacted",
+    "9": "Q3_Caries",
+    "10": "Q3_Periapical_Lesion",
+    "11": "Q3_Deep_Caries",
+    "12": "Q4_Impacted",
+    "13": "Q4_Caries",
+    "14": "Q4_Periapical_Lesion",
+    "15": "Q4_Deep_Caries"
+  },
+  "detections": [
+    {
+      "class_id": 13,
+      "class_name": "Caries",
+      "score": 0.9246998429298401,
+      "xyxy": [
+        734.505615234375,
+        795.4553833007812,
+        1046.4371337890625,
+        1049.722900390625
+      ],
+      "model_class_name": "Q4_Caries",
+      "quadrant_id": 4,
+      "tooth_fdi": null,
+      "location_method": "direct_quadrant_pathology_model",
+      "quadrant_status": "Cuadrante y patolog\u00eda predichos directamente por el modelo; sin FDI"
+    },
+    {
+      "class_id": 11,
+      "class_name": "Deep_Caries",
+      "score": 0.4419794976711273,
+      "xyxy": [
+        1765.9932861328125,
+        841.3209228515625,
+        1885.6373291015625,
+        1133.1785888671875
+      ],
+      "model_class_name": "Q3_Deep_Caries",
+      "quadrant_id": 3,
+      "tooth_fdi": null,
+      "location_method": "direct_quadrant_pathology_model",
+      "quadrant_status": "Cuadrante y patolog\u00eda predichos directamente por el modelo; sin FDI"
+    }
+  ],
+  "image_size": [
+    2872,
+    1504
+  ],
+  "confidence_threshold": 0.25,
+  "NMS_IoU": 0.7,
+  "device": "cpu",
+  "cpu_fallback": false,
+  "model_load_seconds": 0.3015384580066893,
+  "inference_seconds": 3.12150824998389,
+  "clinical_validation": false,
+  "image_saved": false,
+  "localization": {
+    "model_id": "quad16_yolov8s_finetuned",
+    "method": "direct_quadrant_pathology_class",
+    "validated_clinically": false
+  },
+  "total_worker_seconds": 6.897007084015058
+}

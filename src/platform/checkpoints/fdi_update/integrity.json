@@ -1,0 +1,49 @@
+{
+  "original_worker_unchanged": true,
+  "models": [
+    {
+      "model_id": "02_modelo1_fdi_panoramicas-2",
+      "sha256": "68486c461345fa5a29301f98d6ce46ed3f5297291250872b1eeef3548a5ec9d8",
+      "unchanged": true
+    },
+    {
+      "model_id": "03_detector_fdi_panoramicas-4",
+      "sha256": "dc51746cf5223245ac6d06a6be20c0659dd0686b91b239fbce912e924b5a9b2f",
+      "unchanged": true
+    },
+    {
+      "model_id": "12_modelo1_fdi-2",
+      "sha256": "f3c85f34d033e3e98ccb2275a517c7aa948be9e3d9443ca8b7c943658bb7e349",
+      "unchanged": true
+    },
+    {
+      "model_id": "13_modelo1_fdi-3",
+      "sha256": "3dc8f9826c3055983601f251b97b9b791ddba0a437097d0918b69d541a30a1de",
+      "unchanged": true
+    },
+    {
+      "model_id": "17_modelo1_fdi_small",
+      "sha256": "c431a7d12adb55560efe583ef38a22bc864bf19937f8edfe268b64139d6d47d5",
+      "unchanged": true
+    },
+    {
+      "model_id": "19_modelo1_fdi",
+      "sha256": "3d7176da5602b9a8c00b82c239d69cbaad72689c47bc69a05f204dc1ff7a7ebb",
+      "unchanged": true
+    },
+    {
+      "model_id": "20_yolo_dentex_fdi_patologia-4",
+      "sha256": "3f783f6e26262bd96cda7ffca3cc39737c65f02f66be7f3025f065fb404729fe",
+      "unchanged": true
+    }
+  ],
+  "new_models_trained": false,
+  "original_dataset_modified": false,
+  "medical_images_saved_or_transmitted": false,
+  "test_holdout_accessed": false,
+  "predictions_fused_in_current_app": false,
+  "evaluated_FDI_models": 6,
+  "FDI_images_each": 20,
+  "joint_images": 50,
+  "clinical_validation": false
+}

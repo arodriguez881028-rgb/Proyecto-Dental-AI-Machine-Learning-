@@ -1,0 +1,19 @@
+metric,value,numerator,denominator,N_images,scope,reason
+mAP50,NA,NA,NA,NA,independent_validation,No existe validación independiente etiquetada; referencias públicas de training se evalúan aparte como exploratorias
+mAP50_95,NA,NA,NA,NA,independent_validation,No existe validación independiente etiquetada; referencias públicas de training se evalúan aparte como exploratorias
+AP_per_class,NA,NA,NA,NA,independent_validation,No existe validación independiente etiquetada; referencias públicas de training se evalúan aparte como exploratorias
+Precision,NA,NA,NA,NA,independent_validation,No existe validación independiente etiquetada; referencias públicas de training se evalúan aparte como exploratorias
+Recall,NA,NA,NA,NA,independent_validation,No existe validación independiente etiquetada; referencias públicas de training se evalúan aparte como exploratorias
+F1,NA,NA,NA,NA,independent_validation,No existe validación independiente etiquetada; referencias públicas de training se evalúan aparte como exploratorias
+F2,NA,NA,NA,NA,independent_validation,No existe validación independiente etiquetada; referencias públicas de training se evalúan aparte como exploratorias
+IoU,NA,NA,NA,NA,independent_validation,No existe validación independiente etiquetada; referencias públicas de training se evalúan aparte como exploratorias
+TP,NA,NA,NA,NA,independent_validation,No existe validación independiente etiquetada; referencias públicas de training se evalúan aparte como exploratorias
+FP,NA,NA,NA,NA,independent_validation,No existe validación independiente etiquetada; referencias públicas de training se evalúan aparte como exploratorias
+FN,NA,NA,NA,NA,independent_validation,No existe validación independiente etiquetada; referencias públicas de training se evalúan aparte como exploratorias
+confusion_matrix,NA,NA,NA,NA,independent_validation,No existe validación independiente etiquetada; referencias públicas de training se evalúan aparte como exploratorias
+ROC_AUC,NA,NA,NA,NA,independent_validation,No corresponde como métrica directa del detector de objetos sin unidad binaria/etiquetas definida
+PR_AUC,NA,NA,NA,NA,independent_validation,No corresponde como métrica directa del detector de objetos sin unidad binaria/etiquetas definida
+Brier,NA,NA,NA,NA,independent_validation,No corresponde como métrica directa del detector de objetos sin unidad binaria/etiquetas definida
+Accuracy,NA,NA,NA,NA,independent_validation,No corresponde como métrica directa del detector de objetos sin unidad binaria/etiquetas definida
+Specificity,NA,NA,NA,NA,independent_validation,No corresponde como métrica directa del detector de objetos sin unidad binaria/etiquetas definida
+Dice,NA,NA,NA,NA,independent_validation,No corresponde como métrica directa del detector de objetos sin unidad binaria/etiquetas definida

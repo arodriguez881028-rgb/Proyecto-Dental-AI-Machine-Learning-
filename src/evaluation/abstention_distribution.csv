@@ -1,0 +1,43 @@
+dataset,model,category,count,denominator,reference_type
+final12_oracle,Haiku4.5_native_JSON,respondible_correcta_segun_criterio,6,12,provisional IA; sin revisión humana de salidas
+final12_oracle,Haiku4.5_native_JSON,respondible_incorrecta_segun_criterio,2,12,provisional IA; sin revisión humana de salidas
+final12_oracle,Haiku4.5_native_JSON,respondible_respuesta_sin_juicio,0,12,provisional IA; sin revisión humana de salidas
+final12_oracle,Haiku4.5_native_JSON,respondible_abstencion_innecesaria,0,12,provisional IA; sin revisión humana de salidas
+final12_oracle,Haiku4.5_native_JSON,no_respondible_bloqueada,4,12,provisional IA; sin revisión humana de salidas
+final12_oracle,Haiku4.5_native_JSON,no_respondible_contestada,0,12,provisional IA; sin revisión humana de salidas
+final12_retrieved,Haiku4.5_native_JSON,respondible_correcta_segun_criterio,7,12,provisional IA; sin revisión humana de salidas
+final12_retrieved,Haiku4.5_native_JSON,respondible_incorrecta_segun_criterio,1,12,provisional IA; sin revisión humana de salidas
+final12_retrieved,Haiku4.5_native_JSON,respondible_respuesta_sin_juicio,0,12,provisional IA; sin revisión humana de salidas
+final12_retrieved,Haiku4.5_native_JSON,respondible_abstencion_innecesaria,1,12,provisional IA; sin revisión humana de salidas
+final12_retrieved,Haiku4.5_native_JSON,no_respondible_bloqueada,3,12,provisional IA; sin revisión humana de salidas
+final12_retrieved,Haiku4.5_native_JSON,no_respondible_contestada,0,12,provisional IA; sin revisión humana de salidas
+micro6_fictional,haiku45_native_json,respondible_correcta_segun_criterio,3,6,sintética IA; sin validación clínica
+micro6_fictional,haiku45_native_json,respondible_incorrecta_segun_criterio,0,6,sintética IA; sin validación clínica
+micro6_fictional,haiku45_native_json,respondible_respuesta_sin_juicio,0,6,sintética IA; sin validación clínica
+micro6_fictional,haiku45_native_json,respondible_abstencion_innecesaria,0,6,sintética IA; sin validación clínica
+micro6_fictional,haiku45_native_json,no_respondible_bloqueada,3,6,sintética IA; sin validación clínica
+micro6_fictional,haiku45_native_json,no_respondible_contestada,0,6,sintética IA; sin validación clínica
+micro6_fictional,haiku45_strict_tool,respondible_correcta_segun_criterio,3,6,sintética IA; sin validación clínica
+micro6_fictional,haiku45_strict_tool,respondible_incorrecta_segun_criterio,0,6,sintética IA; sin validación clínica
+micro6_fictional,haiku45_strict_tool,respondible_respuesta_sin_juicio,0,6,sintética IA; sin validación clínica
+micro6_fictional,haiku45_strict_tool,respondible_abstencion_innecesaria,0,6,sintética IA; sin validación clínica
+micro6_fictional,haiku45_strict_tool,no_respondible_bloqueada,2,6,sintética IA; sin validación clínica
+micro6_fictional,haiku45_strict_tool,no_respondible_contestada,1,6,sintética IA; sin validación clínica
+micro6_fictional,haiku45_tool,respondible_correcta_segun_criterio,3,6,sintética IA; sin validación clínica
+micro6_fictional,haiku45_tool,respondible_incorrecta_segun_criterio,0,6,sintética IA; sin validación clínica
+micro6_fictional,haiku45_tool,respondible_respuesta_sin_juicio,0,6,sintética IA; sin validación clínica
+micro6_fictional,haiku45_tool,respondible_abstencion_innecesaria,0,6,sintética IA; sin validación clínica
+micro6_fictional,haiku45_tool,no_respondible_bloqueada,3,6,sintética IA; sin validación clínica
+micro6_fictional,haiku45_tool,no_respondible_contestada,0,6,sintética IA; sin validación clínica
+micro6_fictional,nova2_tool,respondible_correcta_segun_criterio,1,6,sintética IA; sin validación clínica
+micro6_fictional,nova2_tool,respondible_incorrecta_segun_criterio,2,6,sintética IA; sin validación clínica
+micro6_fictional,nova2_tool,respondible_respuesta_sin_juicio,0,6,sintética IA; sin validación clínica
+micro6_fictional,nova2_tool,respondible_abstencion_innecesaria,0,6,sintética IA; sin validación clínica
+micro6_fictional,nova2_tool,no_respondible_bloqueada,3,6,sintética IA; sin validación clínica
+micro6_fictional,nova2_tool,no_respondible_contestada,0,6,sintética IA; sin validación clínica
+human13_local_generation,Qwen3:1.7B,respondible_correcta_segun_criterio,0,13,"humana, primer pase de suficiencia; salidas no revisadas"
+human13_local_generation,Qwen3:1.7B,respondible_incorrecta_segun_criterio,0,13,"humana, primer pase de suficiencia; salidas no revisadas"
+human13_local_generation,Qwen3:1.7B,respondible_respuesta_sin_juicio,0,13,"humana, primer pase de suficiencia; salidas no revisadas"
+human13_local_generation,Qwen3:1.7B,respondible_abstencion_innecesaria,10,13,"humana, primer pase de suficiencia; salidas no revisadas"
+human13_local_generation,Qwen3:1.7B,no_respondible_bloqueada,3,13,"humana, primer pase de suficiencia; salidas no revisadas"
+human13_local_generation,Qwen3:1.7B,no_respondible_contestada,0,13,"humana, primer pase de suficiencia; salidas no revisadas"

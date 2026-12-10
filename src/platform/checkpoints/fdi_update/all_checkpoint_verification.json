@@ -1,0 +1,25 @@
+{
+  "comparison_complete": true,
+  "distinct_trained_checkpoints": 36,
+  "trained_files_with_aliases": 39,
+  "checkpoint_image_pairs": 1410,
+  "new_inferences": 690,
+  "reused_predictions": 720,
+  "all_trained_weights_hashes_unchanged": true,
+  "protected_files_unchanged": {
+    "app.py": true,
+    "generation_guard.py": true,
+    "clinical_review_store.py": true,
+    "rag_app.py": true,
+    "hybrid_retriever.py": true,
+    "data/indice.sqlite3": true,
+    "data/indice_v2.sqlite3": true,
+    "evaluation/evaluation_metrics.json": true,
+    "evaluation/evaluation_metrics.csv": true
+  },
+  "no_direct_quadrant_classifier_found": true,
+  "clinical_validation": false,
+  "original_training_splits_verified": false,
+  "tests": 21,
+  "regression_legacy_rows_17_43_passes": true
+}

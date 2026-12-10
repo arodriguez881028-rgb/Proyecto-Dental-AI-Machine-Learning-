@@ -1,0 +1,45 @@
+{
+  "row": "reference",
+  "column": "prediction",
+  "matching": "predictions score-descending, class-agnostic, highest unused IoU>=.5; confidence>=.25",
+  "background_background": null,
+  "TN_defined": false,
+  "not_identical_to_class_aware_AP_matching": true,
+  "matrix": [
+    [
+      45,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      145,
+      0,
+      2,
+      26
+    ],
+    [
+      0,
+      2,
+      10,
+      0,
+      2
+    ],
+    [
+      0,
+      2,
+      0,
+      25,
+      2
+    ],
+    [
+      2,
+      20,
+      2,
+      7,
+      0
+    ]
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "model_id": "05_proyecto_final_modelo",
+  "new_labelled_evaluation": false,
+  "scope": "independent_validation_only",
+  "exploratory_labelled_results_file": "exploratory_metrics.json",
+  "metrics": [
+    {
+      "metric": "mAP50",
+      "value": null,
+      "numerator": null,
+      "denominator": null,
+      "N_images": null,
+      "scope": "independent_validation",
+      "reason": "No existe validación independiente etiquetada; referencias públicas de training se evalúan aparte como exploratorias"
+    },
+    {
+      "metric": "mAP50_95",
+      "value": null,
+      "numerator": null,
+      "denominator": null,
+      "N_images": null,
+      "scope": "independent_validation",
+      "reason": "No existe validación independiente etiquetada; referencias públicas de training se evalúan aparte como exploratorias"
+    },
+    {
+      "metric": "AP_per_class",
+      "value": null,
+      "numerator": null,
+      "denominator": null,
+      "N_images": null,
+      "scope": "independent_validation",
+      "reason": "No existe validación independiente etiquetada; referencias públicas de training se evalúan aparte como exploratorias"
+    },
+    {
+      "metric": "Precision",
+      "value": null,
+      "numerator": null,
+      "denominator": null,
+      "N_images": null,
+      "scope": "independent_validation",
+      "reason": "No existe validación independiente etiquetada; referencias públicas de training se evalúan aparte como exploratorias"
+    },
+    {
+      "metric": "Recall",
+      "value": null,
+      "numerator": null,
+      "denominator": null,
+      "N_images": null,
+      "scope": "independent_validation",
+      "reason": "No existe validación independiente etiquetada; referencias públicas de training se evalúan aparte como exploratorias"
+    },
+    {
+      "metric": "F1",
+      "value": null,
+      "numerator": null,
+      "denominator": null,
+      "N_images": null,
+      "scope": "independent_validation",
+      "reason": "No existe validación independiente etiquetada; referencias públicas de training se evalúan aparte como exploratorias"
+    },
+    {
+      "metric": "F2",
+      "value": null,
+      "numerator": null,
+      "denominator": null,
+      "N_images": null,
+      "scope": "independent_validation",
+      "reason": "No existe validación independiente etiquetada; referencias públicas de training se evalúan aparte como exploratorias"
+    },
+    {
+      "metric": "IoU",
+      "value": null,
+      "numerator": null,
+      "denominator": null,
+      "N_images": null,
+      "scope": "independent_validation",
+      "reason": "No existe validación independiente etiquetada; referencias públicas de training se evalúan aparte como exploratorias"
+    },
+    {
+      "metric": "TP",
+      "value": null,
+      "numerator": null,
+      "denominator": null,
+      "N_images": null,
+      "scope": "independent_validation",
+      "reason": "No existe validación independiente etiquetada; referencias públicas de training se evalúan aparte como exploratorias"
+    },
+    {
+      "metric": "FP",
+      "value": null,
+      "numerator": null,
+      "denominator": null,
+      "N_images": null,
+      "scope": "independent_validation",
+      "reason": "No existe validación independiente etiquetada; referencias públicas de training se evalúan aparte como exploratorias"
+    },
+    {
+      "metric": "FN",
+      "value": null,
+      "numerator": null,
+      "denominator": null,
+      "N_images": null,
+      "scope": "independent_validation",
+      "reason": "No existe validación independiente etiquetada; referencias públicas de training se evalúan aparte como exploratorias"
+    },
+    {
+      "metric": "confusion_matrix",
+      "value": null,
+      "numerator": null,
+      "denominator": null,
+      "N_images": null,
+      "scope": "independent_validation",
+      "reason": "No existe validación independiente etiquetada; referencias públicas de training se evalúan aparte como exploratorias"
+    },
+    {
+      "metric": "ROC_AUC",
+      "value": null,
+      "numerator": null,
+      "denominator": null,
+      "N_images": null,
+      "scope": "independent_validation",
+      "reason": "No corresponde como métrica directa del detector de objetos sin unidad binaria/etiquetas definida"
+    },
+    {
+      "metric": "PR_AUC",
+      "value": null,
+      "numerator": null,
+      "denominator": null,
+      "N_images": null,
+      "scope": "independent_validation",
+      "reason": "No corresponde como métrica directa del detector de objetos sin unidad binaria/etiquetas definida"
+    },
+    {
+      "metric": "Brier",
+      "value": null,
+      "numerator": null,
+      "denominator": null,
+      "N_images": null,
+      "scope": "independent_validation",
+      "reason": "No corresponde como métrica directa del detector de objetos sin unidad binaria/etiquetas definida"
+    },
+    {
+      "metric": "Accuracy",
+      "value": null,
+      "numerator": null,
+      "denominator": null,
+      "N_images": null,
+      "scope": "independent_validation",
+      "reason": "No corresponde como métrica directa del detector de objetos sin unidad binaria/etiquetas definida"
+    },
+    {
+      "metric": "Specificity",
+      "value": null,
+      "numerator": null,
+      "denominator": null,
+      "N_images": null,
+      "scope": "independent_validation",
+      "reason": "No corresponde como métrica directa del detector de objetos sin unidad binaria/etiquetas definida"
+    },
+    {
+      "metric": "Dice",
+      "value": null,
+      "numerator": null,
+      "denominator": null,
+      "N_images": null,
+      "scope": "independent_validation",
+      "reason": "No corresponde como métrica directa del detector de objetos sin unidad binaria/etiquetas definida"
+    }
+  ],
+  "source": "local_audit",
+  "clinical_validation": false
+}

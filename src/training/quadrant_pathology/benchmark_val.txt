@@ -1,0 +1,16 @@
+./.runtime/quadrant_pathology_data/images/val/0554.png
+./.runtime/quadrant_pathology_data/images/val/0511.png
+./.runtime/quadrant_pathology_data/images/val/0530.png
+./.runtime/quadrant_pathology_data/images/val/0391.png
+./.runtime/quadrant_pathology_data/images/val/0063.png
+./.runtime/quadrant_pathology_data/images/val/0509.png
+./.runtime/quadrant_pathology_data/images/val/0200.png
+./.runtime/quadrant_pathology_data/images/val/0260.png
+./.runtime/quadrant_pathology_data/images/val/0689.png
+./.runtime/quadrant_pathology_data/images/val/0087.png
+./.runtime/quadrant_pathology_data/images/val/0466.png
+./.runtime/quadrant_pathology_data/images/val/0387.png
+./.runtime/quadrant_pathology_data/images/val/0538.png
+./.runtime/quadrant_pathology_data/images/val/0580.png
+./.runtime/quadrant_pathology_data/images/val/0691.png
+./.runtime/quadrant_pathology_data/images/val/0517.png

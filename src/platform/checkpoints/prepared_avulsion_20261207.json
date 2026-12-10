@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-07",
+  "answer_number": 1,
+  "title": "Protocolo de avulsión de diente permanente",
+  "source": "Texto aportado por el usuario",
+  "source_preserved_verbatim": true,
+  "text_sha256": "ef3b4df8230acf300565f861a397eb97b1e9d4c48682b4d577a6c991de24214f",
+  "general_query_requires_permanent_tooth_selection": true,
+  "local_generation_required": false,
+  "included_in_rag_index": false,
+  "clinical_validation": false,
+  "editorial_notes_source": "https://www.aapd.org/globalassets/media/policies_guidelines/e_iadt-avulsion25.pdf",
+  "protected_code_unchanged": {
+    "generation_guard.py": true,
+    "clinical_review_store.py": true,
+    "rag_app.py": true,
+    "hybrid_retriever.py": true
+  },
+  "frontend_health": "ok",
+  "tests_log": "platform/checkpoints/prepared_avulsion_tests_20261207.log"
+}

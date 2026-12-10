@@ -1,0 +1,431 @@
+{
+  "date": "2026-12-06",
+  "protected_files": [
+    {
+      "path": "app.py",
+      "expected": "a7e6e611e1f530f2c4724a11144361679548e68e45f1a8772d60a79712ca15bb",
+      "actual": "a7e6e611e1f530f2c4724a11144361679548e68e45f1a8772d60a79712ca15bb"
+    },
+    {
+      "path": "generation_guard.py",
+      "expected": "2c43e5f2445ae5c4132f29534c1400b4eeaee7a547f0a04abad5b22be40cc6d8",
+      "actual": "2c43e5f2445ae5c4132f29534c1400b4eeaee7a547f0a04abad5b22be40cc6d8"
+    },
+    {
+      "path": "clinical_review_store.py",
+      "expected": "ec67adb5b79ae045ccf50166c1b1e1092f5513737ae0e438223527e2dddcbe79",
+      "actual": "ec67adb5b79ae045ccf50166c1b1e1092f5513737ae0e438223527e2dddcbe79"
+    },
+    {
+      "path": "rag_app.py",
+      "expected": "ee8f1646c3ff08b50bf4c4ca2fed04701537aa3dab184b6ea64f9fb3f9a94276",
+      "actual": "ee8f1646c3ff08b50bf4c4ca2fed04701537aa3dab184b6ea64f9fb3f9a94276"
+    },
+    {
+      "path": "hybrid_retriever.py",
+      "expected": "d45345cc95086baaf3a4e4ad4f4f7711a1520e16de29224d10acb9ce9b2e38a1",
+      "actual": "d45345cc95086baaf3a4e4ad4f4f7711a1520e16de29224d10acb9ce9b2e38a1"
+    },
+    {
+      "path": "data/indice.sqlite3",
+      "expected": "ffd3788d31c9a75f8bdaa70086e07ac794ca142936178e62b20a1a822e02d205",
+      "actual": "ffd3788d31c9a75f8bdaa70086e07ac794ca142936178e62b20a1a822e02d205"
+    },
+    {
+      "path": "data/indice_v2.sqlite3",
+      "expected": "e08b880044ac2e92957acbc9d7f794ebadbcdefe362319f42a24a24ef9453191",
+      "actual": "e08b880044ac2e92957acbc9d7f794ebadbcdefe362319f42a24a24ef9453191"
+    },
+    {
+      "path": "evaluation/evaluation_metrics.json",
+      "expected": "32342017e2f25dd2cf42fe2c5b91517766dce532f857d1ce8fa882854b718a06",
+      "actual": "32342017e2f25dd2cf42fe2c5b91517766dce532f857d1ce8fa882854b718a06"
+    },
+    {
+      "path": "evaluation/evaluation_metrics.csv",
+      "expected": "744cb0ce170811e0e663d162d56b12bfcaaaf2acd0389a5aea0e54087f17c6de",
+      "actual": "744cb0ce170811e0e663d162d56b12bfcaaaf2acd0389a5aea0e54087f17c6de"
+    }
+  ],
+  "all_protected_unchanged": true,
+  "weights": [
+    {
+      "path": "~/TODOS_LOS_MODELOS/02_MODELOS_BASE_PREENTRENADOS/datasets_yolo11n.pt",
+      "expected": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+      "actual": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/02_MODELOS_BASE_PREENTRENADOS/datasets_yolo11s.pt",
+      "expected": "85a76fe86dd8afe384648546b56a7a78580c7cb7b404fc595f97969322d502d5",
+      "actual": "85a76fe86dd8afe384648546b56a7a78580c7cb7b404fc595f97969322d502d5"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/02_MODELOS_BASE_PREENTRENADOS/datasets_yolo26n.pt",
+      "expected": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef",
+      "actual": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/02_MODELOS_BASE_PREENTRENADOS/datasets_yolov8m.pt",
+      "expected": "5d4a90cdc7a21786cc59cd19778e9eafff836df9e2da32524737c7ee6efe4fe5",
+      "actual": "5d4a90cdc7a21786cc59cd19778e9eafff836df9e2da32524737c7ee6efe4fe5"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/02_MODELOS_BASE_PREENTRENADOS/datasets_yolov8s.pt",
+      "expected": "1f47a78bf100391c2a140b7ac73a1caae18c32779be7d310658112f7ac9aa78a",
+      "actual": "1f47a78bf100391c2a140b7ac73a1caae18c32779be7d310658112f7ac9aa78a"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/02_MODELOS_BASE_PREENTRENADOS/yolo26n.pt",
+      "expected": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef",
+      "actual": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/02_MODELOS_BASE_PREENTRENADOS/yolov8m.pt",
+      "expected": "5d4a90cdc7a21786cc59cd19778e9eafff836df9e2da32524737c7ee6efe4fe5",
+      "actual": "5d4a90cdc7a21786cc59cd19778e9eafff836df9e2da32524737c7ee6efe4fe5"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/02_MODELOS_BASE_PREENTRENADOS/yolov8s.pt",
+      "expected": "1f47a78bf100391c2a140b7ac73a1caae18c32779be7d310658112f7ac9aa78a",
+      "actual": "1f47a78bf100391c2a140b7ac73a1caae18c32779be7d310658112f7ac9aa78a"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/03_SOLO_BEST_WEIGHTS/01_modelo2_patologia_best.pt",
+      "expected": "29c0a3c84fb78f2a6a28a4a8755366c6e1a241ebd0289ccdf0c97ad3f227cb2a",
+      "actual": "29c0a3c84fb78f2a6a28a4a8755366c6e1a241ebd0289ccdf0c97ad3f227cb2a"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/03_SOLO_BEST_WEIGHTS/02_modelo1_fdi_panoramicas-2_best.pt",
+      "expected": "68486c461345fa5a29301f98d6ce46ed3f5297291250872b1eeef3548a5ec9d8",
+      "actual": "68486c461345fa5a29301f98d6ce46ed3f5297291250872b1eeef3548a5ec9d8"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/03_SOLO_BEST_WEIGHTS/03_detector_fdi_panoramicas-4_best.pt",
+      "expected": "dc51746cf5223245ac6d06a6be20c0659dd0686b91b239fbce912e924b5a9b2f",
+      "actual": "dc51746cf5223245ac6d06a6be20c0659dd0686b91b239fbce912e924b5a9b2f"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/03_SOLO_BEST_WEIGHTS/04_dental_gpu_v5_best.pt",
+      "expected": "4f07d15856bf04edda2eaad7ed030d1d32bf3bc25d0557d73018224f8b8909be",
+      "actual": "4f07d15856bf04edda2eaad7ed030d1d32bf3bc25d0557d73018224f8b8909be"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/03_SOLO_BEST_WEIGHTS/05_proyecto_final_modelo_best.pt",
+      "expected": "d43a47350c2665109239fba631617bb0142e53d73057d1c40a32099e8abddbbc",
+      "actual": "d43a47350c2665109239fba631617bb0142e53d73057d1c40a32099e8abddbbc"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/03_SOLO_BEST_WEIGHTS/06_dental_gpu_v5_final-2_best.pt",
+      "expected": "d43a47350c2665109239fba631617bb0142e53d73057d1c40a32099e8abddbbc",
+      "actual": "d43a47350c2665109239fba631617bb0142e53d73057d1c40a32099e8abddbbc"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/03_SOLO_BEST_WEIGHTS/07_dental_gpu_v6_yolov8m_best.pt",
+      "expected": "a02c98b222dbea7c9bdd25657ca2e070940f580b4d726922aafd672198efffe4",
+      "actual": "a02c98b222dbea7c9bdd25657ca2e070940f580b4d726922aafd672198efffe4"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/03_SOLO_BEST_WEIGHTS/08_dental_gpu_v4_final_best.pt",
+      "expected": "7382a5432564024e5529be243a638480fb77be10f9e8702a8caf8a4cabd00f53",
+      "actual": "7382a5432564024e5529be243a638480fb77be10f9e8702a8caf8a4cabd00f53"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/03_SOLO_BEST_WEIGHTS/09_dental_gpu_v5_final_best.pt",
+      "expected": "c54719c7c522be92b46ca66e73845cd9efc8814fbc69616f6ee2fb35da9ddda9",
+      "actual": "c54719c7c522be92b46ca66e73845cd9efc8814fbc69616f6ee2fb35da9ddda9"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/03_SOLO_BEST_WEIGHTS/10_dental_gpu_v3_enriquecid_best.pt",
+      "expected": "7ac39a30323c563010d78795abadcc865b9876fe9e4b92cc62d0e76e8ec5cc18",
+      "actual": "7ac39a30323c563010d78795abadcc865b9876fe9e4b92cc62d0e76e8ec5cc18"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/03_SOLO_BEST_WEIGHTS/11_dental_cpu_v1_best.pt",
+      "expected": "672d2202b6abd149a3c6d215dc24e16a166deecd9211b6e0a0b27acd9c561e24",
+      "actual": "672d2202b6abd149a3c6d215dc24e16a166deecd9211b6e0a0b27acd9c561e24"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/03_SOLO_BEST_WEIGHTS/12_modelo1_fdi-2_best.pt",
+      "expected": "f3c85f34d033e3e98ccb2275a517c7aa948be9e3d9443ca8b7c943658bb7e349",
+      "actual": "f3c85f34d033e3e98ccb2275a517c7aa948be9e3d9443ca8b7c943658bb7e349"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/03_SOLO_BEST_WEIGHTS/13_modelo1_fdi-3_best.pt",
+      "expected": "3dc8f9826c3055983601f251b97b9b791ddba0a437097d0918b69d541a30a1de",
+      "actual": "3dc8f9826c3055983601f251b97b9b791ddba0a437097d0918b69d541a30a1de"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/03_SOLO_BEST_WEIGHTS/14_dental_gpu_v1-2_best.pt",
+      "expected": "70ce4590808f1d2b97112f7af2a5345c7320cbb4222ff6297af4774dd4972f53",
+      "actual": "70ce4590808f1d2b97112f7af2a5345c7320cbb4222ff6297af4774dd4972f53"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/03_SOLO_BEST_WEIGHTS/15_dental_gpu_v1_best.pt",
+      "expected": "b94bfd0e56c6f8edd1da7a207ad44865e7507f0590639be66bc79fbac22b3a9a",
+      "actual": "b94bfd0e56c6f8edd1da7a207ad44865e7507f0590639be66bc79fbac22b3a9a"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/03_SOLO_BEST_WEIGHTS/16_dental_gpu_v1-3_best.pt",
+      "expected": "5871a39dd9348c02c42b4fa3867bee06d6f383aa3fdbf7b9ab48cfaa5e80854d",
+      "actual": "5871a39dd9348c02c42b4fa3867bee06d6f383aa3fdbf7b9ab48cfaa5e80854d"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/03_SOLO_BEST_WEIGHTS/17_modelo1_fdi_small_best.pt",
+      "expected": "c431a7d12adb55560efe583ef38a22bc864bf19937f8edfe268b64139d6d47d5",
+      "actual": "c431a7d12adb55560efe583ef38a22bc864bf19937f8edfe268b64139d6d47d5"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/03_SOLO_BEST_WEIGHTS/18_modelo1_morfo_best.pt",
+      "expected": "a945acf41bf88559fa088638691e7cc67e4a73f2ca65df5246200dded85a58f2",
+      "actual": "a945acf41bf88559fa088638691e7cc67e4a73f2ca65df5246200dded85a58f2"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/03_SOLO_BEST_WEIGHTS/19_modelo1_fdi_best.pt",
+      "expected": "3d7176da5602b9a8c00b82c239d69cbaad72689c47bc69a05f204dc1ff7a7ebb",
+      "actual": "3d7176da5602b9a8c00b82c239d69cbaad72689c47bc69a05f204dc1ff7a7ebb"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/03_SOLO_BEST_WEIGHTS/20_yolo_dentex_fdi_patologia-4_best.pt",
+      "expected": "3f783f6e26262bd96cda7ffca3cc39737c65f02f66be7f3025f065fb404729fe",
+      "actual": "3f783f6e26262bd96cda7ffca3cc39737c65f02f66be7f3025f065fb404729fe"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/01_modelo2_patologia/best.pt",
+      "expected": "29c0a3c84fb78f2a6a28a4a8755366c6e1a241ebd0289ccdf0c97ad3f227cb2a",
+      "actual": "29c0a3c84fb78f2a6a28a4a8755366c6e1a241ebd0289ccdf0c97ad3f227cb2a"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/01_modelo2_patologia/last.pt",
+      "expected": "b2fb9abf46ccb3a60f2f882859e3acad3013de6c223e18c59dbe18da4bf54077",
+      "actual": "b2fb9abf46ccb3a60f2f882859e3acad3013de6c223e18c59dbe18da4bf54077"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/02_modelo1_fdi_panoramicas-2/best.pt",
+      "expected": "68486c461345fa5a29301f98d6ce46ed3f5297291250872b1eeef3548a5ec9d8",
+      "actual": "68486c461345fa5a29301f98d6ce46ed3f5297291250872b1eeef3548a5ec9d8"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/02_modelo1_fdi_panoramicas-2/last.pt",
+      "expected": "6ac7b8496036356623f0c0dfaf101d35903d4db63959b4e40ae6735584c4fae8",
+      "actual": "6ac7b8496036356623f0c0dfaf101d35903d4db63959b4e40ae6735584c4fae8"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/03_detector_fdi_panoramicas-4/best.pt",
+      "expected": "dc51746cf5223245ac6d06a6be20c0659dd0686b91b239fbce912e924b5a9b2f",
+      "actual": "dc51746cf5223245ac6d06a6be20c0659dd0686b91b239fbce912e924b5a9b2f"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/03_detector_fdi_panoramicas-4/last.pt",
+      "expected": "55798a9d18d8eafb7fecf596bc4f7c41dd44ae6b6bf143de2f362dc4bfd7958d",
+      "actual": "55798a9d18d8eafb7fecf596bc4f7c41dd44ae6b6bf143de2f362dc4bfd7958d"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/04_dental_gpu_v5/best.pt",
+      "expected": "4f07d15856bf04edda2eaad7ed030d1d32bf3bc25d0557d73018224f8b8909be",
+      "actual": "4f07d15856bf04edda2eaad7ed030d1d32bf3bc25d0557d73018224f8b8909be"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/04_dental_gpu_v5/last.pt",
+      "expected": "4f07d15856bf04edda2eaad7ed030d1d32bf3bc25d0557d73018224f8b8909be",
+      "actual": "4f07d15856bf04edda2eaad7ed030d1d32bf3bc25d0557d73018224f8b8909be"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/05_proyecto_final_modelo/best.pt",
+      "expected": "d43a47350c2665109239fba631617bb0142e53d73057d1c40a32099e8abddbbc",
+      "actual": "d43a47350c2665109239fba631617bb0142e53d73057d1c40a32099e8abddbbc"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/06_dental_gpu_v5_final-2/best.pt",
+      "expected": "d43a47350c2665109239fba631617bb0142e53d73057d1c40a32099e8abddbbc",
+      "actual": "d43a47350c2665109239fba631617bb0142e53d73057d1c40a32099e8abddbbc"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/06_dental_gpu_v5_final-2/last.pt",
+      "expected": "68d04c8ea7af06fd7fbc59ef26e20daf7712c66d7dec0150e620ce175bcfe633",
+      "actual": "68d04c8ea7af06fd7fbc59ef26e20daf7712c66d7dec0150e620ce175bcfe633"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/07_dental_gpu_v6_yolov8m/best.pt",
+      "expected": "a02c98b222dbea7c9bdd25657ca2e070940f580b4d726922aafd672198efffe4",
+      "actual": "a02c98b222dbea7c9bdd25657ca2e070940f580b4d726922aafd672198efffe4"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/07_dental_gpu_v6_yolov8m/last.pt",
+      "expected": "77c9d7eb697e246e3c869b2a68ba75f6197bcb87be846c8f8867331feb33fb26",
+      "actual": "77c9d7eb697e246e3c869b2a68ba75f6197bcb87be846c8f8867331feb33fb26"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/08_dental_gpu_v4_final/best.pt",
+      "expected": "7382a5432564024e5529be243a638480fb77be10f9e8702a8caf8a4cabd00f53",
+      "actual": "7382a5432564024e5529be243a638480fb77be10f9e8702a8caf8a4cabd00f53"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/08_dental_gpu_v4_final/last.pt",
+      "expected": "67695104a369881e1a4699674ffcec7ec6344353e24abdbf7e593118342bf2d8",
+      "actual": "67695104a369881e1a4699674ffcec7ec6344353e24abdbf7e593118342bf2d8"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/09_dental_gpu_v5_final/best.pt",
+      "expected": "c54719c7c522be92b46ca66e73845cd9efc8814fbc69616f6ee2fb35da9ddda9",
+      "actual": "c54719c7c522be92b46ca66e73845cd9efc8814fbc69616f6ee2fb35da9ddda9"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/09_dental_gpu_v5_final/last.pt",
+      "expected": "21c4bcdd73544c3293cd1fe2055916aabfccf5430553b4952bd6a9196c9ef012",
+      "actual": "21c4bcdd73544c3293cd1fe2055916aabfccf5430553b4952bd6a9196c9ef012"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/10_dental_gpu_v3_enriquecid/best.pt",
+      "expected": "7ac39a30323c563010d78795abadcc865b9876fe9e4b92cc62d0e76e8ec5cc18",
+      "actual": "7ac39a30323c563010d78795abadcc865b9876fe9e4b92cc62d0e76e8ec5cc18"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/10_dental_gpu_v3_enriquecid/last.pt",
+      "expected": "12de2e3c2a0f161ef785e927b4faec69ca4019d1931f24f81cefa74d836ff4d5",
+      "actual": "12de2e3c2a0f161ef785e927b4faec69ca4019d1931f24f81cefa74d836ff4d5"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/11_dental_cpu_v1/best.pt",
+      "expected": "672d2202b6abd149a3c6d215dc24e16a166deecd9211b6e0a0b27acd9c561e24",
+      "actual": "672d2202b6abd149a3c6d215dc24e16a166deecd9211b6e0a0b27acd9c561e24"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/11_dental_cpu_v1/last.pt",
+      "expected": "defe6b8e61e2c9f1e03c5eb26f8210c8945f8f229c9f575da547a7ac99b25d11",
+      "actual": "defe6b8e61e2c9f1e03c5eb26f8210c8945f8f229c9f575da547a7ac99b25d11"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/12_modelo1_fdi-2/best.pt",
+      "expected": "f3c85f34d033e3e98ccb2275a517c7aa948be9e3d9443ca8b7c943658bb7e349",
+      "actual": "f3c85f34d033e3e98ccb2275a517c7aa948be9e3d9443ca8b7c943658bb7e349"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/12_modelo1_fdi-2/last.pt",
+      "expected": "ef50c8b443f4cbb438fddd3f4c8951a11dfa353340a0b290c790501f946fb026",
+      "actual": "ef50c8b443f4cbb438fddd3f4c8951a11dfa353340a0b290c790501f946fb026"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/13_modelo1_fdi-3/best.pt",
+      "expected": "3dc8f9826c3055983601f251b97b9b791ddba0a437097d0918b69d541a30a1de",
+      "actual": "3dc8f9826c3055983601f251b97b9b791ddba0a437097d0918b69d541a30a1de"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/13_modelo1_fdi-3/last.pt",
+      "expected": "10f38b1235ed5d87ad523f2f694d757142f0b4d5a31efe10c5b8de98bd1dfd96",
+      "actual": "10f38b1235ed5d87ad523f2f694d757142f0b4d5a31efe10c5b8de98bd1dfd96"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/14_dental_gpu_v1-2/best.pt",
+      "expected": "70ce4590808f1d2b97112f7af2a5345c7320cbb4222ff6297af4774dd4972f53",
+      "actual": "70ce4590808f1d2b97112f7af2a5345c7320cbb4222ff6297af4774dd4972f53"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/14_dental_gpu_v1-2/last.pt",
+      "expected": "4fb4aa550ea666bcdc4f44c7b271c2ea54d3f2eee5cfe6527b71105d7ce2b434",
+      "actual": "4fb4aa550ea666bcdc4f44c7b271c2ea54d3f2eee5cfe6527b71105d7ce2b434"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/15_dental_gpu_v1/best.pt",
+      "expected": "b94bfd0e56c6f8edd1da7a207ad44865e7507f0590639be66bc79fbac22b3a9a",
+      "actual": "b94bfd0e56c6f8edd1da7a207ad44865e7507f0590639be66bc79fbac22b3a9a"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/15_dental_gpu_v1/last.pt",
+      "expected": "13f36858618a296b1d3dd5c9401fa442b29bb3d77352b905a15e3517532c08a8",
+      "actual": "13f36858618a296b1d3dd5c9401fa442b29bb3d77352b905a15e3517532c08a8"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/16_dental_gpu_v1-3/best.pt",
+      "expected": "5871a39dd9348c02c42b4fa3867bee06d6f383aa3fdbf7b9ab48cfaa5e80854d",
+      "actual": "5871a39dd9348c02c42b4fa3867bee06d6f383aa3fdbf7b9ab48cfaa5e80854d"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/16_dental_gpu_v1-3/last.pt",
+      "expected": "c603d655a4fcf59cffd8138599d5d58e6f11afc881f4612ad0953e20c70e20ce",
+      "actual": "c603d655a4fcf59cffd8138599d5d58e6f11afc881f4612ad0953e20c70e20ce"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/17_modelo1_fdi_small/best.pt",
+      "expected": "c431a7d12adb55560efe583ef38a22bc864bf19937f8edfe268b64139d6d47d5",
+      "actual": "c431a7d12adb55560efe583ef38a22bc864bf19937f8edfe268b64139d6d47d5"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/17_modelo1_fdi_small/last.pt",
+      "expected": "05c89c4a036740a8cba5000562b7ca7df47b7875108e42fef79684480114f164",
+      "actual": "05c89c4a036740a8cba5000562b7ca7df47b7875108e42fef79684480114f164"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/18_modelo1_morfo/best.pt",
+      "expected": "a945acf41bf88559fa088638691e7cc67e4a73f2ca65df5246200dded85a58f2",
+      "actual": "a945acf41bf88559fa088638691e7cc67e4a73f2ca65df5246200dded85a58f2"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/18_modelo1_morfo/last.pt",
+      "expected": "28943070517757434058e10bb0fba2db34586c0b420109bd64914d240f279322",
+      "actual": "28943070517757434058e10bb0fba2db34586c0b420109bd64914d240f279322"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/19_modelo1_fdi/best.pt",
+      "expected": "3d7176da5602b9a8c00b82c239d69cbaad72689c47bc69a05f204dc1ff7a7ebb",
+      "actual": "3d7176da5602b9a8c00b82c239d69cbaad72689c47bc69a05f204dc1ff7a7ebb"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/19_modelo1_fdi/last.pt",
+      "expected": "3d7176da5602b9a8c00b82c239d69cbaad72689c47bc69a05f204dc1ff7a7ebb",
+      "actual": "3d7176da5602b9a8c00b82c239d69cbaad72689c47bc69a05f204dc1ff7a7ebb"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/20_yolo_dentex_fdi_patologia-4/best.pt",
+      "expected": "3f783f6e26262bd96cda7ffca3cc39737c65f02f66be7f3025f065fb404729fe",
+      "actual": "3f783f6e26262bd96cda7ffca3cc39737c65f02f66be7f3025f065fb404729fe"
+    },
+    {
+      "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/20_yolo_dentex_fdi_patologia-4/last.pt",
+      "expected": "99e5c192836141256896079aea1d14728356d5bb460348e208f04ae7fa6956fb",
+      "actual": "99e5c192836141256896079aea1d14728356d5bb460348e208f04ae7fa6956fb"
+    },
+    {
+      "path": "~/dental-caries-detection-yolo11/weights/best_yolo11n_dental.pt",
+      "expected": "29c0a3c84fb78f2a6a28a4a8755366c6e1a241ebd0289ccdf0c97ad3f227cb2a",
+      "actual": "29c0a3c84fb78f2a6a28a4a8755366c6e1a241ebd0289ccdf0c97ad3f227cb2a"
+    }
+  ],
+  "all_68_weights_unchanged": true,
+  "validation_zip": {
+    "path": "~/Downloads/validation_data.zip",
+    "expected": "6370bb4f1024bd610cde13242a465cb2eff195fc02f56ac22126555e7edc7bc3",
+    "actual": "6370bb4f1024bd610cde13242a465cb2eff195fc02f56ac22126555e7edc7bc3"
+  },
+  "training_zip": {
+    "path": "~/Downloads/training_data.zip",
+    "size_bytes": 10927391529,
+    "sha256": "18b2a2dbc5a2b10b0cc6a7677c46a382f4709ab8c9c3bb94f57b74e38e11ffd3",
+    "readonly_audit": true,
+    "stat_stable_during_final_hash": true,
+    "before_hash_unavailable_download_completed_during_task": true
+  },
+  "test_holdout_opened": false,
+  "new_remote_inferences": 0,
+  "radiographs_transmitted": false,
+  "original_images_extracted_or_modified": false,
+  "new_training": false,
+  "commits_or_publication": false,
+  "targeted_tests": {
+    "count": 11,
+    "log": "platform/checkpoints/new_tests_final.log",
+    "full_historical_suite_rerun": false
+  },
+  "vision_notebook_executed_cells": 17,
+  "vision_prediction_caches": 11,
+  "exploratory_images_per_config": 50,
+  "exploratory_total_inferences": 550,
+  "comparison_training_runs": 12,
+  "independent_clinical_validation": false,
+  "pptx_validation_receipt": ".runtime/deck_build/validation_v2.json",
+  "pptx_native_powerpoint_open_verified": false,
+  "pptx_all_18_rendered_slides_visually_reviewed": true,
+  "runtime_pip_checks": [
+    "platform/checkpoints/rag_pip_check.log",
+    "platform/checkpoints/vision_pip_check.log"
+  ]
+}

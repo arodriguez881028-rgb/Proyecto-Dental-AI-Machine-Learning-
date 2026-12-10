@@ -1,0 +1,77 @@
+{
+  "status": "ok",
+  "task": "detection",
+  "model_id": "05_proyecto_final_modelo",
+  "model_sha256": "d43a47350c2665109239fba631617bb0142e53d73057d1c40a32099e8abddbbc",
+  "classes": {
+    "0": "Impacted",
+    "1": "Caries",
+    "2": "Periapical_Lesion",
+    "3": "Deep_Caries"
+  },
+  "detections": [
+    {
+      "class_id": 1,
+      "class_name": "Caries",
+      "score": 0.9189704060554504,
+      "xyxy": [
+        745.4090576171875,
+        792.118896484375,
+        1037.5849609375,
+        1057.71826171875
+      ]
+    },
+    {
+      "class_id": 1,
+      "class_name": "Caries",
+      "score": 0.4458245635032654,
+      "xyxy": [
+        1768.045654296875,
+        836.3592529296875,
+        1891.739501953125,
+        1141.6561279296875
+      ]
+    },
+    {
+      "class_id": 1,
+      "class_name": "Caries",
+      "score": 0.3747832179069519,
+      "xyxy": [
+        2017.1279296875,
+        764.469970703125,
+        2304.894775390625,
+        1052.3853759765625
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "Deep_Caries",
+      "score": 0.2935945987701416,
+      "xyxy": [
+        1137.167724609375,
+        844.5618896484375,
+        1295.9029541015625,
+        1132.2952880859375
+      ]
+    }
+  ],
+  "image_size": [
+    2872,
+    1504
+  ],
+  "confidence_threshold": 0.25,
+  "NMS_IoU": 0.7,
+  "device": "cpu",
+  "cpu_fallback": false,
+  "model_load_seconds": 0.2772794589982368,
+  "inference_seconds": 1.2561888750060461,
+  "rss_worker_bytes": 437075968,
+  "clinical_validation": false,
+  "image_saved": false,
+  "total_worker_seconds": 6.8168844589963555,
+  "input_kind": "public_DENTEX_unlabelled_validation_image",
+  "sample_size": 1,
+  "not_a_quality_evaluation": true,
+  "ground_truth_available": false,
+  "preprocessing": "Ultralytics letterbox rect=True, RGB, /255, checkpoint imgsz=640"
+}

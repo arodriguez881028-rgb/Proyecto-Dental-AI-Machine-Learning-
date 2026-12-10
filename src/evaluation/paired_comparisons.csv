@@ -1,0 +1,26 @@
+dataset,model_a,model_b,n,a_only,b_only,both_success,neither,difference_b_minus_a,mcnemar_exact_p,limitation
+final/official_contract_valid,oracle,retrieved,12,1,3,3,5,0.16666666666666666,0.625,Exploratorio; sin ajuste multiplicidad; dependencia por documento; no significación no equivale a equivalencia
+final/positive_complete_grounded_content_local,oracle,retrieved,8,1,1,5,1,0.0,1.0,Exploratorio; sin ajuste multiplicidad; dependencia por documento; no significación no equivale a equivalencia
+final/usable_documental_answer_under_frozen_criteria,oracle,retrieved,8,0,1,0,7,0.125,1.0,Exploratorio; sin ajuste multiplicidad; dependencia por documento; no significación no equivale a equivalencia
+query_new24,baseline,NLI,24,12,1,4,7,-0.4583333333333333,0.00341796875,Exploratorio; sin ajuste multiplicidad; dependencia por documento; no significación no equivale a equivalencia
+query_new24,baseline,Qwen,24,4,3,12,5,-0.041666666666666664,1.0,Exploratorio; sin ajuste multiplicidad; dependencia por documento; no significación no equivale a equivalencia
+query_new24,baseline,Nova2,24,0,7,16,1,0.2916666666666667,0.015625,Exploratorio; sin ajuste multiplicidad; dependencia por documento; no significación no equivale a equivalencia
+query_new24,baseline,merge,24,0,3,16,5,0.125,0.25,Exploratorio; sin ajuste multiplicidad; dependencia por documento; no significación no equivale a equivalencia
+query_new24,NLI,Qwen,24,0,10,5,9,0.4166666666666667,0.001953125,Exploratorio; sin ajuste multiplicidad; dependencia por documento; no significación no equivale a equivalencia
+query_new24,NLI,Nova2,24,0,18,5,1,0.75,7.62939453125e-06,Exploratorio; sin ajuste multiplicidad; dependencia por documento; no significación no equivale a equivalencia
+query_new24,NLI,merge,24,0,14,5,5,0.5833333333333334,0.0001220703125,Exploratorio; sin ajuste multiplicidad; dependencia por documento; no significación no equivale a equivalencia
+query_new24,Qwen,Nova2,24,0,8,15,1,0.3333333333333333,0.0078125,Exploratorio; sin ajuste multiplicidad; dependencia por documento; no significación no equivale a equivalencia
+query_new24,Qwen,merge,24,0,4,15,5,0.16666666666666666,0.125,Exploratorio; sin ajuste multiplicidad; dependencia por documento; no significación no equivale a equivalencia
+query_new24,Nova2,merge,24,4,0,19,1,-0.16666666666666666,0.125,Exploratorio; sin ajuste multiplicidad; dependencia por documento; no significación no equivale a equivalencia
+micro6_content_or_abstention,haiku45_tool,nova2_tool,6,2,0,4,0,-0.3333333333333333,0.5,Exploratorio; sin ajuste multiplicidad; dependencia por documento; no significación no equivale a equivalencia
+micro6_content_or_abstention,haiku45_tool,haiku45_strict_tool,6,1,0,5,0,-0.16666666666666666,1.0,Exploratorio; sin ajuste multiplicidad; dependencia por documento; no significación no equivale a equivalencia
+micro6_content_or_abstention,haiku45_tool,haiku45_native_json,6,0,0,6,0,0.0,1.0,Exploratorio; sin ajuste multiplicidad; dependencia por documento; no significación no equivale a equivalencia
+micro6_content_or_abstention,nova2_tool,haiku45_strict_tool,6,1,2,3,0,0.16666666666666666,1.0,Exploratorio; sin ajuste multiplicidad; dependencia por documento; no significación no equivale a equivalencia
+micro6_content_or_abstention,nova2_tool,haiku45_native_json,6,0,2,4,0,0.3333333333333333,0.5,Exploratorio; sin ajuste multiplicidad; dependencia por documento; no significación no equivale a equivalencia
+micro6_content_or_abstention,haiku45_strict_tool,haiku45_native_json,6,0,1,5,0,0.16666666666666666,1.0,Exploratorio; sin ajuste multiplicidad; dependencia por documento; no significación no equivale a equivalencia
+independent22_hit@5,A,B,22,1,0,16,5,-0.045454545454545456,1.0,Exploratorio; sin ajuste multiplicidad; dependencia por documento; no significación no equivale a equivalencia
+independent22_hit@5,A,C,22,1,1,16,4,0.0,1.0,Exploratorio; sin ajuste multiplicidad; dependencia por documento; no significación no equivale a equivalencia
+independent22_hit@5,A,D,22,1,2,16,3,0.045454545454545456,1.0,Exploratorio; sin ajuste multiplicidad; dependencia por documento; no significación no equivale a equivalencia
+independent22_hit@5,B,C,22,0,1,16,5,0.045454545454545456,1.0,Exploratorio; sin ajuste multiplicidad; dependencia por documento; no significación no equivale a equivalencia
+independent22_hit@5,B,D,22,0,2,16,4,0.09090909090909091,0.5,Exploratorio; sin ajuste multiplicidad; dependencia por documento; no significación no equivale a equivalencia
+independent22_hit@5,C,D,22,1,2,16,3,0.045454545454545456,1.0,Exploratorio; sin ajuste multiplicidad; dependencia por documento; no significación no equivale a equivalencia

@@ -1,0 +1,63 @@
+El protocolo para la avulsión de un diente permanente se basa en un principio fundamental: el tiempo fuera de la boca (tiempo extraoral seco) es el factor pronóstico más crítico. El objetivo es preservar la viabilidad de las células del ligamento periodontal (PDL) en la superficie radicular. El mejor tratamiento es el reimplante inmediato en el lugar del accidente .
+
+A continuación, se detalla el protocolo estructurado según el momento y las condiciones del diente.
+
+1. Actuación Inmediata en el Lugar del Accidente (Primeros Auxilios)
+
+La conducta a seguir depende de si se puede reimplantar el diente de inmediato.
+
+A. Si el reimplante inmediato es posible (lo ideal):
+
+Tomar el diente por la corona: Nunca tocar la raíz para no dañar las células del ligamento periodontal .
+Limpiar suavemente: Si el diente está sucio, enjuagarlo brevemente con leche, suero fisiológico o la propia saliva del paciente. Nunca frotar ni usar desinfectantes .
+Reimplantar: Insertar el diente en su alveolo en la orientación correcta.
+Inmovilizar: Indicar al paciente que muerda una gasa o pañuelo para mantener el diente en su posición .
+B. Si el reimplante inmediato NO es posible (traslado a un centro sanitario):
+El diente debe conservarse inmediatamente en un medio de almacenamiento adecuado. El orden de preferencia es:
+
+Leche (el medio más disponible y recomendado) .
+Solución salina balanceada de Hanks (HBSS) (medio de cultivo celular ideal) .
+Saliva (recogida en un recipiente; no es ideal para tiempos prolongados).
+Suero fisiológico.
+Nota crítica: El agua no es un buen medio, pero es mejor que dejar el diente seco. El tiempo extraoral seco superior a 30-60 minutos compromete gravemente el pronóstico .
+2. Manejo en el Consultorio Dental
+
+Al llegar a la consulta, el profesional debe realizar una historia clínica (tiempo de avulsión, medio de transporte, estado médico del paciente) y una exploración clínica y radiográfica para descartar fracturas óseas o de dientes vecinos .
+
+Contraindicaciones para el reimplante:
+
+Dientes primarios (temporales): nunca se reimplantan .
+Pacientes inmunodeprimidos graves (ej. en quimioterapia) .
+Pacientes con alto riesgo de endocarditis infecciosa (ej. válvulas protésicas) .
+Enfermedad periodontal o caries severa que impidan la estabilización.
+Procedimiento clínico:
+
+Anestesia local para el confort del paciente .
+Preparación del alveolo: Inspeccionar y, si es necesario, irrigar suavemente con suero fisiológico para retirar coágulos. No se recomienda el curetaje agresivo .
+Manejo de la superficie radicular:
+
+Si el diente estuvo seco < 60 min: Enjuagar suavemente con suero. No se recomienda el raspado ni el uso de sustancias químicas agresivas.
+Si el diente estuvo seco > 60 min (con ápice cerrado): El ligamento periodontal probablemente está necrosado. Se puede considerar la posibilidad de reimplante (pronóstico reservado), pero el tratamiento endodóntico posterior será obligatorio .
+Reimplante: Insertar el diente en el alveolo con presión digital suave y verificar la posición clínica y radiográficamente .
+Férula flexible: Colocar una férula de alambre o nylon con composite en la cara vestibular. Debe ser flexible (semi-rígida) y mantenerse durante hasta 2 semanas. Evitar que el composite invada el margen gingival .
+Sutura: Si hay laceraciones gingivales, suturadas .
+3. Manejo Farmacológico y Tratamiento Posterior
+
+Antibióticos sistémicos: Aunque la evidencia es limitada, se recomienda su uso para prevenir la infección y la reabsorción radicular inflamatoria. La amoxicilina es de primera elección. En alérgicos a la penicilina, se puede usar clindamicina o azitromicina. Las tetraciclinas (doxiciclina) están contraindicadas en menores de 12 años por riesgo de tinción dental .
+Tratamiento endodóntico (conducto):
+
+Ápice cerrado (diente maduro): El tratamiento endodóntico es obligatorio y debe iniciarse preferiblemente dentro de las 2 semanas posteriores al reimplante (a menudo tras retirar la férula) para prevenir la reabsorción radicular inflamatoria .
+Ápice abierto (diente inmaduro): El objetivo es permitir la revascularización pulpar. Se debe monitorizar la vitalidad. Solo si se detecta necrosis pulpar (signos clínicos o radiográficos) se realizará el tratamiento endodóntico (apexificación o revascularización) .
+4. Instrucciones al Paciente y Seguimiento
+
+Dieta blanda durante 2 semanas.
+Higiene oral: Cepillado suave con cepillo blando después de las comidas. Enjuagues con clorhexidina al 0.12% dos veces al día durante 1-2 semanas para controlar la placa .
+Evitar deportes de contacto durante el período de férula.
+Seguimiento: Es crucial y debe realizarse a las 2 semanas (retiro de férula), 4 semanas, 3 meses, 6 meses, 1 año y anualmente thereafter. Se debe evaluar clínicamente (movilidad, percusión, vitalidad) y radiográficamente (reabsorción radicular, espacio del ligamento periodontal) .
+Tabla Resumen de Pronóstico según Tiempo Extraoral
+
+Tiempo extraoral	Estado del ligamento periodontal	Pronóstico esperado
+Inmediato (< 30 min)	Células viables	Muy bueno (supervivencia a largo plazo alta)
+En medio húmedo (< 60 min)	Células comprometidas pero recuperables	Bueno (puede requerir endodoncia)
+Seco (> 60 min)	Células no viables	Reservado (alto riesgo de anquilosis y reabsorción)
+Si tienes dudas sobre algún paso específico o necesitas profundizar en el manejo de un caso concreto (por ejemplo, diente inmaduro), puedes consultarlo.

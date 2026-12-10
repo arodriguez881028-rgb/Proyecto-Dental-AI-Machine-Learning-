@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-07",
+  "answer_number": 2,
+  "title": "Protocolo de caries profunda",
+  "source": "Texto aportado por el usuario en el chat",
+  "text_file": "prepared_answers/caries_profunda.txt",
+  "text_sha256": "6f7e6d7081d9b1e402f7f476fa206a36335d111c8f48f7fb751aa6b6b24cb26d",
+  "local_generation_required": false,
+  "included_in_rag_index": false,
+  "clinical_validation": false,
+  "protected_code_unchanged": {
+    "generation_guard.py": true,
+    "clinical_review_store.py": true,
+    "rag_app.py": true,
+    "hybrid_retriever.py": true
+  },
+  "frontend_health": "ok",
+  "tests_log": "platform/checkpoints/prepared_caries_tests_20261207.log"
+}

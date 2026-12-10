@@ -1,0 +1,10 @@
+{
+  "change": "DetectionPredictor direct call now explicitly sets rect=True, matching the original YOLO.predict transport default read from framework source",
+  "reason": "preprocessing alignment, not tuning",
+  "retained_initial_predictions": [
+    "initial_rect_false_local_smoke_prediction.json",
+    "initial_rect_false_public_demo_prediction.json"
+  ],
+  "weights_changed": false,
+  "RAG_results_changed": false
+}

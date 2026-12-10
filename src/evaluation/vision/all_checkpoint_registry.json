@@ -1,0 +1,1456 @@
+[
+  {
+    "model_id": "01_modelo2_patologia__best",
+    "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/01_modelo2_patologia/best.pt",
+    "sha256": "29c0a3c84fb78f2a6a28a4a8755366c6e1a241ebd0289ccdf0c97ad3f227cb2a",
+    "input_size": 224,
+    "classes": {
+      "0": "Impacted",
+      "1": "Caries",
+      "2": "Periapical_Lesion",
+      "3": "Deep_Caries"
+    },
+    "group": "patologia_4",
+    "original_checkpoint_metrics": {
+      "metrics/precision(B)": 0.84339,
+      "metrics/recall(B)": 0.84969,
+      "metrics/mAP50(B)": 0.89081,
+      "metrics/mAP50-95(B)": 0.88904,
+      "val/box_loss": 0.18625,
+      "val/cls_loss": 0.42698,
+      "val/dfl_loss": 0.89495,
+      "fitness": 0.88904
+    },
+    "aliases": [
+      "~/TODOS_LOS_MODELOS/03_SOLO_BEST_WEIGHTS/01_modelo2_patologia_best.pt",
+      "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/01_modelo2_patologia/best.pt",
+      "~/dental-caries-detection-yolo11/weights/best_yolo11n_dental.pt"
+    ]
+  },
+  {
+    "model_id": "01_modelo2_patologia__last",
+    "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/01_modelo2_patologia/last.pt",
+    "sha256": "b2fb9abf46ccb3a60f2f882859e3acad3013de6c223e18c59dbe18da4bf54077",
+    "input_size": 224,
+    "classes": {
+      "0": "Impacted",
+      "1": "Caries",
+      "2": "Periapical_Lesion",
+      "3": "Deep_Caries"
+    },
+    "group": "patologia_4",
+    "original_checkpoint_metrics": {
+      "metrics/precision(B)": 0.76544,
+      "metrics/recall(B)": 0.76373,
+      "metrics/mAP50(B)": 0.823,
+      "metrics/mAP50-95(B)": 0.823,
+      "val/box_loss": 0.13276,
+      "val/cls_loss": 0.48066,
+      "val/dfl_loss": 0.88163,
+      "fitness": 0.823
+    },
+    "aliases": [
+      "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/01_modelo2_patologia/last.pt"
+    ]
+  },
+  {
+    "model_id": "02_modelo1_fdi_panoramicas-2__best",
+    "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/02_modelo1_fdi_panoramicas-2/best.pt",
+    "sha256": "68486c461345fa5a29301f98d6ce46ed3f5297291250872b1eeef3548a5ec9d8",
+    "input_size": 640,
+    "classes": {
+      "0": "11",
+      "1": "12",
+      "2": "13",
+      "3": "14",
+      "4": "15",
+      "5": "16",
+      "6": "17",
+      "7": "18",
+      "8": "21",
+      "9": "22",
+      "10": "23",
+      "11": "24",
+      "12": "25",
+      "13": "26",
+      "14": "27",
+      "15": "28",
+      "16": "31",
+      "17": "32",
+      "18": "33",
+      "19": "34",
+      "20": "35",
+      "21": "36",
+      "22": "37",
+      "23": "38",
+      "24": "41",
+      "25": "42",
+      "26": "43",
+      "27": "44",
+      "28": "45",
+      "29": "46",
+      "30": "47",
+      "31": "48"
+    },
+    "group": "FDI_32",
+    "original_checkpoint_metrics": {
+      "metrics/precision(B)": 0.92269,
+      "metrics/recall(B)": 0.91031,
+      "metrics/mAP50(B)": 0.96526,
+      "metrics/mAP50-95(B)": 0.78603,
+      "val/box_loss": 0.75062,
+      "val/cls_loss": 0.50037,
+      "val/dfl_loss": 0.92343,
+      "fitness": 0.78603
+    },
+    "aliases": [
+      "~/TODOS_LOS_MODELOS/03_SOLO_BEST_WEIGHTS/02_modelo1_fdi_panoramicas-2_best.pt",
+      "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/02_modelo1_fdi_panoramicas-2/best.pt"
+    ]
+  },
+  {
+    "model_id": "02_modelo1_fdi_panoramicas-2__last",
+    "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/02_modelo1_fdi_panoramicas-2/last.pt",
+    "sha256": "6ac7b8496036356623f0c0dfaf101d35903d4db63959b4e40ae6735584c4fae8",
+    "input_size": 640,
+    "classes": {
+      "0": "11",
+      "1": "12",
+      "2": "13",
+      "3": "14",
+      "4": "15",
+      "5": "16",
+      "6": "17",
+      "7": "18",
+      "8": "21",
+      "9": "22",
+      "10": "23",
+      "11": "24",
+      "12": "25",
+      "13": "26",
+      "14": "27",
+      "15": "28",
+      "16": "31",
+      "17": "32",
+      "18": "33",
+      "19": "34",
+      "20": "35",
+      "21": "36",
+      "22": "37",
+      "23": "38",
+      "24": "41",
+      "25": "42",
+      "26": "43",
+      "27": "44",
+      "28": "45",
+      "29": "46",
+      "30": "47",
+      "31": "48"
+    },
+    "group": "FDI_32",
+    "original_checkpoint_metrics": {
+      "metrics/precision(B)": 0.80198,
+      "metrics/recall(B)": 0.80831,
+      "metrics/mAP50(B)": 0.81423,
+      "metrics/mAP50-95(B)": 0.66111,
+      "val/box_loss": 0.75032,
+      "val/cls_loss": 0.77608,
+      "val/dfl_loss": 0.93254,
+      "fitness": 0.66111
+    },
+    "aliases": [
+      "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/02_modelo1_fdi_panoramicas-2/last.pt"
+    ]
+  },
+  {
+    "model_id": "03_detector_fdi_panoramicas-4__best",
+    "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/03_detector_fdi_panoramicas-4/best.pt",
+    "sha256": "dc51746cf5223245ac6d06a6be20c0659dd0686b91b239fbce912e924b5a9b2f",
+    "input_size": 640,
+    "classes": {
+      "0": "11",
+      "1": "12",
+      "2": "13",
+      "3": "14",
+      "4": "15",
+      "5": "16",
+      "6": "17",
+      "7": "18",
+      "8": "21",
+      "9": "22",
+      "10": "23",
+      "11": "24",
+      "12": "25",
+      "13": "26",
+      "14": "27",
+      "15": "28",
+      "16": "31",
+      "17": "32",
+      "18": "33",
+      "19": "34",
+      "20": "35",
+      "21": "36",
+      "22": "37",
+      "23": "38",
+      "24": "41",
+      "25": "42",
+      "26": "43",
+      "27": "44",
+      "28": "45",
+      "29": "46",
+      "30": "47",
+      "31": "48"
+    },
+    "group": "FDI_32",
+    "original_checkpoint_metrics": {
+      "metrics/precision(B)": 0.85131,
+      "metrics/recall(B)": 0.86151,
+      "metrics/mAP50(B)": 0.91831,
+      "metrics/mAP50-95(B)": 0.72653,
+      "val/box_loss": 0.82182,
+      "val/cls_loss": 0.66606,
+      "val/dfl_loss": 0.9166,
+      "fitness": 0.72653
+    },
+    "aliases": [
+      "~/TODOS_LOS_MODELOS/03_SOLO_BEST_WEIGHTS/03_detector_fdi_panoramicas-4_best.pt",
+      "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/03_detector_fdi_panoramicas-4/best.pt"
+    ]
+  },
+  {
+    "model_id": "03_detector_fdi_panoramicas-4__last",
+    "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/03_detector_fdi_panoramicas-4/last.pt",
+    "sha256": "55798a9d18d8eafb7fecf596bc4f7c41dd44ae6b6bf143de2f362dc4bfd7958d",
+    "input_size": 640,
+    "classes": {
+      "0": "11",
+      "1": "12",
+      "2": "13",
+      "3": "14",
+      "4": "15",
+      "5": "16",
+      "6": "17",
+      "7": "18",
+      "8": "21",
+      "9": "22",
+      "10": "23",
+      "11": "24",
+      "12": "25",
+      "13": "26",
+      "14": "27",
+      "15": "28",
+      "16": "31",
+      "17": "32",
+      "18": "33",
+      "19": "34",
+      "20": "35",
+      "21": "36",
+      "22": "37",
+      "23": "38",
+      "24": "41",
+      "25": "42",
+      "26": "43",
+      "27": "44",
+      "28": "45",
+      "29": "46",
+      "30": "47",
+      "31": "48"
+    },
+    "group": "FDI_32",
+    "original_checkpoint_metrics": {
+      "metrics/precision(B)": 0.66716,
+      "metrics/recall(B)": 0.8149,
+      "metrics/mAP50(B)": 0.78851,
+      "metrics/mAP50-95(B)": 0.62514,
+      "val/box_loss": 0.81572,
+      "val/cls_loss": 0.97882,
+      "val/dfl_loss": 0.9166,
+      "fitness": 0.62514
+    },
+    "aliases": [
+      "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/03_detector_fdi_panoramicas-4/last.pt"
+    ]
+  },
+  {
+    "model_id": "04_dental_gpu_v5__best",
+    "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/04_dental_gpu_v5/best.pt",
+    "sha256": "4f07d15856bf04edda2eaad7ed030d1d32bf3bc25d0557d73018224f8b8909be",
+    "input_size": 640,
+    "classes": {
+      "0": "Impacted",
+      "1": "Caries",
+      "2": "Periapical_Lesion",
+      "3": "Deep_Caries"
+    },
+    "group": "patologia_4",
+    "original_checkpoint_metrics": {
+      "metrics/precision(B)": 0.78385,
+      "metrics/recall(B)": 0.69729,
+      "metrics/mAP50(B)": 0.7785,
+      "metrics/mAP50-95(B)": 0.57725,
+      "val/box_loss": 0.7195,
+      "val/cls_loss": 0.81709,
+      "val/dfl_loss": 1.0105,
+      "fitness": 0.57725
+    },
+    "aliases": [
+      "~/TODOS_LOS_MODELOS/03_SOLO_BEST_WEIGHTS/04_dental_gpu_v5_best.pt",
+      "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/04_dental_gpu_v5/best.pt",
+      "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/04_dental_gpu_v5/last.pt"
+    ]
+  },
+  {
+    "model_id": "05_proyecto_final_modelo__best",
+    "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/05_proyecto_final_modelo/best.pt",
+    "sha256": "d43a47350c2665109239fba631617bb0142e53d73057d1c40a32099e8abddbbc",
+    "input_size": 640,
+    "classes": {
+      "0": "Impacted",
+      "1": "Caries",
+      "2": "Periapical_Lesion",
+      "3": "Deep_Caries"
+    },
+    "group": "patologia_4",
+    "original_checkpoint_metrics": {
+      "metrics/precision(B)": 0.79275,
+      "metrics/recall(B)": 0.7236,
+      "metrics/mAP50(B)": 0.76974,
+      "metrics/mAP50-95(B)": 0.58307,
+      "val/box_loss": 0.7117,
+      "val/cls_loss": 0.90699,
+      "val/dfl_loss": 1.02034,
+      "fitness": 0.58307
+    },
+    "aliases": [
+      "~/TODOS_LOS_MODELOS/03_SOLO_BEST_WEIGHTS/05_proyecto_final_modelo_best.pt",
+      "~/TODOS_LOS_MODELOS/03_SOLO_BEST_WEIGHTS/06_dental_gpu_v5_final-2_best.pt",
+      "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/05_proyecto_final_modelo/best.pt",
+      "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/06_dental_gpu_v5_final-2/best.pt"
+    ]
+  },
+  {
+    "model_id": "06_dental_gpu_v5_final-2__last",
+    "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/06_dental_gpu_v5_final-2/last.pt",
+    "sha256": "68d04c8ea7af06fd7fbc59ef26e20daf7712c66d7dec0150e620ce175bcfe633",
+    "input_size": 640,
+    "classes": {
+      "0": "Impacted",
+      "1": "Caries",
+      "2": "Periapical_Lesion",
+      "3": "Deep_Caries"
+    },
+    "group": "patologia_4",
+    "original_checkpoint_metrics": {
+      "metrics/precision(B)": 0.76822,
+      "metrics/recall(B)": 0.74388,
+      "metrics/mAP50(B)": 0.75996,
+      "metrics/mAP50-95(B)": 0.57902,
+      "val/box_loss": 0.70918,
+      "val/cls_loss": 0.91628,
+      "val/dfl_loss": 1.02104,
+      "fitness": 0.57902
+    },
+    "aliases": [
+      "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/06_dental_gpu_v5_final-2/last.pt"
+    ]
+  },
+  {
+    "model_id": "07_dental_gpu_v6_yolov8m__best",
+    "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/07_dental_gpu_v6_yolov8m/best.pt",
+    "sha256": "a02c98b222dbea7c9bdd25657ca2e070940f580b4d726922aafd672198efffe4",
+    "input_size": 640,
+    "classes": {
+      "0": "Impacted",
+      "1": "Caries",
+      "2": "Periapical_Lesion",
+      "3": "Deep_Caries"
+    },
+    "group": "patologia_4",
+    "original_checkpoint_metrics": {
+      "metrics/precision(B)": 0.76305,
+      "metrics/recall(B)": 0.7039,
+      "metrics/mAP50(B)": 0.76276,
+      "metrics/mAP50-95(B)": 0.5794,
+      "val/box_loss": 0.71425,
+      "val/cls_loss": 0.75287,
+      "val/dfl_loss": 1.00991,
+      "fitness": 0.5794
+    },
+    "aliases": [
+      "~/TODOS_LOS_MODELOS/03_SOLO_BEST_WEIGHTS/07_dental_gpu_v6_yolov8m_best.pt",
+      "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/07_dental_gpu_v6_yolov8m/best.pt"
+    ]
+  },
+  {
+    "model_id": "07_dental_gpu_v6_yolov8m__last",
+    "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/07_dental_gpu_v6_yolov8m/last.pt",
+    "sha256": "77c9d7eb697e246e3c869b2a68ba75f6197bcb87be846c8f8867331feb33fb26",
+    "input_size": 640,
+    "classes": {
+      "0": "Impacted",
+      "1": "Caries",
+      "2": "Periapical_Lesion",
+      "3": "Deep_Caries"
+    },
+    "group": "patologia_4",
+    "original_checkpoint_metrics": {
+      "metrics/precision(B)": 0.76617,
+      "metrics/recall(B)": 0.6913,
+      "metrics/mAP50(B)": 0.75227,
+      "metrics/mAP50-95(B)": 0.56932,
+      "val/box_loss": 0.71495,
+      "val/cls_loss": 0.76683,
+      "val/dfl_loss": 1.01181,
+      "fitness": 0.56932
+    },
+    "aliases": [
+      "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/07_dental_gpu_v6_yolov8m/last.pt"
+    ]
+  },
+  {
+    "model_id": "08_dental_gpu_v4_final__best",
+    "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/08_dental_gpu_v4_final/best.pt",
+    "sha256": "7382a5432564024e5529be243a638480fb77be10f9e8702a8caf8a4cabd00f53",
+    "input_size": 640,
+    "classes": {
+      "0": "Impacted",
+      "1": "Caries",
+      "2": "Periapical_Lesion",
+      "3": "Deep_Caries"
+    },
+    "group": "patologia_4",
+    "original_checkpoint_metrics": {
+      "metrics/precision(B)": 0.7901,
+      "metrics/recall(B)": 0.67492,
+      "metrics/mAP50(B)": 0.75371,
+      "metrics/mAP50-95(B)": 0.5152,
+      "val/box_loss": 0.83551,
+      "val/cls_loss": 0.85296,
+      "val/dfl_loss": 0.99221,
+      "fitness": 0.5152
+    },
+    "aliases": [
+      "~/TODOS_LOS_MODELOS/03_SOLO_BEST_WEIGHTS/08_dental_gpu_v4_final_best.pt",
+      "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/08_dental_gpu_v4_final/best.pt"
+    ]
+  },
+  {
+    "model_id": "08_dental_gpu_v4_final__last",
+    "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/08_dental_gpu_v4_final/last.pt",
+    "sha256": "67695104a369881e1a4699674ffcec7ec6344353e24abdbf7e593118342bf2d8",
+    "input_size": 640,
+    "classes": {
+      "0": "Impacted",
+      "1": "Caries",
+      "2": "Periapical_Lesion",
+      "3": "Deep_Caries"
+    },
+    "group": "patologia_4",
+    "original_checkpoint_metrics": {
+      "metrics/precision(B)": 0.75353,
+      "metrics/recall(B)": 0.68927,
+      "metrics/mAP50(B)": 0.74043,
+      "metrics/mAP50-95(B)": 0.50231,
+      "val/box_loss": 0.84199,
+      "val/cls_loss": 0.88699,
+      "val/dfl_loss": 0.9962,
+      "fitness": 0.50231
+    },
+    "aliases": [
+      "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/08_dental_gpu_v4_final/last.pt"
+    ]
+  },
+  {
+    "model_id": "09_dental_gpu_v5_final__best",
+    "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/09_dental_gpu_v5_final/best.pt",
+    "sha256": "c54719c7c522be92b46ca66e73845cd9efc8814fbc69616f6ee2fb35da9ddda9",
+    "input_size": 640,
+    "classes": {
+      "0": "Impacted",
+      "1": "Caries",
+      "2": "Periapical_Lesion",
+      "3": "Deep_Caries"
+    },
+    "group": "patologia_4",
+    "original_checkpoint_metrics": {
+      "metrics/precision(B)": 0.74388,
+      "metrics/recall(B)": 0.7134,
+      "metrics/mAP50(B)": 0.75933,
+      "metrics/mAP50-95(B)": 0.56412,
+      "val/box_loss": 0.72,
+      "val/cls_loss": 0.87726,
+      "val/dfl_loss": 1.01629,
+      "fitness": 0.56412
+    },
+    "aliases": [
+      "~/TODOS_LOS_MODELOS/03_SOLO_BEST_WEIGHTS/09_dental_gpu_v5_final_best.pt",
+      "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/09_dental_gpu_v5_final/best.pt"
+    ]
+  },
+  {
+    "model_id": "09_dental_gpu_v5_final__last",
+    "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/09_dental_gpu_v5_final/last.pt",
+    "sha256": "21c4bcdd73544c3293cd1fe2055916aabfccf5430553b4952bd6a9196c9ef012",
+    "input_size": 640,
+    "classes": {
+      "0": "Impacted",
+      "1": "Caries",
+      "2": "Periapical_Lesion",
+      "3": "Deep_Caries"
+    },
+    "group": "patologia_4",
+    "original_checkpoint_metrics": {
+      "metrics/precision(B)": 0.70882,
+      "metrics/recall(B)": 0.71545,
+      "metrics/mAP50(B)": 0.73506,
+      "metrics/mAP50-95(B)": 0.53551,
+      "val/box_loss": 0.74778,
+      "val/cls_loss": 0.8526,
+      "val/dfl_loss": 1.03156,
+      "fitness": 0.53551
+    },
+    "aliases": [
+      "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/09_dental_gpu_v5_final/last.pt"
+    ]
+  },
+  {
+    "model_id": "10_dental_gpu_v3_enriquecid__best",
+    "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/10_dental_gpu_v3_enriquecid/best.pt",
+    "sha256": "7ac39a30323c563010d78795abadcc865b9876fe9e4b92cc62d0e76e8ec5cc18",
+    "input_size": 640,
+    "classes": {
+      "0": "Impacted",
+      "1": "Caries",
+      "2": "Periapical_Lesion",
+      "3": "Deep_Caries"
+    },
+    "group": "patologia_4",
+    "original_checkpoint_metrics": {
+      "metrics/precision(B)": 0.77466,
+      "metrics/recall(B)": 0.66161,
+      "metrics/mAP50(B)": 0.74028,
+      "metrics/mAP50-95(B)": 0.54382,
+      "val/box_loss": 0.83819,
+      "val/cls_loss": 0.72867,
+      "val/dfl_loss": 1.02486,
+      "fitness": 0.54382
+    },
+    "aliases": [
+      "~/TODOS_LOS_MODELOS/03_SOLO_BEST_WEIGHTS/10_dental_gpu_v3_enriquecid_best.pt",
+      "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/10_dental_gpu_v3_enriquecid/best.pt"
+    ]
+  },
+  {
+    "model_id": "10_dental_gpu_v3_enriquecid__last",
+    "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/10_dental_gpu_v3_enriquecid/last.pt",
+    "sha256": "12de2e3c2a0f161ef785e927b4faec69ca4019d1931f24f81cefa74d836ff4d5",
+    "input_size": 640,
+    "classes": {
+      "0": "Impacted",
+      "1": "Caries",
+      "2": "Periapical_Lesion",
+      "3": "Deep_Caries"
+    },
+    "group": "patologia_4",
+    "original_checkpoint_metrics": {
+      "metrics/precision(B)": 0.76405,
+      "metrics/recall(B)": 0.62559,
+      "metrics/mAP50(B)": 0.70325,
+      "metrics/mAP50-95(B)": 0.50472,
+      "val/box_loss": 0.84955,
+      "val/cls_loss": 0.80664,
+      "val/dfl_loss": 1.04496,
+      "fitness": 0.50472
+    },
+    "aliases": [
+      "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/10_dental_gpu_v3_enriquecid/last.pt"
+    ]
+  },
+  {
+    "model_id": "11_dental_cpu_v1__best",
+    "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/11_dental_cpu_v1/best.pt",
+    "sha256": "672d2202b6abd149a3c6d215dc24e16a166deecd9211b6e0a0b27acd9c561e24",
+    "input_size": 640,
+    "classes": {
+      "0": "Impacted",
+      "1": "Caries",
+      "2": "Periapical_Lesion",
+      "3": "Deep_Caries"
+    },
+    "group": "patologia_4",
+    "original_checkpoint_metrics": {
+      "metrics/precision(B)": 0.53143,
+      "metrics/recall(B)": 0.42045,
+      "metrics/mAP50(B)": 0.45255,
+      "metrics/mAP50-95(B)": 0.30639,
+      "val/box_loss": 1.07677,
+      "val/cls_loss": 1.60895,
+      "val/dfl_loss": 1.25993,
+      "fitness": 0.30639
+    },
+    "aliases": [
+      "~/TODOS_LOS_MODELOS/03_SOLO_BEST_WEIGHTS/11_dental_cpu_v1_best.pt",
+      "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/11_dental_cpu_v1/best.pt"
+    ]
+  },
+  {
+    "model_id": "11_dental_cpu_v1__last",
+    "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/11_dental_cpu_v1/last.pt",
+    "sha256": "defe6b8e61e2c9f1e03c5eb26f8210c8945f8f229c9f575da547a7ac99b25d11",
+    "input_size": 640,
+    "classes": {
+      "0": "Impacted",
+      "1": "Caries",
+      "2": "Periapical_Lesion",
+      "3": "Deep_Caries"
+    },
+    "group": "patologia_4",
+    "original_checkpoint_metrics": {
+      "metrics/precision(B)": 0.53143,
+      "metrics/recall(B)": 0.42045,
+      "metrics/mAP50(B)": 0.45255,
+      "metrics/mAP50-95(B)": 0.30639,
+      "val/box_loss": 1.07677,
+      "val/cls_loss": 1.60895,
+      "val/dfl_loss": 1.25993,
+      "fitness": 0.30639
+    },
+    "aliases": [
+      "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/11_dental_cpu_v1/last.pt"
+    ]
+  },
+  {
+    "model_id": "12_modelo1_fdi-2__best",
+    "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/12_modelo1_fdi-2/best.pt",
+    "sha256": "f3c85f34d033e3e98ccb2275a517c7aa948be9e3d9443ca8b7c943658bb7e349",
+    "input_size": 640,
+    "classes": {
+      "0": "11",
+      "1": "12",
+      "2": "13",
+      "3": "14",
+      "4": "15",
+      "5": "16",
+      "6": "17",
+      "7": "18",
+      "8": "21",
+      "9": "22",
+      "10": "23",
+      "11": "24",
+      "12": "25",
+      "13": "26",
+      "14": "27",
+      "15": "28",
+      "16": "31",
+      "17": "32",
+      "18": "33",
+      "19": "34",
+      "20": "35",
+      "21": "36",
+      "22": "37",
+      "23": "38",
+      "24": "41",
+      "25": "42",
+      "26": "43",
+      "27": "44",
+      "28": "45",
+      "29": "46",
+      "30": "47",
+      "31": "48"
+    },
+    "group": "FDI_32",
+    "original_checkpoint_metrics": {
+      "metrics/precision(B)": 0.48574,
+      "metrics/recall(B)": 0.52322,
+      "metrics/mAP50(B)": 0.47117,
+      "metrics/mAP50-95(B)": 0.31159,
+      "val/box_loss": 1.11619,
+      "val/cls_loss": 1.6252,
+      "val/dfl_loss": 1.08135,
+      "fitness": 0.31159
+    },
+    "aliases": [
+      "~/TODOS_LOS_MODELOS/03_SOLO_BEST_WEIGHTS/12_modelo1_fdi-2_best.pt",
+      "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/12_modelo1_fdi-2/best.pt"
+    ]
+  },
+  {
+    "model_id": "12_modelo1_fdi-2__last",
+    "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/12_modelo1_fdi-2/last.pt",
+    "sha256": "ef50c8b443f4cbb438fddd3f4c8951a11dfa353340a0b290c790501f946fb026",
+    "input_size": 640,
+    "classes": {
+      "0": "11",
+      "1": "12",
+      "2": "13",
+      "3": "14",
+      "4": "15",
+      "5": "16",
+      "6": "17",
+      "7": "18",
+      "8": "21",
+      "9": "22",
+      "10": "23",
+      "11": "24",
+      "12": "25",
+      "13": "26",
+      "14": "27",
+      "15": "28",
+      "16": "31",
+      "17": "32",
+      "18": "33",
+      "19": "34",
+      "20": "35",
+      "21": "36",
+      "22": "37",
+      "23": "38",
+      "24": "41",
+      "25": "42",
+      "26": "43",
+      "27": "44",
+      "28": "45",
+      "29": "46",
+      "30": "47",
+      "31": "48"
+    },
+    "group": "FDI_32",
+    "original_checkpoint_metrics": {
+      "metrics/precision(B)": 0.60174,
+      "metrics/recall(B)": 0.41894,
+      "metrics/mAP50(B)": 0.41059,
+      "metrics/mAP50-95(B)": 0.27703,
+      "val/box_loss": 1.12607,
+      "val/cls_loss": 1.61019,
+      "val/dfl_loss": 1.07844,
+      "fitness": 0.27703
+    },
+    "aliases": [
+      "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/12_modelo1_fdi-2/last.pt"
+    ]
+  },
+  {
+    "model_id": "13_modelo1_fdi-3__best",
+    "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/13_modelo1_fdi-3/best.pt",
+    "sha256": "3dc8f9826c3055983601f251b97b9b791ddba0a437097d0918b69d541a30a1de",
+    "input_size": 640,
+    "classes": {
+      "0": "11",
+      "1": "12",
+      "2": "13",
+      "3": "14",
+      "4": "15",
+      "5": "16",
+      "6": "17",
+      "7": "18",
+      "8": "21",
+      "9": "22",
+      "10": "23",
+      "11": "24",
+      "12": "25",
+      "13": "26",
+      "14": "27",
+      "15": "28",
+      "16": "31",
+      "17": "32",
+      "18": "33",
+      "19": "34",
+      "20": "35",
+      "21": "36",
+      "22": "37",
+      "23": "38",
+      "24": "41",
+      "25": "42",
+      "26": "43",
+      "27": "44",
+      "28": "45",
+      "29": "46",
+      "30": "47",
+      "31": "48"
+    },
+    "group": "FDI_32",
+    "original_checkpoint_metrics": {
+      "metrics/precision(B)": 0.48574,
+      "metrics/recall(B)": 0.52322,
+      "metrics/mAP50(B)": 0.47117,
+      "metrics/mAP50-95(B)": 0.31159,
+      "val/box_loss": 1.11619,
+      "val/cls_loss": 1.6252,
+      "val/dfl_loss": 1.08135,
+      "fitness": 0.31159
+    },
+    "aliases": [
+      "~/TODOS_LOS_MODELOS/03_SOLO_BEST_WEIGHTS/13_modelo1_fdi-3_best.pt",
+      "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/13_modelo1_fdi-3/best.pt"
+    ]
+  },
+  {
+    "model_id": "13_modelo1_fdi-3__last",
+    "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/13_modelo1_fdi-3/last.pt",
+    "sha256": "10f38b1235ed5d87ad523f2f694d757142f0b4d5a31efe10c5b8de98bd1dfd96",
+    "input_size": 640,
+    "classes": {
+      "0": "11",
+      "1": "12",
+      "2": "13",
+      "3": "14",
+      "4": "15",
+      "5": "16",
+      "6": "17",
+      "7": "18",
+      "8": "21",
+      "9": "22",
+      "10": "23",
+      "11": "24",
+      "12": "25",
+      "13": "26",
+      "14": "27",
+      "15": "28",
+      "16": "31",
+      "17": "32",
+      "18": "33",
+      "19": "34",
+      "20": "35",
+      "21": "36",
+      "22": "37",
+      "23": "38",
+      "24": "41",
+      "25": "42",
+      "26": "43",
+      "27": "44",
+      "28": "45",
+      "29": "46",
+      "30": "47",
+      "31": "48"
+    },
+    "group": "FDI_32",
+    "original_checkpoint_metrics": {
+      "metrics/precision(B)": 0.60174,
+      "metrics/recall(B)": 0.41894,
+      "metrics/mAP50(B)": 0.41059,
+      "metrics/mAP50-95(B)": 0.27703,
+      "val/box_loss": 1.12607,
+      "val/cls_loss": 1.61019,
+      "val/dfl_loss": 1.07844,
+      "fitness": 0.27703
+    },
+    "aliases": [
+      "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/13_modelo1_fdi-3/last.pt"
+    ]
+  },
+  {
+    "model_id": "14_dental_gpu_v1-2__best",
+    "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/14_dental_gpu_v1-2/best.pt",
+    "sha256": "70ce4590808f1d2b97112f7af2a5345c7320cbb4222ff6297af4774dd4972f53",
+    "input_size": 640,
+    "classes": {
+      "0": "Impacted",
+      "1": "Caries",
+      "2": "Periapical_Lesion",
+      "3": "Deep_Caries"
+    },
+    "group": "patologia_4",
+    "original_checkpoint_metrics": {
+      "metrics/precision(B)": 0.51827,
+      "metrics/recall(B)": 0.5935,
+      "metrics/mAP50(B)": 0.45898,
+      "metrics/mAP50-95(B)": 0.30292,
+      "val/box_loss": 1.10204,
+      "val/cls_loss": 1.55976,
+      "val/dfl_loss": 1.28648,
+      "fitness": 0.30292
+    },
+    "aliases": [
+      "~/TODOS_LOS_MODELOS/03_SOLO_BEST_WEIGHTS/14_dental_gpu_v1-2_best.pt",
+      "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/14_dental_gpu_v1-2/best.pt"
+    ]
+  },
+  {
+    "model_id": "14_dental_gpu_v1-2__last",
+    "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/14_dental_gpu_v1-2/last.pt",
+    "sha256": "4fb4aa550ea666bcdc4f44c7b271c2ea54d3f2eee5cfe6527b71105d7ce2b434",
+    "input_size": 640,
+    "classes": {
+      "0": "Impacted",
+      "1": "Caries",
+      "2": "Periapical_Lesion",
+      "3": "Deep_Caries"
+    },
+    "group": "patologia_4",
+    "original_checkpoint_metrics": {
+      "metrics/precision(B)": 0.3471,
+      "metrics/recall(B)": 0.44986,
+      "metrics/mAP50(B)": 0.40678,
+      "metrics/mAP50-95(B)": 0.26288,
+      "val/box_loss": 1.15791,
+      "val/cls_loss": 1.72151,
+      "val/dfl_loss": 1.30654,
+      "fitness": 0.26288
+    },
+    "aliases": [
+      "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/14_dental_gpu_v1-2/last.pt"
+    ]
+  },
+  {
+    "model_id": "15_dental_gpu_v1__best",
+    "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/15_dental_gpu_v1/best.pt",
+    "sha256": "b94bfd0e56c6f8edd1da7a207ad44865e7507f0590639be66bc79fbac22b3a9a",
+    "input_size": 640,
+    "classes": {
+      "0": "Impacted",
+      "1": "Caries",
+      "2": "Periapical_Lesion",
+      "3": "Deep_Caries"
+    },
+    "group": "patologia_4",
+    "original_checkpoint_metrics": {
+      "metrics/precision(B)": 0.51827,
+      "metrics/recall(B)": 0.5935,
+      "metrics/mAP50(B)": 0.45898,
+      "metrics/mAP50-95(B)": 0.30292,
+      "val/box_loss": 1.10204,
+      "val/cls_loss": 1.55976,
+      "val/dfl_loss": 1.28648,
+      "fitness": 0.30292
+    },
+    "aliases": [
+      "~/TODOS_LOS_MODELOS/03_SOLO_BEST_WEIGHTS/15_dental_gpu_v1_best.pt",
+      "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/15_dental_gpu_v1/best.pt"
+    ]
+  },
+  {
+    "model_id": "15_dental_gpu_v1__last",
+    "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/15_dental_gpu_v1/last.pt",
+    "sha256": "13f36858618a296b1d3dd5c9401fa442b29bb3d77352b905a15e3517532c08a8",
+    "input_size": 640,
+    "classes": {
+      "0": "Impacted",
+      "1": "Caries",
+      "2": "Periapical_Lesion",
+      "3": "Deep_Caries"
+    },
+    "group": "patologia_4",
+    "original_checkpoint_metrics": {
+      "metrics/precision(B)": 0.56369,
+      "metrics/recall(B)": 0.36716,
+      "metrics/mAP50(B)": 0.40161,
+      "metrics/mAP50-95(B)": 0.26446,
+      "val/box_loss": 1.22153,
+      "val/cls_loss": 1.74342,
+      "val/dfl_loss": 1.38116,
+      "fitness": 0.26446
+    },
+    "aliases": [
+      "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/15_dental_gpu_v1/last.pt"
+    ]
+  },
+  {
+    "model_id": "16_dental_gpu_v1-3__best",
+    "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/16_dental_gpu_v1-3/best.pt",
+    "sha256": "5871a39dd9348c02c42b4fa3867bee06d6f383aa3fdbf7b9ab48cfaa5e80854d",
+    "input_size": 640,
+    "classes": {
+      "0": "Impacted",
+      "1": "Caries",
+      "2": "Periapical_Lesion",
+      "3": "Deep_Caries"
+    },
+    "group": "patologia_4",
+    "original_checkpoint_metrics": {
+      "metrics/precision(B)": 0.64695,
+      "metrics/recall(B)": 0.42106,
+      "metrics/mAP50(B)": 0.47095,
+      "metrics/mAP50-95(B)": 0.31129,
+      "val/box_loss": 1.11832,
+      "val/cls_loss": 1.60457,
+      "val/dfl_loss": 1.31545,
+      "fitness": 0.31129
+    },
+    "aliases": [
+      "~/TODOS_LOS_MODELOS/03_SOLO_BEST_WEIGHTS/16_dental_gpu_v1-3_best.pt",
+      "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/16_dental_gpu_v1-3/best.pt"
+    ]
+  },
+  {
+    "model_id": "16_dental_gpu_v1-3__last",
+    "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/16_dental_gpu_v1-3/last.pt",
+    "sha256": "c603d655a4fcf59cffd8138599d5d58e6f11afc881f4612ad0953e20c70e20ce",
+    "input_size": 640,
+    "classes": {
+      "0": "Impacted",
+      "1": "Caries",
+      "2": "Periapical_Lesion",
+      "3": "Deep_Caries"
+    },
+    "group": "patologia_4",
+    "original_checkpoint_metrics": {
+      "metrics/precision(B)": 0.42674,
+      "metrics/recall(B)": 0.43758,
+      "metrics/mAP50(B)": 0.36996,
+      "metrics/mAP50-95(B)": 0.24927,
+      "val/box_loss": 1.12541,
+      "val/cls_loss": 2.35453,
+      "val/dfl_loss": 1.33745,
+      "fitness": 0.24927
+    },
+    "aliases": [
+      "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/16_dental_gpu_v1-3/last.pt"
+    ]
+  },
+  {
+    "model_id": "17_modelo1_fdi_small__best",
+    "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/17_modelo1_fdi_small/best.pt",
+    "sha256": "c431a7d12adb55560efe583ef38a22bc864bf19937f8edfe268b64139d6d47d5",
+    "input_size": 640,
+    "classes": {
+      "0": "11",
+      "1": "12",
+      "2": "13",
+      "3": "14",
+      "4": "15",
+      "5": "16",
+      "6": "17",
+      "7": "18",
+      "8": "21",
+      "9": "22",
+      "10": "23",
+      "11": "24",
+      "12": "25",
+      "13": "26",
+      "14": "27",
+      "15": "28",
+      "16": "31",
+      "17": "32",
+      "18": "33",
+      "19": "34",
+      "20": "35",
+      "21": "36",
+      "22": "37",
+      "23": "38",
+      "24": "41",
+      "25": "42",
+      "26": "43",
+      "27": "44",
+      "28": "45",
+      "29": "46",
+      "30": "47",
+      "31": "48"
+    },
+    "group": "FDI_32",
+    "original_checkpoint_metrics": {
+      "metrics/precision(B)": 0.39131,
+      "metrics/recall(B)": 0.65454,
+      "metrics/mAP50(B)": 0.53312,
+      "metrics/mAP50-95(B)": 0.38205,
+      "val/box_loss": 1.07921,
+      "val/cls_loss": 1.39549,
+      "val/dfl_loss": 1.09495,
+      "fitness": 0.38205
+    },
+    "aliases": [
+      "~/TODOS_LOS_MODELOS/03_SOLO_BEST_WEIGHTS/17_modelo1_fdi_small_best.pt",
+      "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/17_modelo1_fdi_small/best.pt"
+    ]
+  },
+  {
+    "model_id": "17_modelo1_fdi_small__last",
+    "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/17_modelo1_fdi_small/last.pt",
+    "sha256": "05c89c4a036740a8cba5000562b7ca7df47b7875108e42fef79684480114f164",
+    "input_size": 640,
+    "classes": {
+      "0": "11",
+      "1": "12",
+      "2": "13",
+      "3": "14",
+      "4": "15",
+      "5": "16",
+      "6": "17",
+      "7": "18",
+      "8": "21",
+      "9": "22",
+      "10": "23",
+      "11": "24",
+      "12": "25",
+      "13": "26",
+      "14": "27",
+      "15": "28",
+      "16": "31",
+      "17": "32",
+      "18": "33",
+      "19": "34",
+      "20": "35",
+      "21": "36",
+      "22": "37",
+      "23": "38",
+      "24": "41",
+      "25": "42",
+      "26": "43",
+      "27": "44",
+      "28": "45",
+      "29": "46",
+      "30": "47",
+      "31": "48"
+    },
+    "group": "FDI_32",
+    "original_checkpoint_metrics": {
+      "metrics/precision(B)": 0.4195,
+      "metrics/recall(B)": 0.42449,
+      "metrics/mAP50(B)": 0.3696,
+      "metrics/mAP50-95(B)": 0.2503,
+      "val/box_loss": 1.18201,
+      "val/cls_loss": 2.179,
+      "val/dfl_loss": 1.17652,
+      "fitness": 0.2503
+    },
+    "aliases": [
+      "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/17_modelo1_fdi_small/last.pt"
+    ]
+  },
+  {
+    "model_id": "18_modelo1_morfo__best",
+    "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/18_modelo1_morfo/best.pt",
+    "sha256": "a945acf41bf88559fa088638691e7cc67e4a73f2ca65df5246200dded85a58f2",
+    "input_size": 640,
+    "classes": {
+      "0": "Incisivos",
+      "1": "Caninos",
+      "2": "Premolares",
+      "3": "Molares"
+    },
+    "group": "morfologia_4",
+    "original_checkpoint_metrics": {
+      "metrics/precision(B)": 0.31802,
+      "metrics/recall(B)": 0.5799,
+      "metrics/mAP50(B)": 0.40389,
+      "metrics/mAP50-95(B)": 0.24674,
+      "val/box_loss": 1.12366,
+      "val/cls_loss": 1.24701,
+      "val/dfl_loss": 1.11913,
+      "fitness": 0.24674
+    },
+    "aliases": [
+      "~/TODOS_LOS_MODELOS/03_SOLO_BEST_WEIGHTS/18_modelo1_morfo_best.pt",
+      "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/18_modelo1_morfo/best.pt"
+    ]
+  },
+  {
+    "model_id": "18_modelo1_morfo__last",
+    "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/18_modelo1_morfo/last.pt",
+    "sha256": "28943070517757434058e10bb0fba2db34586c0b420109bd64914d240f279322",
+    "input_size": 640,
+    "classes": {
+      "0": "Incisivos",
+      "1": "Caninos",
+      "2": "Premolares",
+      "3": "Molares"
+    },
+    "group": "morfologia_4",
+    "original_checkpoint_metrics": {
+      "metrics/precision(B)": 0.21733,
+      "metrics/recall(B)": 0.39184,
+      "metrics/mAP50(B)": 0.30291,
+      "metrics/mAP50-95(B)": 0.18702,
+      "val/box_loss": 1.10481,
+      "val/cls_loss": 1.256,
+      "val/dfl_loss": 1.10467,
+      "fitness": 0.18702
+    },
+    "aliases": [
+      "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/18_modelo1_morfo/last.pt"
+    ]
+  },
+  {
+    "model_id": "19_modelo1_fdi__best",
+    "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/19_modelo1_fdi/best.pt",
+    "sha256": "3d7176da5602b9a8c00b82c239d69cbaad72689c47bc69a05f204dc1ff7a7ebb",
+    "input_size": 640,
+    "classes": {
+      "0": "11",
+      "1": "12",
+      "2": "13",
+      "3": "14",
+      "4": "15",
+      "5": "16",
+      "6": "17",
+      "7": "18",
+      "8": "21",
+      "9": "22",
+      "10": "23",
+      "11": "24",
+      "12": "25",
+      "13": "26",
+      "14": "27",
+      "15": "28",
+      "16": "31",
+      "17": "32",
+      "18": "33",
+      "19": "34",
+      "20": "35",
+      "21": "36",
+      "22": "37",
+      "23": "38",
+      "24": "41",
+      "25": "42",
+      "26": "43",
+      "27": "44",
+      "28": "45",
+      "29": "46",
+      "30": "47",
+      "31": "48"
+    },
+    "group": "FDI_32",
+    "original_checkpoint_metrics": {
+      "metrics/precision(B)": 0.40034,
+      "metrics/recall(B)": 0.32923,
+      "metrics/mAP50(B)": 0.25066,
+      "metrics/mAP50-95(B)": 0.16807,
+      "val/box_loss": 1.13245,
+      "val/cls_loss": 1.94287,
+      "val/dfl_loss": 1.09144,
+      "fitness": 0.16807
+    },
+    "aliases": [
+      "~/TODOS_LOS_MODELOS/03_SOLO_BEST_WEIGHTS/19_modelo1_fdi_best.pt",
+      "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/19_modelo1_fdi/best.pt",
+      "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/19_modelo1_fdi/last.pt"
+    ]
+  },
+  {
+    "model_id": "20_yolo_dentex_fdi_patologia-4__best",
+    "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/20_yolo_dentex_fdi_patologia-4/best.pt",
+    "sha256": "3f783f6e26262bd96cda7ffca3cc39737c65f02f66be7f3025f065fb404729fe",
+    "input_size": 1024,
+    "classes": {
+      "0": "11_caries",
+      "1": "11_deep_caries",
+      "2": "11_periapical_lesion",
+      "3": "12_caries",
+      "4": "12_deep_caries",
+      "5": "12_periapical_lesion",
+      "6": "13_caries",
+      "7": "13_deep_caries",
+      "8": "13_periapical_lesion",
+      "9": "14_caries",
+      "10": "14_deep_caries",
+      "11": "14_periapical_lesion",
+      "12": "15_caries",
+      "13": "15_deep_caries",
+      "14": "15_periapical_lesion",
+      "15": "16_caries",
+      "16": "16_deep_caries",
+      "17": "16_periapical_lesion",
+      "18": "17_caries",
+      "19": "17_deep_caries",
+      "20": "17_periapical_lesion",
+      "21": "18_caries",
+      "22": "18_deep_caries",
+      "23": "18_impacted",
+      "24": "21_caries",
+      "25": "21_deep_caries",
+      "26": "21_periapical_lesion",
+      "27": "22_caries",
+      "28": "22_deep_caries",
+      "29": "22_periapical_lesion",
+      "30": "23_caries",
+      "31": "23_deep_caries",
+      "32": "23_periapical_lesion",
+      "33": "24_caries",
+      "34": "24_deep_caries",
+      "35": "24_periapical_lesion",
+      "36": "25_caries",
+      "37": "25_deep_caries",
+      "38": "25_periapical_lesion",
+      "39": "26_caries",
+      "40": "26_deep_caries",
+      "41": "26_periapical_lesion",
+      "42": "27_caries",
+      "43": "27_deep_caries",
+      "44": "28_caries",
+      "45": "28_deep_caries",
+      "46": "28_impacted",
+      "47": "31_caries",
+      "48": "31_deep_caries",
+      "49": "31_periapical_lesion",
+      "50": "32_caries",
+      "51": "32_deep_caries",
+      "52": "32_periapical_lesion",
+      "53": "33_caries",
+      "54": "33_deep_caries",
+      "55": "33_periapical_lesion",
+      "56": "34_caries",
+      "57": "34_deep_caries",
+      "58": "34_periapical_lesion",
+      "59": "35_caries",
+      "60": "35_deep_caries",
+      "61": "35_periapical_lesion",
+      "62": "36_caries",
+      "63": "36_deep_caries",
+      "64": "36_periapical_lesion",
+      "65": "37_caries",
+      "66": "37_deep_caries",
+      "67": "37_periapical_lesion",
+      "68": "38_caries",
+      "69": "38_deep_caries",
+      "70": "38_impacted",
+      "71": "38_periapical_lesion",
+      "72": "41_caries",
+      "73": "41_deep_caries",
+      "74": "41_periapical_lesion",
+      "75": "42_caries",
+      "76": "42_deep_caries",
+      "77": "42_periapical_lesion",
+      "78": "43_caries",
+      "79": "43_deep_caries",
+      "80": "43_periapical_lesion",
+      "81": "44_caries",
+      "82": "44_deep_caries",
+      "83": "44_periapical_lesion",
+      "84": "45_caries",
+      "85": "45_deep_caries",
+      "86": "45_periapical_lesion",
+      "87": "46_caries",
+      "88": "46_deep_caries",
+      "89": "46_periapical_lesion",
+      "90": "47_caries",
+      "91": "47_deep_caries",
+      "92": "47_periapical_lesion",
+      "93": "48_caries",
+      "94": "48_deep_caries",
+      "95": "48_impacted",
+      "96": "48_periapical_lesion"
+    },
+    "group": "FDI_patologia_97",
+    "original_checkpoint_metrics": {
+      "metrics/precision(B)": 0.45343,
+      "metrics/recall(B)": 0.29026,
+      "metrics/mAP50(B)": 0.25507,
+      "metrics/mAP50-95(B)": 0.17201,
+      "val/box_loss": 1.12506,
+      "val/cls_loss": 2.53023,
+      "val/dfl_loss": 1.24299,
+      "fitness": 0.17201
+    },
+    "aliases": [
+      "~/TODOS_LOS_MODELOS/03_SOLO_BEST_WEIGHTS/20_yolo_dentex_fdi_patologia-4_best.pt",
+      "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/20_yolo_dentex_fdi_patologia-4/best.pt"
+    ]
+  },
+  {
+    "model_id": "20_yolo_dentex_fdi_patologia-4__last",
+    "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/20_yolo_dentex_fdi_patologia-4/last.pt",
+    "sha256": "99e5c192836141256896079aea1d14728356d5bb460348e208f04ae7fa6956fb",
+    "input_size": 1024,
+    "classes": {
+      "0": "11_caries",
+      "1": "11_deep_caries",
+      "2": "11_periapical_lesion",
+      "3": "12_caries",
+      "4": "12_deep_caries",
+      "5": "12_periapical_lesion",
+      "6": "13_caries",
+      "7": "13_deep_caries",
+      "8": "13_periapical_lesion",
+      "9": "14_caries",
+      "10": "14_deep_caries",
+      "11": "14_periapical_lesion",
+      "12": "15_caries",
+      "13": "15_deep_caries",
+      "14": "15_periapical_lesion",
+      "15": "16_caries",
+      "16": "16_deep_caries",
+      "17": "16_periapical_lesion",
+      "18": "17_caries",
+      "19": "17_deep_caries",
+      "20": "17_periapical_lesion",
+      "21": "18_caries",
+      "22": "18_deep_caries",
+      "23": "18_impacted",
+      "24": "21_caries",
+      "25": "21_deep_caries",
+      "26": "21_periapical_lesion",
+      "27": "22_caries",
+      "28": "22_deep_caries",
+      "29": "22_periapical_lesion",
+      "30": "23_caries",
+      "31": "23_deep_caries",
+      "32": "23_periapical_lesion",
+      "33": "24_caries",
+      "34": "24_deep_caries",
+      "35": "24_periapical_lesion",
+      "36": "25_caries",
+      "37": "25_deep_caries",
+      "38": "25_periapical_lesion",
+      "39": "26_caries",
+      "40": "26_deep_caries",
+      "41": "26_periapical_lesion",
+      "42": "27_caries",
+      "43": "27_deep_caries",
+      "44": "28_caries",
+      "45": "28_deep_caries",
+      "46": "28_impacted",
+      "47": "31_caries",
+      "48": "31_deep_caries",
+      "49": "31_periapical_lesion",
+      "50": "32_caries",
+      "51": "32_deep_caries",
+      "52": "32_periapical_lesion",
+      "53": "33_caries",
+      "54": "33_deep_caries",
+      "55": "33_periapical_lesion",
+      "56": "34_caries",
+      "57": "34_deep_caries",
+      "58": "34_periapical_lesion",
+      "59": "35_caries",
+      "60": "35_deep_caries",
+      "61": "35_periapical_lesion",
+      "62": "36_caries",
+      "63": "36_deep_caries",
+      "64": "36_periapical_lesion",
+      "65": "37_caries",
+      "66": "37_deep_caries",
+      "67": "37_periapical_lesion",
+      "68": "38_caries",
+      "69": "38_deep_caries",
+      "70": "38_impacted",
+      "71": "38_periapical_lesion",
+      "72": "41_caries",
+      "73": "41_deep_caries",
+      "74": "41_periapical_lesion",
+      "75": "42_caries",
+      "76": "42_deep_caries",
+      "77": "42_periapical_lesion",
+      "78": "43_caries",
+      "79": "43_deep_caries",
+      "80": "43_periapical_lesion",
+      "81": "44_caries",
+      "82": "44_deep_caries",
+      "83": "44_periapical_lesion",
+      "84": "45_caries",
+      "85": "45_deep_caries",
+      "86": "45_periapical_lesion",
+      "87": "46_caries",
+      "88": "46_deep_caries",
+      "89": "46_periapical_lesion",
+      "90": "47_caries",
+      "91": "47_deep_caries",
+      "92": "47_periapical_lesion",
+      "93": "48_caries",
+      "94": "48_deep_caries",
+      "95": "48_impacted",
+      "96": "48_periapical_lesion"
+    },
+    "group": "FDI_patologia_97",
+    "original_checkpoint_metrics": {
+      "metrics/precision(B)": 0.49894,
+      "metrics/recall(B)": 0.24549,
+      "metrics/mAP50(B)": 0.22986,
+      "metrics/mAP50-95(B)": 0.15777,
+      "val/box_loss": 1.1759,
+      "val/cls_loss": 2.87516,
+      "val/dfl_loss": 1.28025,
+      "fitness": 0.15777
+    },
+    "aliases": [
+      "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/20_yolo_dentex_fdi_patologia-4/last.pt"
+    ]
+  }
+]

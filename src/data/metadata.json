@@ -1,0 +1,94 @@
+
+{
+    "13406_chairside_guide_caries_lesions_permanent_teeth.pdf": {
+        "organization": "ADA",
+        "topics": ["caries", "odontologia_restauradora"],
+        "population": ["adulta", "pediatrica"],
+        "dentition": ["permanente"],
+        "language": "en",
+        "document_type": "guia_clinica",
+        "clinical_scope": "odontologia",
+        "verification_status": "pendiente"
+    },
+    "Deep_Caries_Management_Guideline.pdf": {
+        "organization": "EFCD-ESE-ORCA-DGZ",
+        "topics": ["caries", "endodoncia"],
+        "population": ["adulta", "pediatrica"],
+        "dentition": ["permanente"],
+        "language": "en",
+        "document_type": "guia_clinica",
+        "clinical_scope": "odontologia",
+        "verification_status": "pendiente"
+    },
+    "GPC-3M-2023-Actualizacion.pdf": {
+        "organization": "SECIB",
+        "topics": ["cirugia_bucal"],
+        "population": ["no_especificada"],
+        "dentition": ["permanente"],
+        "language": "es",
+        "document_type": "guia_clinica",
+        "clinical_scope": "odontologia",
+        "verification_status": "pendiente"
+    },
+    "Guia_Antibiotico_Pediatria_paginas_38_39.pdf": {
+        "organization": null,
+        "topics": ["farmacologia", "antibioterapia"],
+        "population": ["pediatrica"],
+        "dentition": ["no_especificada"],
+        "language": "es",
+        "document_type": "extracto_guia",
+        "clinical_scope": "pediatria_general",
+        "verification_status": "pendiente"
+    },
+    "Spanish-IADT-guidelines-FULL-new-REV-2.pdf": {
+        "organization": "IADT",
+        "topics": ["traumatologia", "farmacologia"],
+        "population": ["adulta", "pediatrica"],
+        "dentition": ["temporal", "permanente"],
+        "language": "es",
+        "document_type": "guia_clinica",
+        "clinical_scope": "odontologia",
+        "verification_status": "pendiente"
+    },
+    "Tabla-dosis-antibióticos-pediatria.-v1.0..pdf": {
+        "organization": "SEIP",
+        "topics": ["farmacologia", "antibioterapia"],
+        "population": ["adulta", "pediatrica"],
+        "dentition": ["no_especificada"],
+        "language": "es",
+        "document_type": "tabla_farmacologica",
+        "clinical_scope": "pediatria_general",
+        "verification_status": "pendiente"
+    },
+    "Tratamientos_No_Restauradores_Caries_ADA.pdf": {
+        "organization": "ADA",
+        "topics": ["caries", "prevencion"],
+        "population": ["no_especificada"],
+        "dentition": ["no_especificada"],
+        "language": "no_verificado",
+        "document_type": "documento_derivado",
+        "clinical_scope": "odontologia",
+        "verification_status": "pendiente"
+    },
+    "bp_antibiotictherapy-2.pdf": {
+        "organization": "AAPD",
+        "topics": ["farmacologia", "antibioterapia"],
+        "population": ["pediatrica"],
+        "dentition": ["no_especificada"],
+        "language": "en",
+        "document_type": "guia_clinica",
+        "clinical_scope": "odontologia",
+        "verification_status": "pendiente"
+    },
+    "gpc_631_abordaje_procesos_bucales_aemps_compl_2-2.pdf": {
+        "organization": "AEMPS-PRAN",
+        "topics": ["farmacologia", "antibioterapia"],
+        "population": ["adulta", "pediatrica"],
+        "dentition": ["no_especificada"],
+        "language": "es",
+        "document_type": "guia_clinica",
+        "clinical_scope": "odontologia",
+        "verification_status": "pendiente"
+    }
+}
+

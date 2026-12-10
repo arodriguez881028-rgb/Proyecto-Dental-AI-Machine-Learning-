@@ -1,0 +1,2821 @@
+{
+  "archive_path": "~/Downloads/training_data.zip",
+  "annotations_member": "training_data/quadrant-enumeration-disease/train_quadrant_enumeration_disease.json",
+  "annotations_sha256": "6e1f702cfd6c83bc63660d9a0fd79fe5b26d5a54b63d93b954a02cc254314483",
+  "source_classes": {
+    "0": "Impacted",
+    "1": "Caries",
+    "2": "Periapical Lesion",
+    "3": "Deep Caries"
+  },
+  "cases": [
+    {
+      "image_id": 639,
+      "member": "training_data/quadrant-enumeration-disease/xrays/train_42.png",
+      "sha256": "5acf4ce948d3ce6ff520e85242cf08c530b13ca1ac3c2fcfa22cfb075558685a",
+      "width": 2828,
+      "height": 1316,
+      "ground_truth": [
+        {
+          "class_id": 1,
+          "xyxy": [
+            1394.0,
+            407.0,
+            1482.0,
+            720.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            672.0,
+            729.0,
+            928.0,
+            1003.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            823.0,
+            753.0,
+            1062.0,
+            1069.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1013.0,
+            758.0,
+            1145.0,
+            1077.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1774.0,
+            743.0,
+            2023.0,
+            1052.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1656.0,
+            437.0,
+            1784.0,
+            754.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            871.0,
+            457.0,
+            1045.0,
+            752.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1564.0,
+            730.0,
+            1690.0,
+            1061.0
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 645,
+      "member": "training_data/quadrant-enumeration-disease/xrays/train_197.png",
+      "sha256": "c0b9299176038b840e05ccf70f8cf1c168271958a37179ae72d8ff8ad232a0b7",
+      "width": 2872,
+      "height": 1504,
+      "ground_truth": [
+        {
+          "class_id": 1,
+          "xyxy": [
+            2177.0,
+            832.0,
+            2404.0,
+            1161.0
+          ]
+        },
+        {
+          "class_id": 2,
+          "xyxy": [
+            788.0,
+            858.0,
+            943.0,
+            1175.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            929.0,
+            810.0,
+            1103.0,
+            1139.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            797.0,
+            856.0,
+            942.0,
+            1130.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1788.0,
+            438.0,
+            1974.0,
+            757.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1891.0,
+            498.0,
+            2093.0,
+            788.0
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 704,
+      "member": "training_data/quadrant-enumeration-disease/xrays/train_599.png",
+      "sha256": "a8ff810f8767449ad7ec3d3c0a8d946bc5de8e56439054a785e209109feec155",
+      "width": 2872,
+      "height": 1504,
+      "ground_truth": [
+        {
+          "class_id": 0,
+          "xyxy": [
+            2185.0,
+            855.0,
+            2371.0,
+            1165.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            658.0,
+            454.0,
+            815.0,
+            810.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            775.0,
+            815.0,
+            986.0,
+            1164.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            2035.0,
+            498.0,
+            2206.0,
+            814.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1735.0,
+            831.0,
+            1875.0,
+            1214.0
+          ]
+        },
+        {
+          "class_id": 2,
+          "xyxy": [
+            1037.837837837838,
+            408.1081081081081,
+            1143.2432432432433,
+            812.1621621621622
+          ]
+        },
+        {
+          "class_id": 2,
+          "xyxy": [
+            1693.2432432432433,
+            409.4594594594595,
+            1843.2432432432433,
+            797.2972972972973
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 534,
+      "member": "training_data/quadrant-enumeration-disease/xrays/train_690.png",
+      "sha256": "3180fc569327225c96d30fab5a09c72ab5226fa9c216f34223faa7f4e68c6fb3",
+      "width": 2750,
+      "height": 1316,
+      "ground_truth": [
+        {
+          "class_id": 1,
+          "xyxy": [
+            877.3103448275863,
+            393.1379310344828,
+            1042.8275862068965,
+            717.2758620689656
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1807.5471698113206,
+            777.3584905660377,
+            2019.811320754717,
+            1055.6603773584905
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 405,
+      "member": "training_data/quadrant-enumeration-disease/xrays/train_259.png",
+      "sha256": "7901bc1699bdb002e35f0c4cf12b630ffb9f71f3f255d4a982d82e4e2e5133a3",
+      "width": 2816,
+      "height": 1316,
+      "ground_truth": [
+        {
+          "class_id": 1,
+          "xyxy": [
+            868.0,
+            297.53086419753083,
+            995.358024691358,
+            644.4444444444445
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1465.6666666666665,
+            402.0,
+            1539.7407407407406,
+            699.7654320987654
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1754.2592592592591,
+            621.4567901234567,
+            1962.9012345679012,
+            906.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1654.0246913580245,
+            656.0,
+            1806.0,
+            955.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1580.2469135802469,
+            665.4320987654321,
+            1693.0,
+            965.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            780.2469135802469,
+            661.7283950617284,
+            1050.6172839506173,
+            898.7654320987654
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 206,
+      "member": "training_data/quadrant-enumeration-disease/xrays/train_611.png",
+      "sha256": "dd7e55ca0a467037a3e3ffe43c74f45651569bab677b729e1cfa520ff0956408",
+      "width": 2912,
+      "height": 1316,
+      "ground_truth": []
+    },
+    {
+      "image_id": 338,
+      "member": "training_data/quadrant-enumeration-disease/xrays/train_565.png",
+      "sha256": "cf7f2e350f10cf91cf11428b9e725ba834829abb8b0f2f4f782a8cf1e1710aa5",
+      "width": 2861,
+      "height": 1316,
+      "ground_truth": [
+        {
+          "class_id": 0,
+          "xyxy": [
+            535.0,
+            651.0,
+            780.0,
+            894.0
+          ]
+        },
+        {
+          "class_id": 0,
+          "xyxy": [
+            2064.0,
+            636.0,
+            2232.0,
+            868.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            866.0,
+            661.0,
+            1119.0,
+            937.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1599.0,
+            680.0,
+            1709.0,
+            931.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1724.0,
+            362.0,
+            1895.0,
+            652.0
+          ]
+        },
+        {
+          "class_id": 0,
+          "xyxy": [
+            636.0,
+            211.0,
+            876.0,
+            485.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1489.6226415094338,
+            380.188679245283,
+            1592.4528301886792,
+            702.8301886792452
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1414.1509433962262,
+            370.75471698113205,
+            1518.8679245283017,
+            703.7735849056603
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1254.7169811320755,
+            416.9811320754717,
+            1336.7924528301887,
+            702.8301886792452
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 247,
+      "member": "training_data/quadrant-enumeration-disease/xrays/train_25.png",
+      "sha256": "5eec2ea4d3f912bbefb2ff96dbb84d1748bb3c3351705033217d247b787518a8",
+      "width": 2822,
+      "height": 1316,
+      "ground_truth": [
+        {
+          "class_id": 0,
+          "xyxy": [
+            1946.0,
+            859.0,
+            2154.0,
+            1078.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1805.0,
+            842.0,
+            1997.0,
+            1109.0
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 186,
+      "member": "training_data/quadrant-enumeration-disease/xrays/train_330.png",
+      "sha256": "e272e38fc20b293891aa6ec17d7f3b4d67b86476dcf560c08b5f83ab1db648f6",
+      "width": 3076,
+      "height": 1536,
+      "ground_truth": [
+        {
+          "class_id": 3,
+          "xyxy": [
+            2162.0,
+            804.0,
+            2335.0,
+            1063.0
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 225,
+      "member": "training_data/quadrant-enumeration-disease/xrays/train_464.png",
+      "sha256": "0166874dbfc0cd364cf1c5fde7d62c1138d6242739c3730c4c38e04b85811373",
+      "width": 2872,
+      "height": 1504,
+      "ground_truth": [
+        {
+          "class_id": 3,
+          "xyxy": [
+            2094.0,
+            768.0,
+            2336.0,
+            998.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1958.0,
+            765.0,
+            2151.0,
+            1017.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            978.0,
+            781.0,
+            1144.0,
+            1065.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            860.0,
+            799.0,
+            1020.0,
+            1066.0
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 694,
+      "member": "training_data/quadrant-enumeration-disease/xrays/train_389.png",
+      "sha256": "330c2369c40bad0cbade340b52ecf8693554fa39008d70b7770029f807a4fc33",
+      "width": 2873,
+      "height": 1316,
+      "ground_truth": [
+        {
+          "class_id": 1,
+          "xyxy": [
+            1212.7272727272725,
+            296.3636363636363,
+            1314.5454545454545,
+            672.7272727272726
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 605,
+      "member": "training_data/quadrant-enumeration-disease/xrays/train_520.png",
+      "sha256": "a0231ac4747c18941784769bb4296d42d13bd1dc2d1cb6f906906c877f176d2d",
+      "width": 2942,
+      "height": 1316,
+      "ground_truth": [
+        {
+          "class_id": 1,
+          "xyxy": [
+            1422.4814814814813,
+            416.0,
+            1507.6666666666665,
+            713.7407407407406
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 441,
+      "member": "training_data/quadrant-enumeration-disease/xrays/train_73.png",
+      "sha256": "21174b888dc37ef2c141cbd0a8e56757582c5281a028250c9d9e03dabfda01fa",
+      "width": 2900,
+      "height": 1316,
+      "ground_truth": [
+        {
+          "class_id": 1,
+          "xyxy": [
+            1041.304347826087,
+            440.2173913043478,
+            1163.0434782608695,
+            746.7391304347826
+          ]
+        },
+        {
+          "class_id": 3,
+          "xyxy": [
+            940.2173913043478,
+            425.0,
+            1068.4782608695652,
+            742.391304347826
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 288,
+      "member": "training_data/quadrant-enumeration-disease/xrays/train_98.png",
+      "sha256": "c9644257cad9193e425414c413d2ef4517932370165b296a7e4e8d48e6afc126",
+      "width": 2942,
+      "height": 1316,
+      "ground_truth": [
+        {
+          "class_id": 2,
+          "xyxy": [
+            686.0,
+            637.0,
+            968.0,
+            938.0
+          ]
+        },
+        {
+          "class_id": 0,
+          "xyxy": [
+            2081.0,
+            283.0,
+            2237.0,
+            561.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1998.0,
+            384.0,
+            2152.0,
+            666.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1800.0,
+            651.0,
+            2000.0,
+            947.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            673.0,
+            370.0,
+            831.0,
+            654.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            781.0,
+            370.25,
+            932.0,
+            650.25
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1843.0,
+            396.0,
+            2018.0,
+            677.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1757.0,
+            417.0,
+            1886.0,
+            676.0
+          ]
+        },
+        {
+          "class_id": 3,
+          "xyxy": [
+            725.2427184466019,
+            641.747572815534,
+            960.1941747572815,
+            900.9708737864078
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 555,
+      "member": "training_data/quadrant-enumeration-disease/xrays/train_72.png",
+      "sha256": "d3223d98292419f6cb766f47f8592ce1bfe833059c125040da0be2c4626819d2",
+      "width": 2892,
+      "height": 1503,
+      "ground_truth": [
+        {
+          "class_id": 0,
+          "xyxy": [
+            789.0,
+            815.0,
+            943.0,
+            1041.0
+          ]
+        },
+        {
+          "class_id": 0,
+          "xyxy": [
+            852.0,
+            543.0,
+            987.0,
+            737.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            852.0,
+            823.0,
+            1062.0,
+            1085.0
+          ]
+        },
+        {
+          "class_id": 0,
+          "xyxy": [
+            1953.0,
+            498.0,
+            2148.0,
+            710.0
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 588,
+      "member": "training_data/quadrant-enumeration-disease/xrays/train_550.png",
+      "sha256": "c09d4ec6bab6986ad0cbbc4eef8b3b8bc3941a12ca4d5ec9a15cfab3e686c1a6",
+      "width": 2872,
+      "height": 1504,
+      "ground_truth": [
+        {
+          "class_id": 0,
+          "xyxy": [
+            653.0,
+            480.0,
+            787.0,
+            776.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            791.0,
+            805.0,
+            1062.0,
+            1099.0
+          ]
+        },
+        {
+          "class_id": 2,
+          "xyxy": [
+            1698.0,
+            837.0,
+            1877.0,
+            1199.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1888.0,
+            812.0,
+            2175.0,
+            1175.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            2050.0,
+            798.0,
+            2336.0,
+            1114.0
+          ]
+        },
+        {
+          "class_id": 3,
+          "xyxy": [
+            2108.0,
+            461.0,
+            2266.0,
+            793.0
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 170,
+      "member": "training_data/quadrant-enumeration-disease/xrays/train_417.png",
+      "sha256": "d4c6b4e5754f5adcff7e8c6aa18b678d0a7fe332037470b5582a676c5f34258c",
+      "width": 2982,
+      "height": 1316,
+      "ground_truth": [
+        {
+          "class_id": 1,
+          "xyxy": [
+            864.0,
+            703.0,
+            1100.0,
+            962.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1144.0,
+            765.0,
+            1303.0,
+            1083.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1005.0,
+            746.0,
+            1227.0,
+            1044.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1789.0,
+            752.0,
+            2003.0,
+            1033.0
+          ]
+        },
+        {
+          "class_id": 0,
+          "xyxy": [
+            761.6279069767442,
+            669.7674418604652,
+            953.4883720930233,
+            884.8837209302326
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 232,
+      "member": "training_data/quadrant-enumeration-disease/xrays/train_9.png",
+      "sha256": "8c8dbd875895adf0a99b7618ef6ab7ac1b1cc6bab1566c4c68fc0a618d7bd697",
+      "width": 2872,
+      "height": 1504,
+      "ground_truth": [
+        {
+          "class_id": 3,
+          "xyxy": [
+            713.0,
+            789.0,
+            894.0,
+            941.0
+          ]
+        },
+        {
+          "class_id": 3,
+          "xyxy": [
+            835.0,
+            528.0,
+            1038.0,
+            803.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            953.0,
+            556.0,
+            1134.0,
+            822.0
+          ]
+        },
+        {
+          "class_id": 3,
+          "xyxy": [
+            1100.0,
+            553.0,
+            1187.0,
+            860.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1272.0,
+            888.0,
+            1380.0,
+            1212.0
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 637,
+      "member": "training_data/quadrant-enumeration-disease/xrays/train_139.png",
+      "sha256": "26e16217a8b0afa527f09804ebd908801f9b00971a15c690870ddba1fdc0ca0e",
+      "width": 2831,
+      "height": 1316,
+      "ground_truth": [
+        {
+          "class_id": 3,
+          "xyxy": [
+            1710.0,
+            642.0,
+            1970.0,
+            928.0
+          ]
+        },
+        {
+          "class_id": 3,
+          "xyxy": [
+            1986.0,
+            550.0,
+            2174.0,
+            812.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            740.0,
+            406.0,
+            880.0,
+            738.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            869.0,
+            374.0,
+            1013.0,
+            718.0
+          ]
+        },
+        {
+          "class_id": 3,
+          "xyxy": [
+            652.0,
+            404.0,
+            788.0,
+            642.0
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 119,
+      "member": "training_data/quadrant-enumeration-disease/xrays/train_300.png",
+      "sha256": "052c4409f9d727d9f177dddb94ca61d39721e462bba5442b0176f6deb529e45a",
+      "width": 2872,
+      "height": 1504,
+      "ground_truth": [
+        {
+          "class_id": 0,
+          "xyxy": [
+            648.0,
+            935.0,
+            828.0,
+            1132.0
+          ]
+        },
+        {
+          "class_id": 0,
+          "xyxy": [
+            789.0,
+            559.0,
+            939.0,
+            783.0
+          ]
+        },
+        {
+          "class_id": 0,
+          "xyxy": [
+            2094.0,
+            595.0,
+            2261.0,
+            794.0
+          ]
+        },
+        {
+          "class_id": 0,
+          "xyxy": [
+            2198.969696969697,
+            940.0,
+            2403.969696969697,
+            1139.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            914.0,
+            919.0,
+            1121.0,
+            1241.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1000.0,
+            602.0,
+            1142.0,
+            883.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            760.0,
+            919.0,
+            984.0,
+            1207.0
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 434,
+      "member": "training_data/quadrant-enumeration-disease/xrays/train_245.png",
+      "sha256": "47ce8ecd673385cc1bc86f18131f9ffb61e2de6c435129ad4708b14c3932cb0c",
+      "width": 2936,
+      "height": 1316,
+      "ground_truth": []
+    },
+    {
+      "image_id": 372,
+      "member": "training_data/quadrant-enumeration-disease/xrays/train_677.png",
+      "sha256": "4044366834b388d0a4aff678e963a3024a454beb654529a6f11d207854182219",
+      "width": 3020,
+      "height": 1350,
+      "ground_truth": []
+    },
+    {
+      "image_id": 683,
+      "member": "training_data/quadrant-enumeration-disease/xrays/train_556.png",
+      "sha256": "67069ecb6b3aac0d861d8aba7df27e57b6da9451493580b4c49aa2b81c5d1868",
+      "width": 2727,
+      "height": 1316,
+      "ground_truth": [
+        {
+          "class_id": 1,
+          "xyxy": [
+            1246.344827586207,
+            390.79310344827593,
+            1370.4827586206898,
+            758.0344827586207
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1571.0344827586207,
+            444.51724137931035,
+            1683.103448275862,
+            801.4137931034484
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1723.8275862068967,
+            531.0,
+            1868.6551724137933,
+            809.7586206896552
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1834.2758620689656,
+            471.9310344827587,
+            1973.9310344827588,
+            818.4827586206898
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1541.7241379310346,
+            770.0,
+            1636.5517241379312,
+            1132.448275862069
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1612.0344827586207,
+            793.7586206896552,
+            1717.0,
+            1112.7241379310346
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1864.3793103448277,
+            777.0,
+            2091.9655172413795,
+            1086.6206896551726
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1091.7241379310346,
+            735.896551724138,
+            1184.8275862068967,
+            1073.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1008.9655172413794,
+            747.9655172413794,
+            1105.5172413793105,
+            1075.5517241379312
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            764.1379310344828,
+            773.8275862068966,
+            922.7586206896552,
+            1123.8275862068967
+          ]
+        },
+        {
+          "class_id": 3,
+          "xyxy": [
+            499.448275862069,
+            785.5172413793105,
+            796.0,
+            990.689655172414
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 97,
+      "member": "training_data/quadrant-enumeration-disease/xrays/train_141.png",
+      "sha256": "9269ab8b27f22ccb270e05f1615e0bea24aab5dcee73fa01536b8acfe34538b9",
+      "width": 2872,
+      "height": 1504,
+      "ground_truth": [
+        {
+          "class_id": 0,
+          "xyxy": [
+            2170.0,
+            826.0,
+            2444.0,
+            1038.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            744.0,
+            806.0,
+            1048.0,
+            1081.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1966.0,
+            531.0,
+            2157.0,
+            838.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            2099.0,
+            565.0,
+            2239.0,
+            825.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1037.0,
+            860.0,
+            1211.0,
+            1167.0
+          ]
+        },
+        {
+          "class_id": 2,
+          "xyxy": [
+            1118.918918918919,
+            574.3243243243244,
+            1213.5135135135135,
+            816.2162162162163
+          ]
+        },
+        {
+          "class_id": 3,
+          "xyxy": [
+            1122.972972972973,
+            627.0270270270271,
+            1198.6486486486488,
+            804.0540540540541
+          ]
+        },
+        {
+          "class_id": 3,
+          "xyxy": [
+            1905.4054054054054,
+            700.0,
+            2000.0,
+            793.2432432432432
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 626,
+      "member": "training_data/quadrant-enumeration-disease/xrays/train_357.png",
+      "sha256": "b190f540e42c802075371bbbfd14dea21e3b3304a688e0b08fc7ee3f92d0574c",
+      "width": 2492,
+      "height": 1504,
+      "ground_truth": []
+    },
+    {
+      "image_id": 488,
+      "member": "training_data/quadrant-enumeration-disease/xrays/train_282.png",
+      "sha256": "d3ce850bd33bf8182f15198566bc5c4eb2bb97cb77043043b94619834b0c8f1d",
+      "width": 2796,
+      "height": 1316,
+      "ground_truth": [
+        {
+          "class_id": 1,
+          "xyxy": [
+            884.0,
+            761.0,
+            1126.0,
+            1053.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            797.0,
+            461.0,
+            990.0,
+            707.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            930.0,
+            486.0,
+            1125.0,
+            750.0
+          ]
+        },
+        {
+          "class_id": 0,
+          "xyxy": [
+            597.0,
+            690.0,
+            813.0,
+            922.0
+          ]
+        },
+        {
+          "class_id": 0,
+          "xyxy": [
+            1952.0,
+            725.0,
+            2121.0,
+            916.0
+          ]
+        },
+        {
+          "class_id": 0,
+          "xyxy": [
+            1911.0,
+            372.0,
+            2064.0,
+            563.0
+          ]
+        },
+        {
+          "class_id": 0,
+          "xyxy": [
+            730.0,
+            377.0,
+            903.0,
+            584.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1627.0,
+            764.0,
+            1887.0,
+            1059.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1688.0,
+            452.0,
+            1891.0,
+            737.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1130.0,
+            482.0,
+            1272.0,
+            762.0
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 167,
+      "member": "training_data/quadrant-enumeration-disease/xrays/train_434.png",
+      "sha256": "a16c447f292a17b131f9c8a2623dc09f98e9ffabcf35e2ed68881cd4816fa123",
+      "width": 2496,
+      "height": 1504,
+      "ground_truth": [
+        {
+          "class_id": 1,
+          "xyxy": [
+            356.0975609756097,
+            548.1219512195122,
+            519.5121951219512,
+            793.2439024390243
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1680.4878048780486,
+            769.5121951219512,
+            1960.9756097560974,
+            1050.0
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 23,
+      "member": "training_data/quadrant-enumeration-disease/xrays/train_348.png",
+      "sha256": "ed916936ae85ae43664b9ed842d999d064fed4bd0c43a74bb4b8f1f89978f96c",
+      "width": 2872,
+      "height": 1504,
+      "ground_truth": [
+        {
+          "class_id": 0,
+          "xyxy": [
+            752.0,
+            631.0,
+            930.0,
+            827.0
+          ]
+        },
+        {
+          "class_id": 0,
+          "xyxy": [
+            599.0,
+            1055.0,
+            777.0,
+            1238.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            833.0,
+            1023.0,
+            1082.0,
+            1354.0
+          ]
+        },
+        {
+          "class_id": 0,
+          "xyxy": [
+            2017.0,
+            578.5151515151515,
+            2177.0,
+            780.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1875.0,
+            690.0,
+            2038.0,
+            969.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            893.0,
+            688.0,
+            1041.0,
+            987.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1782.0,
+            998.0,
+            1916.0,
+            1316.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1175.0,
+            666.0,
+            1295.0,
+            985.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1889.0,
+            980.0,
+            2125.0,
+            1312.0
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 438,
+      "member": "training_data/quadrant-enumeration-disease/xrays/train_552.png",
+      "sha256": "de5cd2751e06f36a1adff2b19ae1214b980afe89a1c04039262f4ecba12c1d4c",
+      "width": 1976,
+      "height": 976,
+      "ground_truth": [
+        {
+          "class_id": 1,
+          "xyxy": [
+            715.0858895705521,
+            312.7239263803681,
+            788.0,
+            502.90797546012266
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1172.5868725868727,
+            308.1081081081081,
+            1261.0038610038612,
+            495.75289575289577
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1297.3166023166025,
+            454.984555984556,
+            1474.92277992278,
+            641.4710424710426
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 266,
+      "member": "training_data/quadrant-enumeration-disease/xrays/train_26.png",
+      "sha256": "4e827994a10164e2909f23b334c328e4150d7d8b855f612977ed870435b701b7",
+      "width": 2872,
+      "height": 1504,
+      "ground_truth": [
+        {
+          "class_id": 3,
+          "xyxy": [
+            633.0,
+            783.0,
+            886.0,
+            1059.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            764.0,
+            488.0,
+            921.0,
+            821.0
+          ]
+        },
+        {
+          "class_id": 0,
+          "xyxy": [
+            2183.0,
+            914.0,
+            2421.0,
+            1099.0
+          ]
+        },
+        {
+          "class_id": 3,
+          "xyxy": [
+            1881.0,
+            817.0,
+            2082.0,
+            1139.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            2002.0,
+            508.0,
+            2221.0,
+            816.0
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 606,
+      "member": "training_data/quadrant-enumeration-disease/xrays/train_163.png",
+      "sha256": "f57018c73b5110274ac5f60930611c0839c74d4cbfac585ad17393014f65db23",
+      "width": 2917,
+      "height": 1316,
+      "ground_truth": [
+        {
+          "class_id": 1,
+          "xyxy": [
+            1938.0,
+            667.0,
+            2170.0,
+            892.0
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 476,
+      "member": "training_data/quadrant-enumeration-disease/xrays/train_697.png",
+      "sha256": "d07e641133cd783b12042e99c0a18c451a462f79aff62cbcb9842f1dd3b1e099",
+      "width": 2428,
+      "height": 1504,
+      "ground_truth": [
+        {
+          "class_id": 1,
+          "xyxy": [
+            1480.0,
+            508.0,
+            1643.0,
+            853.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1301.0,
+            855.0,
+            1482.0,
+            1082.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1392.0,
+            505.0,
+            1496.0,
+            843.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            668.0,
+            478.66666666666674,
+            776.3333333333334,
+            828.6666666666667
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 30,
+      "member": "training_data/quadrant-enumeration-disease/xrays/train_499.png",
+      "sha256": "174f79e983f5384e23d8cb3599b00dfd747beb4e3a832137ddc5965d2c20ce3a",
+      "width": 2940,
+      "height": 1316,
+      "ground_truth": [
+        {
+          "class_id": 0,
+          "xyxy": [
+            900.0,
+            307.77777777777777,
+            1056.6666666666667,
+            504.44444444444446
+          ]
+        },
+        {
+          "class_id": 3,
+          "xyxy": [
+            1703.3333333333333,
+            311.1111111111111,
+            1860.0,
+            697.7777777777777
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1803.3333333333333,
+            303.3333333333333,
+            1967.7777777777778,
+            643.3333333333334
+          ]
+        },
+        {
+          "class_id": 0,
+          "xyxy": [
+            1801.7777777777778,
+            298.6666666666667,
+            2002.888888888889,
+            475.3333333333333
+          ]
+        },
+        {
+          "class_id": 0,
+          "xyxy": [
+            1991.111111111111,
+            645.5555555555555,
+            2154.4444444444443,
+            806.6666666666666
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            928.8888888888889,
+            745.5555555555555,
+            1171.111111111111,
+            1052.2222222222222
+          ]
+        },
+        {
+          "class_id": 0,
+          "xyxy": [
+            745.5555555555555,
+            692.2222222222222,
+            903.3333333333333,
+            855.5555555555555
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 309,
+      "member": "training_data/quadrant-enumeration-disease/xrays/train_265.png",
+      "sha256": "9d4708169ab419ea9d5e57ee10f0c61f58910f83e9cfceb05140a75ef28885ce",
+      "width": 2872,
+      "height": 1504,
+      "ground_truth": [
+        {
+          "class_id": 0,
+          "xyxy": [
+            688.0,
+            813.0,
+            891.0,
+            1045.0
+          ]
+        },
+        {
+          "class_id": 3,
+          "xyxy": [
+            984.0,
+            821.0,
+            1186.0,
+            1112.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1720.0,
+            820.0,
+            1846.0,
+            1120.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1790.0,
+            815.0,
+            2016.0,
+            1108.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1938.0,
+            795.0,
+            2148.0,
+            1103.0
+          ]
+        },
+        {
+          "class_id": 0,
+          "xyxy": [
+            2094.0,
+            794.0,
+            2329.0,
+            1045.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            2103.0,
+            545.0,
+            2283.0,
+            814.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1880.0,
+            532.0,
+            2058.0,
+            840.0
+          ]
+        },
+        {
+          "class_id": 2,
+          "xyxy": [
+            1763.0,
+            442.0,
+            1983.0,
+            822.0
+          ]
+        },
+        {
+          "class_id": 3,
+          "xyxy": [
+            827.0,
+            544.0,
+            974.0,
+            840.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1071.0,
+            527.0,
+            1197.0,
+            831.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            934.0,
+            552.0,
+            1115.0,
+            836.0
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 584,
+      "member": "training_data/quadrant-enumeration-disease/xrays/train_684.png",
+      "sha256": "65989796baeb074f8e55eecd0eee2b72bec6ae950d0c38b4c9c292c306c9cdc2",
+      "width": 2694,
+      "height": 1316,
+      "ground_truth": [
+        {
+          "class_id": 1,
+          "xyxy": [
+            1723.0,
+            455.0,
+            1906.0,
+            762.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            949.0,
+            456.0,
+            1050.0,
+            731.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1029.0,
+            456.0,
+            1123.0,
+            740.0
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 556,
+      "member": "training_data/quadrant-enumeration-disease/xrays/train_192.png",
+      "sha256": "9647ad7a24afa9602e7c2b2370d8a213119fb62ae5e9c07b49309046ba93bd31",
+      "width": 2872,
+      "height": 1504,
+      "ground_truth": [
+        {
+          "class_id": 1,
+          "xyxy": [
+            1029.0,
+            952.0,
+            1258.0,
+            1213.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1205.0,
+            697.0,
+            1291.0,
+            973.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1684.0,
+            968.0,
+            1802.0,
+            1214.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1744.0,
+            929.0,
+            1963.0,
+            1197.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1735.0,
+            671.0,
+            1886.0,
+            955.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1849.0,
+            667.0,
+            2005.0,
+            920.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1088.0,
+            650.0,
+            1232.0,
+            954.0
+          ]
+        },
+        {
+          "class_id": 0,
+          "xyxy": [
+            1882.978723404255,
+            543.6170212765957,
+            2080.851063829787,
+            774.4680851063829
+          ]
+        },
+        {
+          "class_id": 0,
+          "xyxy": [
+            2021.2765957446807,
+            873.4042553191489,
+            2228.723404255319,
+            1084.0425531914893
+          ]
+        },
+        {
+          "class_id": 0,
+          "xyxy": [
+            925.531914893617,
+            547.8723404255319,
+            1108.5106382978722,
+            773.4042553191489
+          ]
+        },
+        {
+          "class_id": 0,
+          "xyxy": [
+            811.7021276595744,
+            843.6170212765957,
+            1005.3191489361701,
+            1058.5106382978722
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 347,
+      "member": "training_data/quadrant-enumeration-disease/xrays/train_408.png",
+      "sha256": "adfeb6edb2131e26b9d466bbeb98babc8a764f35b74b6dfa059c6463066b171f",
+      "width": 2964,
+      "height": 1316,
+      "ground_truth": [
+        {
+          "class_id": 3,
+          "xyxy": [
+            864.2941176470588,
+            447.0,
+            993.7058823529411,
+            710.8235294117646
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 360,
+      "member": "training_data/quadrant-enumeration-disease/xrays/train_248.png",
+      "sha256": "c7633756997431c9a9fd0618aca31ae3b13907afd5b8bc34e796e9a55d547a3e",
+      "width": 2872,
+      "height": 1316,
+      "ground_truth": [
+        {
+          "class_id": 3,
+          "xyxy": [
+            941.0,
+            273.0,
+            1131.0,
+            596.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1077.0,
+            593.0,
+            1251.0,
+            898.0
+          ]
+        },
+        {
+          "class_id": 3,
+          "xyxy": [
+            1763.0,
+            617.0,
+            1888.0,
+            787.0
+          ]
+        },
+        {
+          "class_id": 3,
+          "xyxy": [
+            1840.5405405405406,
+            360.7837837837838,
+            1945.945945945946,
+            544.5675675675676
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 59,
+      "member": "training_data/quadrant-enumeration-disease/xrays/train_698.png",
+      "sha256": "64f2c91a839f63dfbd22d5ef1712ff95e8789a24fdc189e81d549842d90e4af4",
+      "width": 2872,
+      "height": 1504,
+      "ground_truth": [
+        {
+          "class_id": 1,
+          "xyxy": [
+            1498.235519754507,
+            560.2278481012657,
+            1586.1143076332949,
+            873.2121212121211
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            939.3939393939394,
+            851.5151515151515,
+            1162.121212121212,
+            1130.3030303030303
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            898.4848484848485,
+            524.2424242424242,
+            1048.4848484848485,
+            815.1515151515151
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1583.2784810126582,
+            594.6708860759493,
+            1652.8987341772151,
+            866.8227848101266
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            2074.6835443037976,
+            831.6455696202531,
+            2330.379746835443,
+            1083.5443037974683
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1797.7777777777778,
+            584.4444444444445,
+            1906.6666666666665,
+            890.0
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 528,
+      "member": "training_data/quadrant-enumeration-disease/xrays/train_625.png",
+      "sha256": "172245ccbe87fe6eada928dd2d34b16a05dac43fb1f8873a79c40c4296bdec17",
+      "width": 2756,
+      "height": 1316,
+      "ground_truth": [
+        {
+          "class_id": 0,
+          "xyxy": [
+            689.0,
+            814.0,
+            878.0,
+            1018.0
+          ]
+        },
+        {
+          "class_id": 0,
+          "xyxy": [
+            786.0,
+            521.0,
+            919.0,
+            691.0
+          ]
+        },
+        {
+          "class_id": 0,
+          "xyxy": [
+            1944.0,
+            558.0,
+            2048.0,
+            685.0
+          ]
+        },
+        {
+          "class_id": 0,
+          "xyxy": [
+            1964.0,
+            850.0,
+            2109.0,
+            1002.0
+          ]
+        },
+        {
+          "class_id": 2,
+          "xyxy": [
+            1713.0,
+            893.0,
+            1903.0,
+            1140.0
+          ]
+        },
+        {
+          "class_id": 3,
+          "xyxy": [
+            1716.0,
+            892.0,
+            1904.0,
+            1123.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            963.0,
+            543.0,
+            1086.0,
+            829.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            851.0,
+            519.0,
+            994.0,
+            816.0
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 82,
+      "member": "training_data/quadrant-enumeration-disease/xrays/train_606.png",
+      "sha256": "f394e5e21ba616181eef056a1441de2b30e5e63a92f6ce00de6a1e52f1a5ae37",
+      "width": 1976,
+      "height": 976,
+      "ground_truth": [
+        {
+          "class_id": 1,
+          "xyxy": [
+            1143.75,
+            532.5,
+            1272.5,
+            758.75
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            644.75,
+            551.5,
+            789.75,
+            766.5
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            566.0,
+            548.0,
+            699.75,
+            769.25
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            506.0,
+            536.25,
+            628.75,
+            726.25
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 74,
+      "member": "training_data/quadrant-enumeration-disease/xrays/train_679.png",
+      "sha256": "c89624196739c6a0cfea75f273760ca6a799ec06f4a8c1145e6218d126eb806a",
+      "width": 2884,
+      "height": 1504,
+      "ground_truth": [
+        {
+          "class_id": 2,
+          "xyxy": [
+            751.0,
+            785.0,
+            1093.0,
+            1152.0
+          ]
+        },
+        {
+          "class_id": 3,
+          "xyxy": [
+            1058.0,
+            779.0,
+            1181.0,
+            1113.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1155.0,
+            773.0,
+            1276.0,
+            1123.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            843.0,
+            456.0,
+            1041.0,
+            791.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            668.0,
+            744.0,
+            930.0,
+            1033.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            719.0,
+            412.0,
+            897.0,
+            768.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            2019.0,
+            759.0,
+            2322.0,
+            1056.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            2085.0,
+            448.0,
+            2246.0,
+            782.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1920.0,
+            452.0,
+            2121.0,
+            816.0
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 223,
+      "member": "training_data/quadrant-enumeration-disease/xrays/train_446.png",
+      "sha256": "6f0ae36a7234e740083d3675cf53879cb44c639db426cca45cf235f9972d3ba1",
+      "width": 2872,
+      "height": 1504,
+      "ground_truth": [
+        {
+          "class_id": 0,
+          "xyxy": [
+            631.0,
+            817.0,
+            809.0,
+            1066.0
+          ]
+        },
+        {
+          "class_id": 0,
+          "xyxy": [
+            2205.0,
+            859.0,
+            2422.0,
+            1077.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1896.0,
+            882.0,
+            2120.0,
+            1180.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1946.0,
+            604.0,
+            2095.0,
+            878.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            925.0,
+            573.0,
+            1095.0,
+            855.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            2039.0,
+            852.0,
+            2265.0,
+            1129.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            890.0,
+            860.0,
+            1111.0,
+            1148.0
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 407,
+      "member": "training_data/quadrant-enumeration-disease/xrays/train_442.png",
+      "sha256": "a1b6beaf5a525607554fbefbbc2c058d40c313b9ebb14fdbff6f3e8e9cb86891",
+      "width": 2983,
+      "height": 1316,
+      "ground_truth": [
+        {
+          "class_id": 0,
+          "xyxy": [
+            756.0,
+            773.0,
+            992.0,
+            992.0
+          ]
+        },
+        {
+          "class_id": 0,
+          "xyxy": [
+            2047.0,
+            651.0,
+            2197.0,
+            902.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1811.0,
+            426.0,
+            1947.0,
+            714.0
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 592,
+      "member": "training_data/quadrant-enumeration-disease/xrays/train_333.png",
+      "sha256": "ca51b05ba185acc8a0b45c36d10b9b9700fecb568cc659187364efa9a9a1acff",
+      "width": 2766,
+      "height": 1316,
+      "ground_truth": [
+        {
+          "class_id": 1,
+          "xyxy": [
+            1991.0,
+            629.0,
+            2182.0,
+            903.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1865.0,
+            668.0,
+            2057.0,
+            946.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1078.0,
+            415.0,
+            1177.0,
+            719.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1789.0,
+            413.0,
+            1925.0,
+            701.0
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 394,
+      "member": "training_data/quadrant-enumeration-disease/xrays/train_94.png",
+      "sha256": "989826f146b6802788db3ab73bceeccb125ca6f29fd276b079b4af6689efc764",
+      "width": 2872,
+      "height": 1504,
+      "ground_truth": [
+        {
+          "class_id": 1,
+          "xyxy": [
+            903.0,
+            941.0,
+            1115.0,
+            1247.0
+          ]
+        },
+        {
+          "class_id": 2,
+          "xyxy": [
+            1983.0,
+            878.0,
+            2236.0,
+            1188.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1980.0,
+            883.0,
+            2222.0,
+            1160.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            813.0,
+            579.0,
+            963.0,
+            902.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1057.0,
+            939.0,
+            1194.0,
+            1286.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            2036.0,
+            581.0,
+            2190.0,
+            866.0
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 277,
+      "member": "training_data/quadrant-enumeration-disease/xrays/train_11.png",
+      "sha256": "243cc51b0542d7ba69405dbc45d61ad22bbc3663666c9cd99e60d325e0b70788",
+      "width": 2872,
+      "height": 1504,
+      "ground_truth": [
+        {
+          "class_id": 2,
+          "xyxy": [
+            1808.0,
+            857.0,
+            2055.0,
+            1213.0
+          ]
+        },
+        {
+          "class_id": 3,
+          "xyxy": [
+            1936.0,
+            849.0,
+            2211.0,
+            1155.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1709.0,
+            874.0,
+            1892.0,
+            1193.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            920.0,
+            864.0,
+            1170.0,
+            1196.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            663.0,
+            792.0,
+            892.0,
+            1067.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1594.0,
+            557.0,
+            1683.0,
+            893.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1879.0,
+            543.0,
+            2052.0,
+            859.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            971.0,
+            548.0,
+            1134.0,
+            858.0
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 578,
+      "member": "training_data/quadrant-enumeration-disease/xrays/train_43.png",
+      "sha256": "877b8542531b16175ec91ef34f535ae1e63b81094fe2609c4a7351e4e1a55ddc",
+      "width": 2868,
+      "height": 1504,
+      "ground_truth": [
+        {
+          "class_id": 0,
+          "xyxy": [
+            749.0,
+            390.0,
+            964.0,
+            691.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1932.0,
+            854.0,
+            2203.0,
+            1142.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            2057.0,
+            798.0,
+            2296.0,
+            1053.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            956.0,
+            546.0,
+            1122.0,
+            854.0
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 192,
+      "member": "training_data/quadrant-enumeration-disease/xrays/train_497.png",
+      "sha256": "62e4e28a52157bf735bcadf9510d28ba46ee8427f6dc580b291683fa32e41be5",
+      "width": 2872,
+      "height": 1504,
+      "ground_truth": [
+        {
+          "class_id": 1,
+          "xyxy": [
+            794.0,
+            920.0,
+            1033.0,
+            1209.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            951.0,
+            924.0,
+            1152.0,
+            1230.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1114.0,
+            915.0,
+            1234.0,
+            1251.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1214.0,
+            924.0,
+            1301.0,
+            1222.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1160.0,
+            645.0,
+            1255.0,
+            929.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1731.0,
+            929.0,
+            1856.0,
+            1265.0
+          ]
+        },
+        {
+          "class_id": 3,
+          "xyxy": [
+            739.1891891891892,
+            648.7872487872488,
+            868.918918918919,
+            875.8142758142759
+          ]
+        },
+        {
+          "class_id": 3,
+          "xyxy": [
+            2085.135135135135,
+            637.8378378378378,
+            2225.675675675676,
+            918.918918918919
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 369,
+      "member": "training_data/quadrant-enumeration-disease/xrays/train_562.png",
+      "sha256": "5603efff38549cc32c254fe3b335b0271f0bf69a0279fc9b70e21ef2f2a7f6ca",
+      "width": 2868,
+      "height": 1504,
+      "ground_truth": [
+        {
+          "class_id": 0,
+          "xyxy": [
+            2239.0,
+            723.0,
+            2487.0,
+            982.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            2046.0,
+            730.0,
+            2360.0,
+            1067.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1913.0,
+            775.0,
+            2200.0,
+            1121.0
+          ]
+        },
+        {
+          "class_id": 3,
+          "xyxy": [
+            1812.0,
+            802.0,
+            2025.0,
+            1136.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            852.0,
+            795.0,
+            1102.0,
+            1145.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            682.0,
+            749.0,
+            960.0,
+            1076.0
+          ]
+        },
+        {
+          "class_id": 0,
+          "xyxy": [
+            635.0,
+            354.0,
+            819.0,
+            629.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1041.0,
+            377.0,
+            1139.0,
+            719.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1132.0,
+            377.0,
+            1254.0,
+            708.0
+          ]
+        },
+        {
+          "class_id": 1,
+          "xyxy": [
+            1292.0,
+            348.0,
+            1396.0,
+            749.0
+          ]
+        },
+        {
+          "class_id": 0,
+          "xyxy": [
+            2155.0,
+            274.0,
+            2365.0,
+            559.0
+          ]
+        },
+        {
+          "class_id": 2,
+          "xyxy": [
+            1913.0,
+            304.0,
+            2110.0,
+            720.0
+          ]
+        },
+        {
+          "class_id": 2,
+          "xyxy": [
+            1468.8461538461538,
+            829.1538461538462,
+            1553.4615384615383,
+            1106.076923076923
+          ]
+        },
+        {
+          "class_id": 2,
+          "xyxy": [
+            1343.8461538461538,
+            779.1538461538461,
+            1490.0,
+            1129.1538461538462
+          ]
+        }
+      ]
+    }
+  ],
+  "ignored_crowd_annotations": 0,
+  "sample_policy": "50 first valid images sorted by SHA256(file_name), after removing exact pixel duplicates and all conflicting-annotation duplicate groups; fixed before predictions; not stratified/tuned",
+  "reference_source": "DENTEX public training annotations, potentially exposed during original training",
+  "independent": false
+}

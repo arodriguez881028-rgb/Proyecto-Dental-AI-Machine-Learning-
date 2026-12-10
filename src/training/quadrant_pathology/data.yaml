@@ -1,0 +1,24 @@
+{
+  "path": "/Users/alejandrorodriguezpena/DatascienceBBK/rag_protocolos_odontologia/.runtime/quadrant_pathology_data",
+  "train": "images/train",
+  "val": "images/val",
+  "nc": 16,
+  "names": {
+    "0": "Q1_Impacted",
+    "1": "Q1_Caries",
+    "2": "Q1_Periapical_Lesion",
+    "3": "Q1_Deep_Caries",
+    "4": "Q2_Impacted",
+    "5": "Q2_Caries",
+    "6": "Q2_Periapical_Lesion",
+    "7": "Q2_Deep_Caries",
+    "8": "Q3_Impacted",
+    "9": "Q3_Caries",
+    "10": "Q3_Periapical_Lesion",
+    "11": "Q3_Deep_Caries",
+    "12": "Q4_Impacted",
+    "13": "Q4_Caries",
+    "14": "Q4_Periapical_Lesion",
+    "15": "Q4_Deep_Caries"
+  }
+}

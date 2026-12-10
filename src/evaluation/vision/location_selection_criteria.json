@@ -1,0 +1,11 @@
+{
+  "primary": "FDI mAP50:95 on 20 fixed public enumeration training images",
+  "sample": "20 first images sorted SHA256(file_name), not tuned",
+  "scope": "public training potentially seen; no independent quality claim",
+  "secondary": [
+    "per-quadrant recall",
+    "CPU memory",
+    "latency"
+  ],
+  "joint_model": "20 joint FDI/pathology checkpoint on the existing frozen 50 diagnosis images; reported separately"
+}

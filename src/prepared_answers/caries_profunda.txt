@@ -1,0 +1,38 @@
+El manejo actual de la caries profunda ha experimentado un cambio de paradigma: ha pasado de la eliminación completa tradicional de todo el tejido cariado a una **estrategia de preservación mínimamente invasiva centrada en "preservar la pulpa dental"**. Las guías clínicas más recientes basadas en evidencia (como las de EFCD/ESE/ORCA y ADA) recomiendan claramente priorizar el uso de **eliminación selectiva del tejido cariado** para reducir el riesgo de exposición pulpar y mantener la vitalidad dental.
+
+### 1. Definición y Principios Centrales
+
+La caries profunda generalmente se refiere a lesiones que han invadido el tercio interno de la dentina, pero aún existe una capa de dentina sana por encima de la pulpa; la caries extremadamente profunda se refiere a aquellas en las que la lesión está a punto de penetrar toda la dentina y no se observa una zona de dentina radiopaca por encima de la pulpa en las radiografías. El objetivo central del tratamiento es **eliminar la caries infectada, preservar la pulpa vital y restaurar la función y la forma dental**.
+
+### 2. Estrategia Central de Eliminación de Caries: Eliminación Selectiva
+
+Para la caries profunda, las guías actuales respaldan firmemente abandonar la "eliminación completa hasta dentina dura" (eliminación no selectiva) y adoptar métodos más conservadores.
+
+- **Método Recomendado**: **Eliminación Selectiva**. Es decir, en la pared circundante de la cavidad, eliminar hasta dentina dura para garantizar el sellado de la restauración; mientras que en la **zona cercana a la pulpa**, solo se elimina el tejido cariado blando obvious, preservando la dentina afectada más profunda (de consistencia correosa o blanda), evitando así la exposición pulpar.
+- **Respaldo de Evidencia**: Las guías de la ADA y EFCD señalan que, en comparación con la eliminación no selectiva, la eliminación selectiva reduce significativamente el riesgo de exposición pulpar, y los resultados clínicos no son inferiores e incluso más beneficiosos para la preservación a largo plazo de la pulpa dental.
+
+### 3. Decisión ante Exposición Pulpar: Terapia de Pulpa Vital
+
+Si durante la eliminación de caries ocurre exposición pulpar, es necesario elegir el plan según el estado de la pulpa:
+
+- **Sin pulpitis irreversible (pulpa normal o pulpitis reversible)**:
+  - Tanto el **recubrimiento pulpar directo** como la **pulpotomía** son opciones efectivas.
+  - **Selección de Material**: Se recomienda encarecidamente utilizar **cementos de silicato de calcio hidráulico** (como Biodentine, MTA), que tienen resultados clínicos superiores a los del hidróxido de calcio tradicional.
+- **Con signos de pulpitis irreversible (como dolor espontáneo, dolor nocturno)**:
+  - Se puede considerar la **pulpotomía** como alternativa a la pulpectomía (tratamiento de conducta radical).
+  - Si se realiza pulpotomía, se recomienda la **pulpotomía completa** sobre la pulpotomía parcial, y se debe usar cemento de silicato de calcio.
+
+### 4. Puntos Clave sobre Materiales y Otras Consideraciones
+
+- **Forro cavitario**: La evidencia no respalda el uso rutinario de forro cavitario tras la eliminación de caries (como hidróxido de calcio), ya que no aporta beneficios clínicos consistentes.
+- **Control de hemostasia**: En la terapia de pulpa vital, se recomienda usar **hipoclorito de sodio**para el control de hemorragia, siendo más efectivo que la solución salina fisiológica.
+
+### 5. Proceso Clínico Simplificado
+
+1. **Diagnóstico y Evaluación**: Confirmar mediante examen clínico y radiográfico que la lesión es caries profunda y que la pulpa dental puede ser preservada (sin absceso periapical ni pulpitis irreversible evidente).
+2. **Aislamiento y Preparación**: Uso rutinario de aislamiento absoluto, preparación de la cavidad y eliminación del esmalte sin soporte.
+3. **Eliminación Selectiva**: En la pared circundante de la cavidad, eliminar hasta dentina dura; en la pared pulpar, eliminar el tejido blando obviamente infectado, preservando la dentina afectada.
+4. **Evaluación Pulpar**: Si no hay exposición pulpar, realizar restauración directa; si hay exposición pulpar, realizar hemostasia y evaluación del estado pulpar para decidir si se realiza recubrimiento pulpar directo o pulpotomía.
+5. **Restauración**: Tras confirmar que no hay exudado ni hemorragia, usar cemento de silicato de calcio para cubrir la pulpa (si es necesario) y luego restaurar la cavidad con composite o ionómero de vidrio.
+
+**Resumen**: Para la caries profunda, la práctica clínica central es **"eliminación selectiva para preservar la pulpa"**; ante exposición pulpar, elegir la terapia de pulpa vital (recubrimiento pulpar directo/pulpotomía) según el estado de inflamación, y preferir materiales de silicato de calcio. Este es actualmente el protocolo con mayor respaldo de evidencia.

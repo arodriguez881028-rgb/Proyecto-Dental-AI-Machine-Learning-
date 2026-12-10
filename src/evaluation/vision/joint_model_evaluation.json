@@ -1,0 +1,96 @@
+{
+  "model_id": "20_yolo_dentex_fdi_patologia-4",
+  "prediction_cache": "20_yolo_dentex_fdi_patologia-4_da976bf8cc1d.json",
+  "pathology_collapsed_metrics": {
+    "aggregate": {
+      "N_images": 50,
+      "GT_objects": 262,
+      "classes_with_GT": 4,
+      "mAP50": 0.7723749849448748,
+      "mAP50_95": 0.6044054171736043,
+      "TP": 188,
+      "FP": 49,
+      "FN": 74,
+      "precision": 0.7932489451476793,
+      "recall": 0.7175572519083969,
+      "F1": 0.7535070140280561,
+      "mean_IoU_matched": 0.9072661257835137
+    },
+    "per_class": [
+      {
+        "class_id": 0,
+        "class_name": "Impacted",
+        "N_images": 50,
+        "GT_objects": 46,
+        "TP": 45,
+        "FP": 0,
+        "FN": 1,
+        "precision": 1.0,
+        "recall": 0.9782608695652174,
+        "F1": 0.989010989010989,
+        "F2": 0.982532751091703,
+        "AP50": 1.0,
+        "AP50_95": 0.8045282863587546,
+        "matched_mean_IoU": 0.89710863288182
+      },
+      {
+        "class_id": 1,
+        "class_name": "Caries",
+        "N_images": 50,
+        "GT_objects": 173,
+        "TP": 116,
+        "FP": 33,
+        "FN": 57,
+        "precision": 0.7785234899328859,
+        "recall": 0.6705202312138728,
+        "F1": 0.7204968944099379,
+        "F2": 0.6896551724137931,
+        "AP50": 0.7525053842967496,
+        "AP50_95": 0.6321234952443271,
+        "matched_mean_IoU": 0.9185661455782396
+      },
+      {
+        "class_id": 2,
+        "class_name": "Periapical_Lesion",
+        "N_images": 50,
+        "GT_objects": 14,
+        "TP": 8,
+        "FP": 5,
+        "FN": 6,
+        "precision": 0.6153846153846154,
+        "recall": 0.5714285714285714,
+        "F1": 0.5925925925925926,
+        "F2": 0.5797101449275363,
+        "AP50": 0.6239016484768681,
+        "AP50_95": 0.43311034490636385,
+        "matched_mean_IoU": 0.8535477527574487
+      },
+      {
+        "class_id": 3,
+        "class_name": "Deep_Caries",
+        "N_images": 50,
+        "GT_objects": 29,
+        "TP": 19,
+        "FP": 11,
+        "FN": 10,
+        "precision": 0.6333333333333333,
+        "recall": 0.6551724137931034,
+        "F1": 0.6440677966101694,
+        "F2": 0.6506849315068494,
+        "AP50": 0.7130929070058812,
+        "AP50_95": 0.5478595421849712,
+        "matched_mean_IoU": 0.8849520136043841
+      }
+    ],
+    "definition": "AP: 101-point mean of precision envelope at recall 0..1. IoU .50:.95 step .05. Macro excludes classes with no GT and reports count. Operating metrics: confidence>=.25, matching IoU>=.50. NMS IoU=.70, prefilter confidence=.001. Not the DENTEX hierarchical challenge composite.",
+    "scope": "exploratory_public_training_possible_seen_images",
+    "independent": false,
+    "clinical_validation": false
+  },
+  "performance": {
+    "model_load_seconds": 0.07370704101049341,
+    "peak_RSS_worker_bytes": 712687616,
+    "device": "cpu"
+  },
+  "not_same_task_as_FDI32": true
+}

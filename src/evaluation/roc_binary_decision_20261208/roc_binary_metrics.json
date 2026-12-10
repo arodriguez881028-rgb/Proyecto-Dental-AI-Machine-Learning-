@@ -1,0 +1,41 @@
+{
+  "source": "evaluation/evaluation_metrics.json",
+  "source_sha256": "32342017e2f25dd2cf42fe2c5b91517766dce532f857d1ce8fa882854b718a06",
+  "dataset": "final12_retrieved",
+  "model": "Haiku4.5_native_JSON",
+  "scope": "Archived binary answer/abstain decision, not answer correctness or clinical accuracy",
+  "positive_reference": "Question answerable from its supplied context",
+  "positive_prediction": "Generator chooses answer rather than abstention",
+  "tp": 8,
+  "fn": 1,
+  "fp": 0,
+  "tn": 3,
+  "n": 12,
+  "tpr": 0.8888888888888888,
+  "fpr": 0.0,
+  "specificity": 1.0,
+  "accuracy": 0.9166666666666666,
+  "roc_points_from_binary_output": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.8888888888888888
+    ],
+    [
+      1.0,
+      1.0
+    ]
+  ],
+  "auc_binary_decisions": 0.9444444444444444,
+  "auc_continuous_scores": null,
+  "calculation": "Trapezoidal area through (0,0), (FPR,TPR), (1,1); equals balanced accuracy for a binary score.",
+  "limitations": [
+    "One observed operating point; no continuous confidence scores or threshold sweep.",
+    "Only 12 development queries and provisional AI reference labels; no human clinical validation.",
+    "Historical Haiku 4.5 experiment, not the current local generator or saved demo answers.",
+    "Existing historical reports and metrics are unchanged."
+  ]
+}

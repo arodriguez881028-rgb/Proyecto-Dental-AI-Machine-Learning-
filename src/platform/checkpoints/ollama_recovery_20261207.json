@@ -1,0 +1,48 @@
+{
+  "cause": "Ollama not running, connection refused on127.0.0.1:11434",
+  "queries": [
+    {
+      "question": "Protocolo caries profunda",
+      "status": "retrieved",
+      "reason": null,
+      "details": null,
+      "N_passages": 5,
+      "elapsed_seconds": 2.059,
+      "generation_allowed": false
+    },
+    {
+      "question": "Protocolo para terceros molares incluidos",
+      "status": "retrieved",
+      "reason": null,
+      "details": null,
+      "N_passages": 5,
+      "elapsed_seconds": 0.224,
+      "generation_allowed": false
+    }
+  ],
+  "ollama_status": {
+    "available": true,
+    "models": [
+      "qwen3-embedding:0.6b",
+      "qwen3:1.7b"
+    ],
+    "embedding_installed": true,
+    "draft_installed": true,
+    "started": false
+  },
+  "protected_files_unchanged": {
+    "app.py": true,
+    "generation_guard.py": true,
+    "clinical_review_store.py": true,
+    "rag_app.py": true,
+    "hybrid_retriever.py": true,
+    "data/indice.sqlite3": true,
+    "data/indice_v2.sqlite3": true,
+    "evaluation/evaluation_metrics.json": true,
+    "evaluation/evaluation_metrics.csv": true
+  },
+  "targeted_tests": 38,
+  "frontend_restarted": false,
+  "launch_script_starts_local_ollama_if_needed": true,
+  "automatic_downloads": false
+}

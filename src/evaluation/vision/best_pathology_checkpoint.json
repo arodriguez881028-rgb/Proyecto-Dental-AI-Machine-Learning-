@@ -1,0 +1,33 @@
+{
+  "model_id": "06_dental_gpu_v5_final-2__last",
+  "path": "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/06_dental_gpu_v5_final-2/last.pt",
+  "sha256": "68d04c8ea7af06fd7fbc59ef26e20daf7712c66d7dec0150e620ce175bcfe633",
+  "input_size": 640,
+  "classes": {
+    "0": "Impacted",
+    "1": "Caries",
+    "2": "Periapical_Lesion",
+    "3": "Deep_Caries"
+  },
+  "group": "patologia_4",
+  "original_checkpoint_metrics": {
+    "metrics/precision(B)": 0.76822,
+    "metrics/recall(B)": 0.74388,
+    "metrics/mAP50(B)": 0.75996,
+    "metrics/mAP50-95(B)": 0.57902,
+    "val/box_loss": 0.70918,
+    "val/cls_loss": 0.91628,
+    "val/dfl_loss": 1.02104,
+    "fitness": 0.57902
+  },
+  "aliases": [
+    "~/TODOS_LOS_MODELOS/01_MODELOS_ENTRENADOS/06_dental_gpu_v5_final-2/last.pt"
+  ],
+  "class_count": 4,
+  "size_MiB": 85.35324382781982,
+  "modality": "Panor\u00e1micas completas; solo patolog\u00edas, sin salida de pieza ni cuadrante",
+  "preprocessing": "Ultralytics letterbox rect=True, RGB float32 /255, input640, CPU, sin augmentation",
+  "selection_status": "provisional_after_all_checkpoint_exploratory_comparison",
+  "selection_reason": "Highest observed pathology mAP50:95 among all21 distinct pathology best/last checkpoints on same50 public training images; not independent validation",
+  "registry": "all_checkpoints"
+}

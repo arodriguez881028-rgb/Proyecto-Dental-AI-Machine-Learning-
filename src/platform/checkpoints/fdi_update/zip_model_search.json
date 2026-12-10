@@ -1,0 +1,30 @@
+{
+  "archives_listed": 20,
+  "hits": [
+    {
+      "archive": "~/DatascienceBBK/3-Machine_Learning/5-Reinforcement_Learning_Mk2/Pr\u00e1ctica/agente_RL_Alejandro.zip",
+      "model_members": [
+        "pytorch_variables.pth",
+        "policy.pth",
+        "policy.optimizer.pth"
+      ],
+      "quadrant_code_members": []
+    },
+    {
+      "archive": "~/DatascienceBBK/3-Machine_Learning/5-Reinforcement_Learning_Mk2/Pr\u00e1ctica/agente_RL_Alejandro_mejorado.zip",
+      "model_members": [
+        "pytorch_variables.pth",
+        "policy.pth",
+        "policy.optimizer.pth"
+      ],
+      "quadrant_code_members": []
+    },
+    {
+      "archive": "~/DatascienceBBK/outputs/radiografias_codigo_yolo11.zip",
+      "model_members": [
+        "radiografias_yolo11/weights/best_yolo11n_dental.pt"
+      ],
+      "quadrant_code_members": []
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "source_files_searched": 444,
+  "hits": [
+    {
+      "path": "~/.zcode/cli/plugins/cache/zcode-plugins-official/document-skills/0.1.4/skills/pdf/scripts/design_engine.py",
+      "matching_source_lines": [
+        "    # Region 2: Coordinate grid lines in bottom-left quadrant (blueprint style)"
+      ]
+    }
+  ]
+}

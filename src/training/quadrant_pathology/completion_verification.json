@@ -1,0 +1,38 @@
+{
+  "training_completed": true,
+  "epochs_completed": 23,
+  "best_epoch": 15,
+  "duration_seconds": 1209.2660765830078,
+  "trained_model_sha256": "aeadd75d12f7394ea2fb39ee4ab476de573f52528a05cb9a97f4b93318824bc9",
+  "new_task": "direct_quadrant_pathology_16_without_FDI",
+  "all_68_original_weights_unchanged": true,
+  "training_archive_unchanged": true,
+  "protected_files_unchanged": {
+    "app.py": true,
+    "generation_guard.py": true,
+    "clinical_review_store.py": true,
+    "rag_app.py": true,
+    "hybrid_retriever.py": true,
+    "data/indice.sqlite3": true,
+    "data/indice_v2.sqlite3": true,
+    "evaluation/evaluation_metrics.json": true,
+    "evaluation/evaluation_metrics.csv": true
+  },
+  "test_holdout_opened": false,
+  "aws_inference_calls": 0,
+  "radiographs_transmitted": false,
+  "new_model_clinical_validation": false,
+  "targeted_tests": 25,
+  "real_public_demo_detections": 2,
+  "real_public_demo_all_quadrants_direct_without_FDI": true,
+  "diagnostic_performance_below_original_base_in_common_validation": true,
+  "reported_range_minutes_initial": [
+    45,
+    75
+  ],
+  "reported_range_minutes_after_full_epochs": [
+    25,
+    35
+  ],
+  "actual_minutes": 20.154434609716798
+}

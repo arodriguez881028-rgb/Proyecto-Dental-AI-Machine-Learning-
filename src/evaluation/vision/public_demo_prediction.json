@@ -1,0 +1,55 @@
+{
+  "status": "ok",
+  "task": "detection",
+  "model_id": "01_modelo2_patologia",
+  "model_sha256": "29c0a3c84fb78f2a6a28a4a8755366c6e1a241ebd0289ccdf0c97ad3f227cb2a",
+  "classes": {
+    "0": "Impacted",
+    "1": "Caries",
+    "2": "Periapical_Lesion",
+    "3": "Deep_Caries"
+  },
+  "detections": [
+    {
+      "class_id": 3,
+      "class_name": "Deep_Caries",
+      "score": 0.7767271399497986,
+      "xyxy": [
+        1586.633056640625,
+        73.5119857788086,
+        2865.059814453125,
+        1470.6031494140625
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "Deep_Caries",
+      "score": 0.6108375787734985,
+      "xyxy": [
+        145.73223876953125,
+        124.72468566894531,
+        1332.14013671875,
+        1391.2745361328125
+      ]
+    }
+  ],
+  "image_size": [
+    2872,
+    1504
+  ],
+  "confidence_threshold": 0.25,
+  "NMS_IoU": 0.7,
+  "device": "cpu",
+  "cpu_fallback": false,
+  "model_load_seconds": 0.07897866700659506,
+  "inference_seconds": 0.8545238329970744,
+  "rss_worker_bytes": 455557120,
+  "clinical_validation": false,
+  "image_saved": false,
+  "total_worker_seconds": 2.923500499979127,
+  "input_kind": "public_DENTEX_unlabelled_validation_image",
+  "sample_size": 1,
+  "not_a_quality_evaluation": true,
+  "ground_truth_available": false,
+  "preprocessing": "Ultralytics letterbox rect=True, RGB, /255, checkpoint imgsz"
+}

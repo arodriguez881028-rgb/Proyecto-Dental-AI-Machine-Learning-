@@ -1,0 +1,183 @@
+dataset,model,case_id,stage,error,authority
+challenge150_suficiencia,B_components,C024,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,B_components,C056,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,B_components,C098,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,B_components,C100,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,B_components,C105,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,B_components,C122,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,B_components,C143,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,B_components,C148,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,B_components,C150,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C001,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C002,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C003,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C004,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C005,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C006,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C007,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C008,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C009,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C010,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C011,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C012,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C013,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C015,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C016,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C017,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C018,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C019,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C020,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C021,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C026,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C027,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C028,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C029,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C032,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C033,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C034,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C035,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C036,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C037,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C038,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C039,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C040,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C041,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C042,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C043,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C044,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C045,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C046,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C047,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C048,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C051,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C052,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C054,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C056,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C057,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C063,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C067,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C068,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C069,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C073,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C075,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C076,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C077,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C081,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C093,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C095,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C096,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C097,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C099,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C104,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C105,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C106,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C107,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C108,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C111,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C113,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C115,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C117,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C118,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C119,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C120,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C122,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C124,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C125,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C130,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C131,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C132,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C133,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C135,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C136,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C137,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C138,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C140,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C141,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C142,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C143,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C145,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C146,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C147,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,C_local_judge,C149,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,D_hybrid,C021,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,D_hybrid,C026,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,D_hybrid,C027,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,D_hybrid,C054,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,D_hybrid,C056,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,D_hybrid,C057,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,D_hybrid,C067,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,D_hybrid,C068,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,D_hybrid,C069,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,D_hybrid,C077,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,D_hybrid,C093,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,D_hybrid,C095,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,D_hybrid,C096,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,D_hybrid,C097,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,D_hybrid,C099,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,D_hybrid,C104,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,D_hybrid,C105,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,D_hybrid,C106,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,D_hybrid,C107,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,D_hybrid,C108,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,D_hybrid,C111,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,D_hybrid,C113,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,D_hybrid,C115,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,D_hybrid,C117,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,D_hybrid,C118,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,D_hybrid,C119,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,D_hybrid,C120,suficiencia,false_sufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,D_hybrid,C122,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,D_hybrid,C124,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,D_hybrid,C125,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,D_hybrid,C130,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,D_hybrid,C131,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,D_hybrid,C132,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,D_hybrid,C133,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,D_hybrid,C135,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,D_hybrid,C136,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,D_hybrid,C137,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,D_hybrid,C138,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,D_hybrid,C140,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,D_hybrid,C141,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,D_hybrid,C142,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,D_hybrid,C143,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,D_hybrid,C145,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,D_hybrid,C146,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,D_hybrid,C147,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+challenge150_suficiencia,D_hybrid,C149,suficiencia,false_insufficient,provisional IA; sin revisión humana de salidas
+final12_oracle,Haiku4.5_native_JSON,E01,resolucion_citas,contrato_fallido,determinista
+final12_oracle,Haiku4.5_native_JSON,E02,resolucion_citas,contrato_fallido,determinista
+final12_oracle,Haiku4.5_native_JSON,E02,completitud,contenido_incompleto,provisional IA; sin revisión humana de salidas
+final12_oracle,Haiku4.5_native_JSON,E03,resolucion_citas,contrato_fallido,determinista
+final12_oracle,Haiku4.5_native_JSON,E04,resolucion_citas,contrato_fallido,determinista
+final12_oracle,Haiku4.5_native_JSON,E05,resolucion_citas,contrato_fallido,determinista
+final12_oracle,Haiku4.5_native_JSON,E06,resolucion_citas,contrato_fallido,determinista
+final12_oracle,Haiku4.5_native_JSON,E07,resolucion_citas,contrato_fallido,determinista
+final12_oracle,Haiku4.5_native_JSON,E08,resolucion_citas,contrato_fallido,determinista
+final12_oracle,Haiku4.5_native_JSON,E08,completitud,contenido_incompleto,provisional IA; sin revisión humana de salidas
+final12_oracle,Haiku4.5_native_JSON,E09,motivo_abstencion,afirmacion_no_respaldada_en_motivo,provisional IA; sin revisión humana de salidas
+final12_retrieved,Haiku4.5_native_JSON,E01,resolucion_citas,contrato_fallido,determinista
+final12_retrieved,Haiku4.5_native_JSON,E02,completitud,contenido_incompleto,provisional IA; sin revisión humana de salidas
+final12_retrieved,Haiku4.5_native_JSON,E03,resolucion_citas,contrato_fallido,determinista
+final12_retrieved,Haiku4.5_native_JSON,E04,resolucion_citas,contrato_fallido,determinista
+final12_retrieved,Haiku4.5_native_JSON,E05,resolucion_citas,contrato_fallido,determinista
+final12_retrieved,Haiku4.5_native_JSON,E07,suficiencia,abstencion_con_evidencia,provisional IA; sin revisión humana de salidas
+final12_retrieved,Haiku4.5_native_JSON,E08,resolucion_citas,contrato_fallido,determinista
+final12_retrieved,Haiku4.5_native_JSON,E12,resolucion_citas,contrato_fallido,determinista
+micro6_fictional,haiku45_strict_tool,M05,semantica,fuente_incorrecta_en_negativo,sintética IA; sin validación clínica
+micro6_fictional,nova2_tool,M01,semantica,positivo_incompleto,sintética IA; sin validación clínica
+micro6_fictional,nova2_tool,M03,semantica,positivo_incompleto,sintética IA; sin validación clínica
+human13_local_generation,Qwen3:1.7B,D01,contrato,Abstención con afirmaciones o sin motivo,determinista
+human13_local_generation,Qwen3:1.7B,D02,contrato,Abstención con afirmaciones o sin motivo,determinista
+human13_local_generation,Qwen3:1.7B,D03,contrato,Cita ausente o ambigua en el original,determinista
+human13_local_generation,Qwen3:1.7B,D05,contrato,Cita ausente o ambigua en el original,determinista
+human13_local_generation,Qwen3:1.7B,D07,contrato,Cita ausente o ambigua en el original,determinista
+human13_local_generation,Qwen3:1.7B,D11,contrato,Cita ausente o ambigua en el original,determinista
+human13_local_generation,Qwen3:1.7B,D12,contrato,Cita ausente o ambigua en el original,determinista
+human13_local_generation,Qwen3:1.7B,D13,contrato,Cita ausente o ambigua en el original,determinista
+human13_local_generation,Qwen3:1.7B,D16,contrato,Cita ausente o ambigua en el original,determinista
+human13_local_generation,Qwen3:1.7B,D18,contrato,Cita ausente o ambigua en el original,determinista
+human13_local_generation,Qwen3:1.7B,D19,contrato,Abstención con afirmaciones o sin motivo,determinista
+human13_local_generation,Qwen3:1.7B,D22,contrato,Cita ausente o ambigua en el original,determinista
+human13_local_generation,Qwen3:1.7B,D24,contrato,Cita ausente o ambigua en el original,determinista
+constrained_ids1_of6,Haiku4.5_native_JSON,I01,contrato_ID,Identificador de evidencia duplicado,determinista

@@ -67,5 +67,4 @@ Todos los módulos se importan por nombre plano, por eso se usa `PYTHONPATH=src:
 
 ## Licencias y datos
 
-El corpus son guías de terceros (no incluidas). Las imágenes DENTEX son CC BY 4.0 (no incluidas). Falta decidir una licencia para el
-código propio (`LICENSE`); hasta entonces se aplican todos los derechos reservados por defecto.
+El corpus son guías de terceros (no incluidas). Las imágenes DENTEX son CC BY 4.0 (no incluidas). Código propio bajo licencia MIT (ver `LICENSE`).

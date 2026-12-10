@@ -1,7 +1,5 @@
 # Dental AI
 
-Autor: Javier Alejandro Rodríguez.
-
 Plataforma **local y educativa** de asistencia documental odontológica con dos módulos independientes:
 
 - **Knowledge** — RAG sobre 9 guías/protocolos: recuperación híbrida (léxica FTS5 + embeddings, RRF, reranking), documento y página
@@ -64,7 +62,6 @@ Todos los módulos se importan por nombre plano, por eso se usa `PYTHONPATH=src:
   **Este árbol de publicación se reorganizó y no se ha vuelto a ejecutar** la suite desde un clon limpio: pasa compilación e
   importaciones locales, pero ejecútala antes de fiarte.
 - Sin corpus ni índices el módulo Knowledge no es funcional; Vision funciona con los pesos incluidos y el entorno de `requirements-vision.txt`.
-- El checkpoint YOLO lo entrenó el autor. Los scripts de entrenamiento y su dataset original no se incluyen en este repositorio.
 - La validación clínica especializada es requisito obligatorio antes de cualquier uso clínico real.
 
 ## Licencias y datos

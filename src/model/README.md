@@ -16,5 +16,4 @@
 generalización. Los pesos se cargan con `weights_only=True`, comprobación de SHA-256 y sin red
 (ver `src/vision_worker.py`). No usar para diagnóstico.
 
-Procedencia: modelo entrenado por Javier Alejandro Rodríguez (checkpoint del 2026-05-18). Los scripts de entrenamiento
-y el dataset original no se incluyen en este repositorio. Datos públicos de referencia para la evaluación: DENTEX (CC BY 4.0).
+Datos públicos de referencia para la evaluación: DENTEX (CC BY 4.0).

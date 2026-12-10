@@ -62,7 +62,7 @@ Todos los módulos se importan por nombre plano, por eso se usa `PYTHONPATH=src:
   **Este árbol de publicación se reorganizó y no se ha vuelto a ejecutar** la suite desde un clon limpio: pasa compilación e
   importaciones locales, pero ejecútala antes de fiarte.
 - Sin corpus ni índices el módulo Knowledge no es funcional; Vision funciona con los pesos incluidos y el entorno de `requirements-vision.txt`.
-- El checkpoint YOLO es un modelo recibido de un compañero; su código/dataset de entrenamiento no se recuperaron.
+- El checkpoint YOLO lo entrenó el autor; el código y el dataset exactos de ese entrenamiento no están en este repositorio.
 - La validación clínica especializada es requisito obligatorio antes de cualquier uso clínico real.
 
 ## Licencias y datos

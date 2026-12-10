@@ -16,5 +16,5 @@
 generalización. Los pesos se cargan con `weights_only=True`, comprobación de SHA-256 y sin red
 (ver `src/vision_worker.py`). No usar para diagnóstico.
 
-Procedencia: checkpoint recibido de un compañero (ruta original `/home/javier/PROYECTO_FINAL/modelo/best.pt`, 2026-05-18);
-el código y dataset exactos de su entrenamiento no se han recuperado. Datos de referencia: DENTEX (CC BY 4.0).
+Procedencia: modelo entrenado por Javier Alejandro Rodríguez (checkpoint del 2026-05-18). El código y el dataset exactos
+de ese entrenamiento no están en este repositorio. Datos públicos de referencia para la evaluación: DENTEX (CC BY 4.0).
